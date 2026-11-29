@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T20:11:30Z",
+  "checkedAt": "2026-11-29T07:35:05Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-11-28T20:11:30Z",
-      "lastSuccessAt": "2026-11-28T20:11:30Z",
+      "checkedAt": "2026-11-29T07:35:05Z",
+      "lastSuccessAt": "2026-11-29T07:35:05Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-11-28T20:11:30Z",
-      "lastSuccessAt": "2026-11-28T20:11:30Z",
+      "checkedAt": "2026-11-29T07:35:05Z",
+      "lastSuccessAt": "2026-11-29T07:35:05Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,79 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-11-28T20:11:30Z",
-      "lastSuccessAt": "2026-11-28T20:11:30Z",
+      "checkedAt": "2026-11-29T07:35:05Z",
+      "lastSuccessAt": "2026-11-29T07:35:05Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "8012a416c3a70ecd8026e2c9",
+      "title": "मन की बात की 140वीं कड़ी में प्रधानमंत्री के सम्बोधन का मूल पाठ (29.11.2026)",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343386",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-11-29T07:35:05Z",
+      "lastSeenAt": "2026-11-29T07:35:05Z"
+    },
+    {
+      "id": "a2471666af1b061a9bea45b2",
+      "title": "भारत में ग्रामीण पर्यटन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343381",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-11-29T07:35:05Z",
+      "lastSeenAt": "2026-11-29T07:35:05Z"
+    },
+    {
+      "id": "a2d9c603a025c557d137f41e",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने झारखंड के रामगढ़ जिले में दुर्घटना में हुई मौत पर शोक व्यक्त किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343384",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-11-29T07:35:05Z",
+      "lastSeenAt": "2026-11-29T07:35:05Z"
+    },
+    {
+      "id": "2b19dfd8a3cadfa0bc48bc26",
+      "title": "रक्षा मंत्री ने 151वें कोर्स की पासिंग आउट परेड की पूर्व संध्या पर एनडीए,खड़कवासला से प्रशिक्षण पूरा करने वाले कैडेटों के साथ बातचीत की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343350",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-11-29T07:35:05Z",
+      "lastSeenAt": "2026-11-29T07:35:05Z"
+    },
+    {
+      "id": "2cb7910e6e20cc6d4d4fb00a",
+      "title": "सीसीआरएएस-सीएआरआई की ओर से 1 दिसंबर को नई दिल्ली में 'अभ्युदय दर्शन 2026' ओपन हाउस का आयोजन किया जाएगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343352",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-11-29T07:35:05Z",
+      "lastSeenAt": "2026-11-29T07:35:05Z"
+    },
+    {
+      "id": "f749c50e535f4978b2eaad6e",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-11-29T05:05:00+00:00",
+      "sourceDateText": "Sun, 29 Nov 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-11-29T07:35:05Z",
+      "lastSeenAt": "2026-11-29T07:35:05Z"
+    },
     {
       "id": "59c9a44e0eaab779d39d9521",
       "title": "गोवा में इफ्फी का समापन, लेकिन सिनेमा का जादू बरकरार: यादगार पलों के साथ हुआ इफ्फी 2026 का शानदार समापन!",
@@ -43,7 +109,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "5342fa636bcc42c7b4a2e6b4",
@@ -54,7 +120,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "732c19357b7e28b0264bb5f0",
@@ -65,7 +131,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "cd3dff1eec2a267fe6a3e638",
@@ -76,7 +142,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "bed0fadcfe0c0adb9a377595",
@@ -87,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "c818a5f8d2cf951d339c986b",
@@ -98,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "0bf00af5c1eea1f3d49ac789",
@@ -109,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "d622f686caf3e9e924348447",
@@ -120,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "00aee0f09a4dde1579d7df81",
@@ -131,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "3d293062208961e96fff65ac",
@@ -142,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "df0b1dac2e2fab0ecc30a59c",
@@ -153,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "d7168e1abce3bd31ff0e09f9",
@@ -164,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "c0f0054615a20e9760bc3a8d",
@@ -175,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "b25b0b695ae56edab91046af",
@@ -186,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "9748f71c50e1371df243f5e6",
@@ -197,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-11-28T20:11:30Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "fae692ea9d617d693a9741da",
@@ -307,7 +373,7 @@
       "publishedAt": "2026-11-28T05:05:00+00:00",
       "sourceDateText": "Sat, 28 Nov 2026 05:05:00 +0000",
       "firstSeenAt": "2026-11-28T07:56:10Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "67af9e4c73a11d6a40c702f7",
@@ -538,7 +604,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 20:45:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "c38c282415cc1c3d4478d458",
@@ -549,7 +615,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 19:45:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "e093a68075d0180b067bc6cb",
@@ -560,7 +626,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 19:00:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "a4a663f3e1f1623919d2abd6",
@@ -571,7 +637,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 18:25:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "4238a65b346fc0660c432b4c",
@@ -582,7 +648,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 17:35:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "27cd4e0475948256d8f22011",
@@ -593,7 +659,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 17:00:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "b97eaaee061a9f58ecdbde4f",
@@ -604,7 +670,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 15:35:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "fdb2fc16c206ddb1f9a60b95",
@@ -615,7 +681,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 14:10:00",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "da3bf03ea2a06ade934670d3",
@@ -626,7 +692,7 @@
       "publishedAt": "2026-11-27T15:01:00+00:00",
       "sourceDateText": "Fri, 27 Nov 2026 15:01:00 +0000",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "0617a0944e7712d2aeea7873",
@@ -637,7 +703,7 @@
       "publishedAt": "2026-11-27T14:22:00+00:00",
       "sourceDateText": "Fri, 27 Nov 2026 14:22:00 +0000",
       "firstSeenAt": "2026-11-27T21:23:06Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "0e93a5caf9537bab66190983",
@@ -736,7 +802,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 10:25:00",
       "firstSeenAt": "2026-11-27T08:42:25Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "fc2820736ffea2c33397a77a",
@@ -747,7 +813,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 27 Nov 2026 10:10:00",
       "firstSeenAt": "2026-11-27T08:42:25Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "4297f70a3a781234ba5e45bd",
@@ -769,7 +835,7 @@
       "publishedAt": "2026-11-27T05:05:00+00:00",
       "sourceDateText": "Fri, 27 Nov 2026 05:05:00 +0000",
       "firstSeenAt": "2026-11-27T08:42:25Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "c7c1520ae5c309a1e8ee69df",
@@ -780,7 +846,7 @@
       "publishedAt": "2026-11-27T05:01:00+00:00",
       "sourceDateText": "Fri, 27 Nov 2026 05:01:00 +0000",
       "firstSeenAt": "2026-11-27T08:42:25Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "3cd42ea2d3f49f1801dd7785",
@@ -1198,7 +1264,7 @@
       "publishedAt": "2026-11-26T05:05:00+00:00",
       "sourceDateText": "Thu, 26 Nov 2026 05:05:00 +0000",
       "firstSeenAt": "2026-11-26T08:28:11Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "b66f605ccb4c1a08f8c71681",
@@ -1209,7 +1275,7 @@
       "publishedAt": "2026-11-26T05:01:00+00:00",
       "sourceDateText": "Thu, 26 Nov 2026 05:01:00 +0000",
       "firstSeenAt": "2026-11-26T08:28:11Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "500b0c2e74daa6b0a5b34ffe",
@@ -1495,7 +1561,7 @@
       "publishedAt": "2026-11-25T19:06:56+00:00",
       "sourceDateText": "Wed, 25 Nov 2026 19:06:56 +0000",
       "firstSeenAt": "2026-11-25T21:46:04Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "69cd4708b9b93fd4ca809112",
@@ -1506,7 +1572,7 @@
       "publishedAt": "2026-11-25T17:53:42+00:00",
       "sourceDateText": "Wed, 25 Nov 2026 17:53:42 +0000",
       "firstSeenAt": "2026-11-25T21:46:04Z",
-      "lastSeenAt": "2026-11-28T20:11:30Z"
+      "lastSeenAt": "2026-11-29T07:35:05Z"
     },
     {
       "id": "4378329187ef56e635609257",
