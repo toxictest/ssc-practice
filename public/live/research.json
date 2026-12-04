@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T07:58:47Z",
+  "checkedAt": "2026-12-04T20:55:31Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-04T07:58:47Z",
-      "lastSuccessAt": "2026-12-04T07:58:47Z",
+      "checkedAt": "2026-12-04T20:55:31Z",
+      "lastSuccessAt": "2026-12-04T20:55:31Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-04T07:58:47Z",
-      "lastSuccessAt": "2026-12-04T07:58:47Z",
+      "checkedAt": "2026-12-04T20:55:31Z",
+      "lastSuccessAt": "2026-12-04T20:55:31Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,376 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-04T07:58:47Z",
-      "lastSuccessAt": "2026-12-04T07:58:47Z",
+      "checkedAt": "2026-12-04T20:55:31Z",
+      "lastSuccessAt": "2026-12-04T20:55:31Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "eb014b986e43ecb4cc551693",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज आंध्र प्रदेश के तिरुपति में 'आत्मनिर्भर भारत: शक्ति, सुरक्षा और न्याय' थीम पर आयोजित 61वें DGsP/IGsP सम्मेलन का उद्घाटन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345866",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "fb8b406c53eb51d9a1919507",
+      "title": "इस शनिवार (5 दिसम्बर 2026) से गार्ड परिवर्तन समारोह प्रातः 08:30 बजे से 09:30 बजे के बीच आयोजित होगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345828",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "464002d19062259db4108337",
+      "title": "देश भर में चल रहे ‘नशा मुक्त भारत क्विज़’ में 4,000 से अधिक नागरिकों ने हिस्सा लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345886",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "8ed807f9f0bf5df53d07ce2b",
+      "title": "वरिष्ठ नागरिकों के कल्याण से जुड़ी सेवाओं तक डिजिटल पहुंच मजबूत बनाने के लिए सरकार ने वरिष्ठ नागरिक कल्याण पोर्टल को समावेश (SAMAVESH) के साथ एकीकृत किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345847",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "9e32d7dd021304f481a04e0f",
+      "title": "रक्षा मंत्री ने मित्र देशों के वरिष्ठ सैन्य नेतृत्व और वैश्विक रक्षा उद्योग के प्रतिनिधियों को ‘एयरो इंडिया-2027’ में भाग लेने के लिए आमंत्रित किया सुरक्षित और शांतिपूर्ण विश्व के निर्माण के लिए सह-विकास, सह-उत्पादन और मजबूत साझेदारियों को बढ़ावा देने का आह्वान किया।",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345869",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "76dc849912943b0c12a7c57e",
+      "title": "आरपीएफ/आरपीएसएफ की पहली महिला कमांडो टीम ने मानेसर में एनएसजी अकादमी में विशेष प्रशिक्षण सफलतापूर्वक पूरा किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345838",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "f77a6995a7e0d8f9fbcf2836",
+      "title": "काशी तमिल संगमम 5.0 का 7वां दिन – लगभग 100 छात्रों ने राष्ट्रीय पुस्तक न्यास द्वारा नमो घाट पर आयोजित योग और शैक्षिक गतिविधियों में भाग लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345849",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "c877c3a6c3320eca68f35ccd",
+      "title": "क्'प्रोजेक्ट चीता' 66 चीतों के साथ स्थिरता की ओर बढ़ रहा है, श्री भूपेंद्र यादव ने अंतर्राष्ट्रीय चीता दिवस 2026 पर आयोजित राष्ट्रीय कार्यशाला का उद्घाटन करते हुए 'लैंडस्केप-स्तर' पर संरक्षण के लिए एक रोडमैप तैयार करने का आह्वान किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "ced75df2bb761b2e8430f678",
+      "title": "गुजरात के गिर सोमनाथ जिले में सेप्टिक टैंक की सफाई के दौरान जहरीली गैसों की चपेट में आने से दो व्यक्तियों की मौत की खबर पर एनएचआरसी, भारत ने स्वतः संज्ञान लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345812",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "77e85104370956e04dc666f6",
+      "title": "केंद्रीय मंत्री एचडी कुमारस्वामी ने नागपुर में मॉयल की गुमगांव खदान में 165.20 करोड़ रूपये की हाई-स्पीड खदान का उद्घाटन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345848",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "e0a748a616c541c7083d40ec",
+      "title": "राष्ट्रीय मानवाधिकार आयोग ने राजस्थान के विद्यालयों में दिव्यांग विद्यार्थियों के लिए सुलभ शौचालयों, रैंप और हैंडरेल की कथित कमी का स्वतः संज्ञान लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345811",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "0445cf54c212e145225d11ba",
+      "title": "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345803",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "698798afc7508da09a33c33a",
+      "title": "डॉ. अम्बेडकर प्रतिष्ठान रविवार 6 दिसंबर को भारत रत्न बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाएगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345807",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "bf628eb96bbc3b5af58b9b14",
+      "title": "इस्पात मंत्रालय ने स्टार्टअप और केंद्रीय सार्वजनिक क्षेत्र के उद्यमों के बीच सहयोग को मजबूत करने के लिए ‘इस्पात क्षेत्र में डिजिटलीकरण’ विषय पर संगोष्ठी आयोजित की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345741",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "85e0c446a04d0b21297b036f",
+      "title": "भारत अब केवल ‘असेंबलिंग करने वाला देश’ नहीं रहा, बल्कि स्वदेशी प्रौद्योगिकियों और नवाचार के दम पर एक ग्लोबल मैन्युफैक्चरिंग हब के रूप में उभर रहा है: सीआईआई एडवांस्ड मैन्युफैक्चरिंग समिट 2026 में डॉ. जितेंद्र सिंह",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345726",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "467e3fa19be6da3f38ca56e6",
+      "title": "गेहूं की चार नई जलवायु अनुकूल किस्में विकसित, प्रायद्वीपीय और मध्य भारत के किसानों की चुनौतियों का समाधान करेंगी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345739",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "bfc9125a59ced0af73582e71",
+      "title": "केंद्रीय मंत्री श्री जयंत चौधरी ने भारत के कौशल विकास पारितंत्र सशक्त बनाने के लिए कौशल प्रशिक्षक रजिस्ट्री का शुभारंभ किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345722",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "3bdc50992da3bfbc813bb08e",
+      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन 5 दिसंबर को चंडीगढ़ का दौरा करेंगे",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345714",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "5d9d1ff8548f08b290393ab7",
+      "title": "एनबीए ने एबीएस तंत्र के अंतर्गत 28 राज्यों और 4 केंद्र शासित प्रदेशों को 9.75 करोड़ रुपये जारी किए, आयुष क्षेत्र के विकास को जैव विविधता संरक्षण से जोड़ा गया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345717",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "92b228844cc08105691badd5",
+      "title": "आईसीएआर-आईएआरआई ने पहले संयुक्त अंतर-आईसीएआर खेल और सांस्कृतिक उत्सव क्वाड्रिकर-2026 और युवा तरंग-2026 के उद्घाटन समारोह की मेजबानी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "0f4b1e136e40a5c44a754d71",
+      "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 19:20:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "19c95219cdd8d65d56b5c1f1",
+      "title": "Auction of State Government Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64131",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 19:15:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "5a88fb60211d9efdbd97c037",
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 19:10:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "b2cb55601e753464f5395fee",
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 19:05:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "761071af80e362a06427ee72",
+      "title": "Rate of interest on Government of India Floating Rate Bond 2031",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 17:55:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "33cefa19dc88da1658afcf6f",
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 17:50:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "acc74fdab16313143c688116",
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 17:45:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "76e4d33c37631dbfaed955df",
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 17:30:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "a298367acda45962a4ea2ab4",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 17:00:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "418ff16de46b4bcf62598dd6",
+      "title": "RBI releases the results of Forward Looking Surveys",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 04 Dec 2026 17:00:00",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "2da4d431d11f709959d566c8",
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-04T17:19:39+00:00",
+      "sourceDateText": "Fri, 04 Dec 2026 17:19:39 +0000",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "eee241915d7ac03e39f93046",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-04T15:22:27+00:00",
+      "sourceDateText": "Fri, 04 Dec 2026 15:22:27 +0000",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
+    {
+      "id": "2f9e04fa91602b9436173876",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-04T15:01:22+00:00",
+      "sourceDateText": "Fri, 04 Dec 2026 15:01:22 +0000",
+      "firstSeenAt": "2026-12-04T20:55:31Z",
+      "lastSeenAt": "2026-12-04T20:55:31Z"
+    },
     {
       "id": "e11bc43321c13a95fdcd06f1",
       "title": "भारत की राष्ट्रपति ने श्री आर. वेंकटरमण की जयंती पर पुष्पांजलि अर्पित की",
@@ -362,7 +725,7 @@
       "publishedAt": "2026-12-04T05:05:00+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-04T07:58:47Z"
+      "lastSeenAt": "2026-12-04T20:55:31Z"
     },
     {
       "id": "e187ae8f054ed9d958c80655",
@@ -373,7 +736,7 @@
       "publishedAt": "2026-12-04T05:01:00+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 05:01:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-04T07:58:47Z"
+      "lastSeenAt": "2026-12-04T20:55:31Z"
     },
     {
       "id": "0a123112d543b26d25429f81",
@@ -384,7 +747,7 @@
       "publishedAt": "2026-12-03T21:14:28+00:00",
       "sourceDateText": "Thu, 03 Dec 2026 21:14:28 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-04T07:58:47Z"
+      "lastSeenAt": "2026-12-04T20:55:31Z"
     },
     {
       "id": "302721d0b0614541a374dac1",
@@ -395,7 +758,7 @@
       "publishedAt": "2026-12-03T19:27:00+00:00",
       "sourceDateText": "Thu, 03 Dec 2026 19:27:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-04T07:58:47Z"
+      "lastSeenAt": "2026-12-04T20:55:31Z"
     },
     {
       "id": "900b465420b3d60a205fa693",
@@ -406,7 +769,7 @@
       "publishedAt": "2026-12-03T18:00:00+00:00",
       "sourceDateText": "Thu, 03 Dec 2026 18:00:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-04T07:58:47Z"
+      "lastSeenAt": "2026-12-04T20:55:31Z"
     },
     {
       "id": "6f83f93e7875dd8e957d1015",
@@ -417,7 +780,7 @@
       "publishedAt": "2026-12-03T17:00:00+00:00",
       "sourceDateText": "Thu, 03 Dec 2026 17:00:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-04T07:58:47Z"
+      "lastSeenAt": "2026-12-04T20:55:31Z"
     },
     {
       "id": "b2554afc15fde00eea3417bc",
@@ -428,7 +791,7 @@
       "publishedAt": "2026-12-03T15:40:36+00:00",
       "sourceDateText": "Thu, 03 Dec 2026 15:40:36 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-04T07:58:47Z"
+      "lastSeenAt": "2026-12-04T20:55:31Z"
     },
     {
       "id": "8b8a78f34e14c114daaf7711",
@@ -21670,369 +22033,6 @@
       "sourceDateText": "Thu, 15 Oct 2026 19:58:08 +0000",
       "firstSeenAt": "2026-10-15T21:27:58Z",
       "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "8323fcf5aec48f650bdcf68e",
-      "title": "NASA Satellites Observe Historic 2026 El Niño",
-      "url": "https://science.nasa.gov/earth/nasa-satellites-observe-historic-2026-el-nino/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-15T17:59:22+00:00",
-      "sourceDateText": "Thu, 15 Oct 2026 17:59:22 +0000",
-      "firstSeenAt": "2026-10-15T21:27:58Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "249fd8d9e74a7921bc415ffe",
-      "title": "Power Up: Roll Out Solar Arrays Boost Space Station Power Supply",
-      "url": "https://www.nasa.gov/missions/station/iss-research/power-up-roll-out-solar-arrays-boost-space-station-power-supply/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-15T17:30:00+00:00",
-      "sourceDateText": "Thu, 15 Oct 2026 17:30:00 +0000",
-      "firstSeenAt": "2026-10-15T21:27:58Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "ec7a3b45638121f8120d77cb",
-      "title": "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
-      "url": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-17T17:12:20+00:00",
-      "sourceDateText": "Tue, 17 Nov 2026 17:12:20 +0000",
-      "firstSeenAt": "2026-10-15T21:27:58Z",
-      "lastSeenAt": "2026-11-18T07:36:30Z"
-    },
-    {
-      "id": "4071bf79af1fe83d5836bb01",
-      "title": "NASA Welcomes All Ages, Experience Levels for Space Apps Challenge",
-      "url": "https://science.nasa.gov/universe/nasa-welcomes-all-ages-experience-levels-for-space-apps-challenge/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-15T16:13:08+00:00",
-      "sourceDateText": "Thu, 15 Oct 2026 16:13:08 +0000",
-      "firstSeenAt": "2026-10-15T21:27:58Z",
-      "lastSeenAt": "2026-10-16T16:43:38Z"
-    },
-    {
-      "id": "11ece84e189d42e358402710",
-      "title": "सुखना आर्द्रभूमि (चंडीगढ़) और सौज झील (उत्तर प्रदेश) को सूची में जोड़े जाने के साथ भारत के रामसर स्थलों की संख्या 103 हुई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324153",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T11:30:36Z"
-    },
-    {
-      "id": "ae63803673e7b9f97401d100",
-      "title": "सड़क एवं सड़क परिवहन क्षेत्र पर भारत-जापान संयुक्त कार्य समूह(जेडब्ल्यूजू) का 12वाँ सत्र",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324154",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T11:30:36Z"
-    },
-    {
-      "id": "145ed0a7af2cc69bf267c15e",
-      "title": "भारतीय तटरक्षक बल और कोरियाई तटरक्षक बल के बीच 14वीं उच्च-स्तरीय बैठक इंचियोन में आयोजित हुई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324149",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T11:30:36Z"
-    },
-    {
-      "id": "f6a6b4d46ad65750f3470779",
-      "title": "प्रेस विज्ञप्ति",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324123",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "8b4501b1847276e00b9d127c",
-      "title": "शिल्प समागम मेला 2026 - मैसूरू",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324126",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "8060fe4e2ab35203755c3048",
-      "title": "एशियाई खेल 2026 के प्रतिभागियों के साथ बातचीत के दौरान प्रधानमंत्री के संबोधन का मूल पाठ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324063",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "7a0d58806622e65224f1b599",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने असम के मुख्यमंत्री और असम पुलिस को नशीले पदार्थों के खिलाफ निरंतर कार्रवाई और ड्रग नेटवर्क पर निर्णायक प्रहार के लिए बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324048",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "dd53d0d24efc07dc79f964bb",
-      "title": "सीमा शुल्क अधिकारियों ने आईजीआई हवाई अड्डे के एयर कार्गो कॉम्प्लेक्स में बैंकॉक से आयात किए गए 148.67 किलोग्राम हाइड्रोपोनिक मादक पदार्थ का पता लगाया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324145",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "2f588ff48c41dc54cb074cf8",
-      "title": "डीआरआई ने लगभग 6.2 किलोग्राम विदेशी मूल का सोना जब्त किया; बिना मालिक वाले सामान के जरिए सोने की तस्करी के एक परिष्कृत तरीके का भंडाफोड़ किया; तीन लोग गिरफ्तार",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324142",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "2dd198ca509f22fde605d706",
-      "title": "उत्तर प्रदेश स्थित केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) की इकाई ने अफीम उत्पादकों की शिकायतों के समाधान के लिए जन सुनवाई का आयोजन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324133",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "f4de5d4ebda22edd76313650",
-      "title": "राजस्व आसूचना निदेशालय (डीआरआई) और केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) ने महाराष्ट्र के धुले जिले के वन्यजीव अभ्यारण्य में 2.87 हेक्टेयर (7.08 एकड़) में उगाई गई अवैध गांजे की खेती को नष्ट किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324130",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "02dbe5f4657a4b6a07030490",
-      "title": "डॉ. मनसुख मांडविया ने एशियाई खेलों की समीक्षा बैठक में राष्ट्रीय खेल महासंघों से चैंपियन तैयार करने की प्रक्रिया को सुदृढ़ करने के लिए कहा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324140",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "3573c727fbdcd4c0fdc0dd64",
-      "title": "केंद्रीय वाणिज्य और उद्योग मंत्री श्री पीयूष गोयल ने वाणिज्य भवन में राष्ट्रीय रणनीतिक व्यापार कमान केंद्र का शुभारंभ किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324092",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "18244064c6b795adcacf22d2",
-      "title": "उपराष्ट्रपति ने KAUMARACON-2026 का उद्घाटन किया; अखिल भारतीय आयुर्वेद संस्थान की कई डिजिटल पहलों का शुभारंभ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324020",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "fd4687c147421abf082bb80f",
-      "title": "‘स्वच्छता से सम्मान, हर वर्ग का उत्थान’",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324094",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "0d189c86d0fd499ae7e86545",
-      "title": "आज मनाया गया महिला किसान दिवस 2026",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324099",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "261b95eaa75a8b2d0e582045",
-      "title": "पैनासिया मेडिकल टेक्नोलॉजीज प्राइवेट लिमिटेड द्वारा स्वदेशी 32-स्लाइस सीटी स्कैनर विकसित करने और व्यावसायीकरण में प्रौद्योगिकी विकास बोर्ड का सहयोग",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324093",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "6629ec68a430826a2772bb6a",
-      "title": "अप्रैल-सितंबर 2026-27 के दौरान कुल निर्यात (वस्तु एवं सेवाएँ) 476.20 अरब अमेरिकी डॉलर होने का अनुमान है, जबकि अप्रैल-सितंबर 2025-26 में यह 418.31 अरब अमेरिकी डॉलर था, जो 13.84 प्रतिशत की अनुमानित वृद्धि दर्शाता है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324095",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "8bbfd9580f19a6fcb8d49bbc",
-      "title": "रक्षा राज्य मंत्री ने असम के गुवाहाटी में राष्ट्रीय कैडेट कोर के राज्य प्रतिनिधियों और अपर महानिदेशकों के विशेष संयुक्त सम्मेलन की अध्यक्षता की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324049",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T04:37:37Z"
-    },
-    {
-      "id": "d0cd0c1036b49e1347744bb8",
-      "title": "प्रयोगशाला से व्यावहारिक धरातल तक, विचार से वास्तविक परिणाम व सामाजिक प्रभाव तक: केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने उद्योग जगत से भारत की प्रौद्योगिकी यात्रा में सह-निर्माता बनने का आग्रह किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324089",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-15T17:05:29Z"
-    },
-    {
-      "id": "3fcb0698b69d58dafcdded5e",
-      "title": "Auction of State Government Securities",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63814",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Thu, 15 Oct 2026 17:50:00",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-18T20:49:37Z"
-    },
-    {
-      "id": "f08a0d9156aea592d0c0576d",
-      "title": "Developments in India’s Balance of Payments for the Month of August 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63813",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Thu, 15 Oct 2026 17:30:00",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-18T20:49:37Z"
-    },
-    {
-      "id": "c5bf91bc5dc64e16b07e72fd",
-      "title": "RBI issues Frequently Asked Questions on Foreign Exchange Risk Reserve",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63812",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Thu, 15 Oct 2026 17:10:00",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T11:30:36Z"
-    },
-    {
-      "id": "cc1e4c4496ff0178c93fb001",
-      "title": "NASA Awards Enable Research, Technology to Build Future Workforce",
-      "url": "https://www.nasa.gov/learning-resources/nasa-awards-enable-research-technology-to-build-future-workforce/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-15T15:57:47+00:00",
-      "sourceDateText": "Thu, 15 Oct 2026 15:57:47 +0000",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T16:43:38Z"
-    },
-    {
-      "id": "51f04c477c6b6a601f137b07",
-      "title": "Rigorous Analysis Confirms NASA’s Artemis II Heat Shield Performance",
-      "url": "https://www.nasa.gov/missions/artemis/artemis-2/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-15T14:57:21+00:00",
-      "sourceDateText": "Thu, 15 Oct 2026 14:57:21 +0000",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T11:30:36Z"
-    },
-    {
-      "id": "87e7af3475d1f70728c0c227",
-      "title": "Chandra Finds Possible Origin of ‘Treble Clef’ Waves",
-      "url": "https://www.nasa.gov/image-article/chandra-finds-possible-origin-of-treble-clef-waves/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-15T14:19:06+00:00",
-      "sourceDateText": "Thu, 15 Oct 2026 14:19:06 +0000",
-      "firstSeenAt": "2026-10-15T17:05:29Z",
-      "lastSeenAt": "2026-10-16T11:30:36Z"
-    },
-    {
-      "id": "2b8d3e83ced474ebb4213258",
-      "title": "केन्द्रीय गृह मंत्री श्री अमित शाह ने प्रधानमंत्री श्री नरेन्द्र मोदी के सेवा और समर्पण के 25 वर्ष पूर्ण होने पर चल रहे 'सेवा संकल्प अभियान' के तहत सामान्य दिव्यांगजनों व नक्सली हिंसा से पीड़ित दिव्यांगजनों को सहायक उपकरण वितरण समारोह को वीडियो कॉन्फ्रेंस के माध्यम से संबोधित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2323852",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T11:36:24Z",
-      "lastSeenAt": "2026-10-15T11:36:24Z"
-    },
-    {
-      "id": "77f45702820ab412095ee0fb",
-      "title": "संचार उपग्रह जीसैट-7सी और भारी वजन वाले टॉरपीडो वरुणास्त्र के लिए रक्षा मंत्रालय ने 4 हज़ार एक सौ 6 करोड़ रुपये के अनुबंधों पर हस्ताक्षर किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2323887",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T11:36:24Z",
-      "lastSeenAt": "2026-10-15T11:36:24Z"
-    },
-    {
-      "id": "8e2dbbcd6eeb07816fcf60ae",
-      "title": "भारत की राष्ट्रपति विजयवाड़ा में 'राष्ट्रीय सरस मेले' में शामिल हुईं",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2323815",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-15T11:36:24Z",
-      "lastSeenAt": "2026-10-15T11:36:24Z"
     }
   ]
 }
