@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T20:35:39Z",
+  "checkedAt": "2026-12-06T07:41:58Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-05T20:35:39Z",
-      "lastSuccessAt": "2026-12-05T20:35:39Z",
+      "checkedAt": "2026-12-06T07:41:58Z",
+      "lastSuccessAt": "2026-12-06T07:41:58Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-05T20:35:39Z",
-      "lastSuccessAt": "2026-12-05T20:35:39Z",
+      "checkedAt": "2026-12-06T07:41:58Z",
+      "lastSuccessAt": "2026-12-06T07:41:58Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,68 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-05T20:35:39Z",
-      "lastSuccessAt": "2026-12-05T20:35:39Z",
+      "checkedAt": "2026-12-06T07:41:58Z",
+      "lastSuccessAt": "2026-12-06T07:41:58Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "0aa66b945b50ff802dae102d",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने अपनी यात्रा से पहले तिरुप्परनकुंद्रम पर एक जानकारीपूर्ण लेख साझा किया; दिव्य अनुभव को लेकर उत्सुकता जताई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346174",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-06T07:41:58Z",
+      "lastSeenAt": "2026-12-06T07:41:58Z"
+    },
+    {
+      "id": "da42e225b03761688c98b7af",
+      "title": "राष्ट्रपति, उपराष्ट्रपति एवं लोक सभा अध्यक्ष ने बाबासाहेब डॉ. बी. आर. अम्बेडकर के 71वें महापरिनिर्वाण दिवस पर पुष्पांजलि अर्पित की।",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346155",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-06T07:41:58Z",
+      "lastSeenAt": "2026-12-06T07:41:58Z"
+    },
+    {
+      "id": "46138f36f280f0e1b2a068be",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने भारत रत्न बाबा साहेब डॉ. भीमराव अंबेडकर को उनके महापरिनिर्वाण दिवस पर श्रद्धांजलि अर्पित की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346175",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-06T07:41:58Z",
+      "lastSeenAt": "2026-12-06T07:41:58Z"
+    },
+    {
+      "id": "61393f3deffc49a5530bce28",
+      "title": "जन शिक्षण संस्थान",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346151",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-06T07:41:58Z",
+      "lastSeenAt": "2026-12-06T07:41:58Z"
+    },
+    {
+      "id": "5f8dbf4080f2301679d2a606",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-06T05:05:00+00:00",
+      "sourceDateText": "Sun, 06 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-06T07:41:58Z",
+      "lastSeenAt": "2026-12-06T07:41:58Z"
+    },
     {
       "id": "dd45821797ecd0167a8bef77",
       "title": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक प्रगति और महिला सशक्तीकरण में हाल की उपलब्धियों का जश्न मनाया",
@@ -43,7 +98,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "5bf54ff5c1fad7a97f8ee070",
@@ -54,7 +109,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "accd6f6b2ed33ecd71280316",
@@ -65,7 +120,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "50e93937668b36097665a024",
@@ -76,7 +131,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "1ab08d4faceb1535ce949380",
@@ -87,7 +142,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "51b8cee2aef5fc2dea67775e",
@@ -98,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "6bbc8151a0ef288f19829287",
@@ -109,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "3b5527c03aeb8e6a29f3937c",
@@ -120,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "552d0543e313812464b3d0a6",
@@ -131,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "61ff45df155ec5fa13e95ec3",
@@ -142,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "f100e271ee13d5c98d2a1eec",
@@ -153,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "ffce4b489d63576583664198",
@@ -164,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "54c0f3d233a157d6b918d835",
@@ -175,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "06f62909ed5981a47eb4ae1e",
@@ -186,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "2b0c0cb79a2f3121431d0fd0",
@@ -197,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "d0331df9366b5bed0e87deea",
@@ -208,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-05T20:35:39Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "758d5e11918527e1bf1edd7c",
@@ -351,7 +406,7 @@
       "publishedAt": "2026-12-05T05:05:00+00:00",
       "sourceDateText": "Sat, 05 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-05T07:55:33Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "4d4bc0fa74f229cefd1eb621",
@@ -362,7 +417,7 @@
       "publishedAt": "2026-12-05T00:20:06+00:00",
       "sourceDateText": "Sat, 05 Dec 2026 00:20:06 +0000",
       "firstSeenAt": "2026-12-05T07:55:33Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "eb014b986e43ecb4cc551693",
@@ -593,7 +648,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:20:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "19c95219cdd8d65d56b5c1f1",
@@ -604,7 +659,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:15:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "5a88fb60211d9efdbd97c037",
@@ -615,7 +670,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "b2cb55601e753464f5395fee",
@@ -626,7 +681,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:05:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "761071af80e362a06427ee72",
@@ -637,7 +692,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 17:55:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "33cefa19dc88da1658afcf6f",
@@ -648,7 +703,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 17:50:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "acc74fdab16313143c688116",
@@ -659,7 +714,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 17:45:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "76e4d33c37631dbfaed955df",
@@ -670,7 +725,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 17:30:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "a298367acda45962a4ea2ab4",
@@ -681,7 +736,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "418ff16de46b4bcf62598dd6",
@@ -692,7 +747,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "2da4d431d11f709959d566c8",
@@ -703,7 +758,7 @@
       "publishedAt": "2026-12-04T17:19:39+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 17:19:39 +0000",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "eee241915d7ac03e39f93046",
@@ -714,7 +769,7 @@
       "publishedAt": "2026-12-04T15:22:27+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 15:22:27 +0000",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "2f9e04fa91602b9436173876",
@@ -725,7 +780,7 @@
       "publishedAt": "2026-12-04T15:01:22+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 15:01:22 +0000",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "e11bc43321c13a95fdcd06f1",
@@ -1055,7 +1110,7 @@
       "publishedAt": "2026-12-04T05:05:00+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "e187ae8f054ed9d958c80655",
@@ -1066,7 +1121,7 @@
       "publishedAt": "2026-12-04T05:01:00+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 05:01:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "0a123112d543b26d25429f81",
@@ -1077,7 +1132,7 @@
       "publishedAt": "2026-12-03T21:14:28+00:00",
       "sourceDateText": "Thu, 03 Dec 2026 21:14:28 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "302721d0b0614541a374dac1",
@@ -1088,7 +1143,7 @@
       "publishedAt": "2026-12-03T19:27:00+00:00",
       "sourceDateText": "Thu, 03 Dec 2026 19:27:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-05T20:35:39Z"
+      "lastSeenAt": "2026-12-06T07:41:58Z"
     },
     {
       "id": "900b465420b3d60a205fa693",
@@ -21978,61 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-16T16:43:38Z",
       "lastSeenAt": "2026-10-17T04:34:24Z"
-    },
-    {
-      "id": "bf2b822c3a3d05283ee68e4c",
-      "title": "एनएचएआई ने सार्वजनिक धन की सुरक्षा के लिए चित्तौड़गढ़–उदयपुर राष्ट्रीय राजमार्ग परियोजना में मध्यस्थता मामले में सफलतापूर्वक अपना पक्ष रखा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324501",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-16T16:43:38Z",
-      "lastSeenAt": "2026-10-17T04:34:24Z"
-    },
-    {
-      "id": "5d94762f847a7331d9fa18cb",
-      "title": "खान मंत्रालय ने विशेष अभियान 6 के पहले पखवाड़े के दौरान सतत विकास के सर्वोत्तम तरीकों का प्रदर्शन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324453",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-16T16:43:38Z",
-      "lastSeenAt": "2026-10-17T04:34:24Z"
-    },
-    {
-      "id": "eb89485529be50c5abe33894",
-      "title": "विशेष अभियान संख्या 6 के अंतर्गत खाद्य एवं सार्वजनिक वितरण विभाग की मध्य अभियान प्रगति",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324506",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-16T16:43:38Z",
-      "lastSeenAt": "2026-10-17T04:34:24Z"
-    },
-    {
-      "id": "1d87e411476cb802313ad974",
-      "title": "केन्द्रीय गृह मंत्री श्री अमित शाह ने कहा - पंजाब आज नशे, गैंगस्टरवाद व संगठित अपराध के बढ़ते खतरे से जूझ रहा है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324402",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-16T16:43:38Z",
-      "lastSeenAt": "2026-10-16T21:16:03Z"
-    },
-    {
-      "id": "4a9289c04ac6243c17d3d0a4",
-      "title": "डीएफएस ने सार्वजनिक क्षेत्र के बैंकों, सार्वजनिक क्षेत्र की बीमा कंपनियों और सार्वजनिक वित्तीय संस्थानों के लिए आरक्षण नीति पर कार्यशाला का आयोजन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324460",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-16T16:43:38Z",
-      "lastSeenAt": "2026-10-16T16:43:38Z"
     }
   ]
 }
