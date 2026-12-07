@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T20:37:13Z",
+  "checkedAt": "2026-12-07T08:23:15Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-06T20:37:13Z",
-      "lastSuccessAt": "2026-12-06T20:37:13Z",
+      "checkedAt": "2026-12-07T08:23:15Z",
+      "lastSuccessAt": "2026-12-07T08:23:15Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-06T20:37:13Z",
-      "lastSuccessAt": "2026-12-06T20:37:13Z",
+      "checkedAt": "2026-12-07T08:23:15Z",
+      "lastSuccessAt": "2026-12-07T08:23:15Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,167 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-06T20:37:13Z",
-      "lastSuccessAt": "2026-12-06T20:37:13Z",
+      "checkedAt": "2026-12-07T08:23:15Z",
+      "lastSuccessAt": "2026-12-07T08:23:15Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "39efeb20b2865cc59a5157d4",
+      "title": "राष्ट्रीय हस्तशिल्प पुरस्कार: उत्कृष्टता को सम्मान और भारत की समृद्ध शिल्प विरासत का उत्सव",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346471",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "6ea82f5b06f3d4495a9e77a7",
+      "title": "प्रधानमंत्री ने अरुलमि‍गु सुब्रमण्यस्वामी मंदिर की अपनी यात्रा के दौरान दीया द्वारा तिरुप्पुगल के गायन को याद किया; उनके उज्ज्वल भविष्य के प्रयासों के लिए शुभकामनाएं दीं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346459",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "e79b7801bb40e7b23fdbb44f",
+      "title": "प्रधानमंत्री ने मदुरै यात्रा की झलकियां साझा कीं; आस्था के उत्साह, परंपरा की भव्यता और भगवान मुरुगन की शाश्वत महिमा का गुणगान किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346460",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "66c1be701c82dfb6f4bc6094",
+      "title": "प्रधानमंत्री ने कर्तव्य, पृथ्वी के संरक्षण और नागरिक सुरक्षा पर प्रकाश डालने वाला संस्कृत सुभाषितम् साझा किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346438",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "8b9bd807d16e6f07a8b6b884",
+      "title": "सतत विकास के लिए बायोचार का उपयोग",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346405",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "32a931143870686c56267720",
+      "title": "दूसरा स्वदेशी डाइविंग सपोर्ट पोत भारतीय नौसेना में शामिल होगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346414",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "a8f6212df1a9ffc8035459d9",
+      "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 07, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64138",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Mon, 07 Dec 2026 12:55:00",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "24989309d83261082886b3fc",
+      "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64137",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Mon, 07 Dec 2026 11:40:00",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "96bb3b834ce033572cd9479f",
+      "title": "Money Market Operations as on December 06, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64136",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Mon, 07 Dec 2026 11:05:00",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "46999f4bee51a8d83fa1f91a",
+      "title": "Money Market Operations as on December 05, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64135",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Mon, 07 Dec 2026 11:00:00",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "a6606e3598877ddae9e7ea79",
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 07, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64134",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Mon, 07 Dec 2026 10:30:00",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "d33e5403bb210004d40fcc06",
+      "title": "Money Market Operations as on December 04, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64133",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Mon, 07 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "61268f68d6631dfda838cb2a",
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-07T05:05:00+00:00",
+      "sourceDateText": "Mon, 07 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
+    {
+      "id": "4f9422a07ae9bc44077dfd9b",
+      "title": "A Greener Anatahan",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-07T05:00:00+00:00",
+      "sourceDateText": "Mon, 07 Dec 2026 05:00:00 +0000",
+      "firstSeenAt": "2026-12-07T08:23:15Z",
+      "lastSeenAt": "2026-12-07T08:23:15Z"
+    },
     {
       "id": "c3919b1cee96e127bd1df587",
       "title": "राष्ट्रीय अनुसूचित जाति आयोग ने नागपुर के सिम्बायोसिस लॉ स्कूल में बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
@@ -43,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "afd7e282dba8d40ff660dadf",
@@ -54,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "4d03500a32da286442088ee8",
@@ -65,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "b4add46a7b7a635ab1456339",
@@ -76,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "209763994a98f34debe205af",
@@ -87,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "a2c31ae337e8b9c8d3df3320",
@@ -98,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "985e42990bb6c17c60139ab2",
@@ -109,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "a3c80bad85bff43579950d2e",
@@ -120,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "68003d5bf5f5d96814d87d5a",
@@ -131,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "b4ef7244468ecd6e29e9ee4f",
@@ -142,7 +296,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "debbe5f0f3c9430a1b0da2c6",
@@ -153,7 +307,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "d8f93f29eb3e4d7ce8c9c4ac",
@@ -164,7 +318,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "16e1ec18556650165a3711c1",
@@ -175,7 +329,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "33a7dc1a2057023ed4c9e55d",
@@ -186,7 +340,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-06T20:37:13Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "9fbb441368557bdc34065882",
@@ -296,7 +450,7 @@
       "publishedAt": "2026-12-06T05:05:00+00:00",
       "sourceDateText": "Sun, 06 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-06T07:41:58Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "dd45821797ecd0167a8bef77",
@@ -615,7 +769,7 @@
       "publishedAt": "2026-12-05T05:05:00+00:00",
       "sourceDateText": "Sat, 05 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-05T07:55:33Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "4d4bc0fa74f229cefd1eb621",
@@ -626,7 +780,7 @@
       "publishedAt": "2026-12-05T00:20:06+00:00",
       "sourceDateText": "Sat, 05 Dec 2026 00:20:06 +0000",
       "firstSeenAt": "2026-12-05T07:55:33Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "eb014b986e43ecb4cc551693",
@@ -857,7 +1011,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:20:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "19c95219cdd8d65d56b5c1f1",
@@ -868,7 +1022,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:15:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "5a88fb60211d9efdbd97c037",
@@ -879,7 +1033,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "b2cb55601e753464f5395fee",
@@ -890,7 +1044,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 04 Dec 2026 19:05:00",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "761071af80e362a06427ee72",
@@ -967,7 +1121,7 @@
       "publishedAt": "2026-12-04T17:19:39+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 17:19:39 +0000",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "eee241915d7ac03e39f93046",
@@ -978,7 +1132,7 @@
       "publishedAt": "2026-12-04T15:22:27+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 15:22:27 +0000",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "2f9e04fa91602b9436173876",
@@ -989,7 +1143,7 @@
       "publishedAt": "2026-12-04T15:01:22+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 15:01:22 +0000",
       "firstSeenAt": "2026-12-04T20:55:31Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "e11bc43321c13a95fdcd06f1",
@@ -1319,7 +1473,7 @@
       "publishedAt": "2026-12-04T05:05:00+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "e187ae8f054ed9d958c80655",
@@ -1330,7 +1484,7 @@
       "publishedAt": "2026-12-04T05:01:00+00:00",
       "sourceDateText": "Fri, 04 Dec 2026 05:01:00 +0000",
       "firstSeenAt": "2026-12-04T07:58:47Z",
-      "lastSeenAt": "2026-12-06T20:37:13Z"
+      "lastSeenAt": "2026-12-07T08:23:15Z"
     },
     {
       "id": "0a123112d543b26d25429f81",
@@ -21879,160 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-17T15:39:53Z",
       "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "e4846f792cd14b2a851b7516",
-      "title": "उपचार एवं भावनात्मक कल्याण की एक यात्रा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324684",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "6042a041e5a97aea6db0daab",
-      "title": "भारत की अंतरिक्ष अर्थव्यवस्था 7–8 वर्ष में 40–45 अरब अमेरिकी डॉलर पहुंच जाएगी; प्रधानमंत्री मोदी द्वारा अंतरिक्ष क्षेत्र को खोलने के बाद डॉ. जितेन्द्र सिंह ने निजी निवेश में वृद्धि पर जोर दिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324745",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "eef98083109d69ffc0429cc8",
-      "title": "आईआईटीएम ने जलवायु विज्ञान को भारत के लिए सेवाओं में परिणत करने वाले मंच (सीएसआईएफ) की पहली हितधारक परामर्श बैठक का आयोजन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324713",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "8676ab95324c756faf8814d5",
-      "title": "श्री सी. पी. राधाकृष्णन ने संगीतकार देवा के निधन पर शोक व्यक्त किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324695",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "0f14fcca7a38b04e89ec0971",
-      "title": "एफएसएसएआई ने चाय के लिए कीटनाशक अवशेषों की वैज्ञानिक आधार पर निर्धारित सीमाएँ प्रस्तावित कीं, उपभोक्ता सुरक्षा के प्रति अपनी प्रतिबद्धता की पुष्टि की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324763",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-17T15:39:53Z"
-    },
-    {
-      "id": "1a8b9b6d2cf5c92f2d7b009f",
-      "title": "एडमिरल संजय वात्स्यायन, एफओसी-इन-सी (डब्ल्यूएनसी) द्वारा प्रोजेक्ट सीबर्ड इंफ्रास्ट्रक्चर का उद्घाटन",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324680",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-17T15:39:53Z"
-    },
-    {
-      "id": "5f6b3c1ed7b917709790d997",
-      "title": "एफएसएसएआई ने छह महीने तक के शिशुओं के उत्पादों में सुक्रोज और फ्रुक्टोज मिलाने पर प्रतिबंध लगाकर शिशु पोषण मानकों को सख्त करने की दिशा में कदम उठाया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324669",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-17T15:39:53Z"
-    },
-    {
-      "id": "c565aa6ee6f244cae15ffed7",
-      "title": "कश्मीर को जोड़ना: विकास के लिए बुनियादी ढाँचे का निर्माण",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324630",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-17T15:39:53Z"
-    },
-    {
-      "id": "7d3d7db600124d7a285d68f6",
-      "title": "प्रधानमंत्री ने नवरात्रि के दौरान मां कालरात्रि की प्रार्थना की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324625",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-17T10:50:30Z"
-    },
-    {
-      "id": "c9af2077ffb7c38fbdfc98d0",
-      "title": "आईडीबीआई में सरकार की हिस्सेदारी से संबंधित विधायी घटनाक्रमों पर स्पष्टीकरण",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324619",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-17T10:50:30Z"
-    },
-    {
-      "id": "6e760718fe1312033ce8769a",
-      "title": "भारतीय नौसेना ने अपने पहले स्वदेशी बहुउद्देशीय पोत आईएनएस समर्थक को बेड़े में शामिल किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324620",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-17T10:50:30Z"
-    },
-    {
-      "id": "ea72f3134666360137771924",
-      "title": "प्रधानमंत्री ने राष्ट्रीय सुरक्षा गार्ड के स्थापना दिवस पर कर्मियों को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324636",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-17T10:50:30Z"
-    },
-    {
-      "id": "02e7060f83870b9ceb074b10",
-      "title": "स्वच्छता विशेष अभियान 6 के अंतर्गत डीएआरई/आईसीएआर ने स्वच्छता के प्रति जागरूकता बढ़ाई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324666",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-17T10:50:30Z"
-    },
-    {
-      "id": "e1b9f2d4fdbd304b9441d9f6",
-      "title": "APOD: 2026 October 17 – 3D 67P",
-      "url": "https://science.nasa.gov/image-article/apod-2026-october-17-3d-67p/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-17T04:05:00+00:00",
-      "sourceDateText": "Sat, 17 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-17T10:50:30Z",
-      "lastSeenAt": "2026-10-19T22:24:23Z"
     }
   ]
 }
