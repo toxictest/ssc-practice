@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T08:23:15Z",
+  "checkedAt": "2026-12-08T02:09:55Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-07T08:23:15Z",
-      "lastSuccessAt": "2026-12-07T08:23:15Z",
+      "checkedAt": "2026-12-08T02:09:55Z",
+      "lastSuccessAt": "2026-12-08T02:09:55Z",
       "count": 20,
       "error": null
     },
@@ -16,24 +16,244 @@
       "id": "rbi",
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
-      "ok": true,
-      "checkedAt": "2026-12-07T08:23:15Z",
+      "ok": false,
+      "checkedAt": "2026-12-08T02:09:55Z",
       "lastSuccessAt": "2026-12-07T08:23:15Z",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTP Error 418: Unknown Code"
     },
     {
       "id": "nasa",
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
-      "ok": true,
-      "checkedAt": "2026-12-07T08:23:15Z",
+      "ok": false,
+      "checkedAt": "2026-12-08T02:09:55Z",
       "lastSuccessAt": "2026-12-07T08:23:15Z",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "Oversized XML or prohibited DTD/entity declaration"
     }
   ],
   "items": [
+    {
+      "id": "bdccd5ac630c8eddb210f34c",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने द इंडिया बिएनाले’ 26 का उद्घाटन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346839",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "ce7328275aa02a6ddd99d407",
+      "title": "वाणिज्य और उद्योग मंत्री श्री पीयूष गोयल ने आईआईएफटी के स्नातकों से आग्रह किया कि वे वैश्विक व्यापार विशेषज्ञता का लाभ उठाकर भारत के व्यापारिक संबंधों को मजबूत करें",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346841",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "47c2cd0ec2222e53f72668b0",
+      "title": "श्रम एवं रोजगार मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346840",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "cf4a9eb2dd11e89d4e82d184",
+      "title": "विधि कार्य विभाग ने सरकारी मुकदमों के कुशल एवं प्रभावी प्रबंधन विषय पर सम्मेलन आयोजित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346836",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "1a060df1420dfe8e1746bac8",
+      "title": "नई दिल्ली में ‘द इंडिया बिएनाले-26’ के उद्घाटन के अवसर पर प्रधानमंत्री के संबोधन का मूल पाठ",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346783",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "2d373c9bb8cf290b89034f57",
+      "title": "देशव्यापी ‘नशा मुक्त भारत क्विज़’ में 9,000 से अधिक प्रतिभागी शामिल हुए; मंत्रालय ने नकद पुरस्कार और प्रमाण पत्र देकर व्यापक भागीदारी को प्रोत्साहित किया; 18 वर्ष और उससे अधिक आयु के प्रतिभागियो के लिए 31 दिसंबर 2026 तक प्रतियोगिता खुली",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346824",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "31eae4afc7fc35b8701cb22a",
+      "title": "वाणिज्यिक कोयला खदान नीलामी के 16वें दौर के पहले दिन सात खदानों की नीलामी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346835",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "9738c6e180a46dc07f659160",
+      "title": "मध्य प्रदेश रेरा के अध्यक्ष ने भूमि संसाधन विभाग के साथ महाराष्ट्र के 'प्रेजेंस-लेस' संपत्ति पंजीकरण मॉडल पर चर्चा की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346810",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "ee37619ff34b92fd1a621471",
+      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह को आज 'सशस्त्र सेना झंडा दिवस' के अवसर पर 'केन्द्रीय सैनिक बोर्ड' के एक प्रतिनिधिमंडल ने लघु ध्वज भेंट किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346744",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "f76aa43475655c2c4987ca4b",
+      "title": "भारत और कनाडा ने नई भारत-कनाडा मंत्रीस्तरीय ऊर्जा वार्ता की बैठक की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346768",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "d7eb39f6148fff7faeb149f7",
+      "title": "काशी तमिल संगमम 5.0 का 10वां दिन: उत्तर प्रदेश के 200 से अधिक छात्रों ने राष्ट्रीय पुस्तक न्यास, भारत द्वारा आयोजित शैक्षिक और रचनात्मक गतिविधियों में भाग लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346792",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "aea04e690730cc06d74904e4",
+      "title": "क्षमता निर्माण आयोग ने नई दिल्ली में भविष्य के लिए तैयार लोक अधिकारियों पर वैश्विक संवाद आयोजित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346762",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "48563cc9899c543f37f38d5d",
+      "title": "काशी तमिल संगमम 5.0 का 10वां दिन: तमिलनाडु के कारीगरों और पेशेवरों वाले प्रतिनिधिमंडल के 5वें समूह ने वाराणसी के ऐतिहासिक स्थलों का दौरा किया और बीएचयू में आयोजित शैक्षणिक कार्यक्रम में भाग लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346778",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "81a4c9525a923c680d2af00d",
+      "title": "केंद्रीय नागर विमानन मंत्री श्री किंजरापु राममोहन नायडू ने आरजीएनएयू के तीसरे दीक्षांत समारोह की शोभा बढ़ाई; 69 विद्यार्थियों को डिग्री और डिप्लोमा प्रदान किए गए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346766",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "8e1f1035bef480e3f8a8661a",
+      "title": "जीवन का पुनर्निर्माण",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346752",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "d63c3fd1d0572b3409893d0f",
+      "title": "विंग कमांडर खुशबू गुप्ता ने इतिहास रचा; वह भारतीय वायु सेना में फ्रंटलाइन ऑपरेशनल हेलीकॉप्टर यूनिट की कमान संभालने वाली पहली महिला अधिकारी बनीं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346764",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "37e023bf1371cf7d025db0a6",
+      "title": "उपराष्ट्रपति ने श्री जगदंबिका पाल के संसदीय भाषणों के संकलन ‘धम्म-चक्र की विरासत’ पुस्तक का विमोचन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346753",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "14a8e2514d922136177fc412",
+      "title": "वैज्ञानिक आकांक्षाओं को बढ़ावा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346750",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "94b06e120afb334f578ba30f",
+      "title": "राष्ट्रीय सीमेंट एवं भवन निर्माण सामग्री परिषद द्वारा उन्नत कंक्रीट प्रौद्योगिकी पर छह महीने का ऑनलाइन प्रमाणन कार्यक्रम संपन्न",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346745",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
+    {
+      "id": "4c2616dc982fd8d9535b6b64",
+      "title": "रक्षा मंत्री एक सीएसआर कॉन्क्लेव में शामिल होंगे; सम्मेलन का उद्देश्य पूर्व सैनिकों और उनके आश्रितों के कल्याण के लिए रक्षा मंत्रालय के पूर्व सैनिक कल्याण विभाग की विभिन्न गतिविधियों में कॉर्पोरेट जगत की भागीदारी को बढ़ावा देना है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346751",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-08T02:09:55Z",
+      "lastSeenAt": "2026-12-08T02:09:55Z"
+    },
     {
       "id": "39efeb20b2865cc59a5157d4",
       "title": "राष्ट्रीय हस्तशिल्प पुरस्कार: उत्कृष्टता को सम्मान और भारत की समृद्ध शिल्प विरासत का उत्सव",
@@ -21813,226 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-18T11:14:30Z",
       "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "d2ea744e041811b6b86940a5",
-      "title": "माई भारत–एनएसएस ने 'योग एवं आत्मरक्षा दिवस' के राष्ट्रव्यापी आयोजन के साथ 'नशा मुक्त युवा अभियान' के दूसरे माह की शुरुआत की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324853",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-18T11:14:30Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "e93baec3967afbd544127dd0",
-      "title": "प्रधानमंत्री ने मोरबी की राजमाता विजयकुंवरबा के निधन पर दुख व्यक्त किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324843",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-18T11:14:30Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "647cccf9951ee2c3385a6e74",
-      "title": "ब्रिटेन के प्लायमाउथ के पास अभ्यास कोंकण-2026 संपन्न",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324844",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-18T11:14:30Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "39e132054eaf69eb1bddb20e",
-      "title": "APOD: 2026 October 18 – Sonified: Eagle Nebula Pillars",
-      "url": "https://science.nasa.gov/image-article/apod-2026-october-18-sonified-eagle-nebula-pillars/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-18T04:05:00+00:00",
-      "sourceDateText": "Sun, 18 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-18T11:14:30Z",
-      "lastSeenAt": "2026-10-19T22:24:23Z"
-    },
-    {
-      "id": "6bea3d1807868c2e0d61c569",
-      "title": "AIIA ने दो समझौता ज्ञापनों, प्रमुख अकादमिक प्रकाशनों और डिजिटल पहलों के साथ मनाया अपना 10वाँ स्थापना दिवस",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324809",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T20:40:07Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "b5e88ef162e32e7e49128c27",
-      "title": "राष्ट्रीय जैव विविधता प्राधिकरण (एनबीए) ने पहुंच और लाभ साझाकरण व्यवस्था के अंतर्गत 29 राज्य जैव विविधता परिषदों और एक केंद्र शासित प्रदेश जैव विविधता परिषद को 1.19 करोड़ रुपये वितरित किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324807",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T20:40:07Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "5db5a3fee66a5aec8531515d",
-      "title": "सीएक्यूएम ने फिरोजपुर और फरीदकोट में धान की पराली के प्रबंधन संबंधी उपायों की समीक्षा की; फसल अवशेष प्रबंधन (सीआरएम) मशीनरी की समय पर उपलब्धता और किसानों को सहायता प्रदान करने पर जोर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324805",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T20:40:07Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "5812061219624ff015216bdf",
-      "title": "विश्व रजोनिवृत्ति दिवस 2026: आयुर्वेद रजोनिवृत्ति स्वास्थ्य के लिए समग्र दृष्टिकोण को बढ़ावा देता है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324803",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T20:40:07Z",
-      "lastSeenAt": "2026-10-18T11:14:30Z"
-    },
-    {
-      "id": "2874ce7ad097ac77351d6456",
-      "title": "केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) ने मिशन युवा रक्षा के अंतर्गत एमपी के युवाओं के लिए मादक पदार्थों के खिलाफ पांच जागरूकता कार्यक्रमों का आयोजन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324796",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-19T04:48:08Z"
-    },
-    {
-      "id": "795e65cc91ab1a935ccc445d",
-      "title": "शिल्प समागम मेला 2026-मैसूर, कर्नाटक",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324782",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T15:55:20Z"
-    },
-    {
-      "id": "a67d0a79ddb7ae9663724e56",
-      "title": "137 कैंसर रोधी दवाओं पर व्यापार मार्जिन का युक्तिकरण",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324770",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T11:14:30Z"
-    },
-    {
-      "id": "6aee564909769980f1be162a",
-      "title": "पहला प्रशिक्षण स्क्वाड्रन सेशेल्स से रवाना, समुद्री सहयोग को और प्रगाढ़ किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324768",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T11:14:30Z"
-    },
-    {
-      "id": "e9dbe25cb04bcb32365b6b85",
-      "title": "निर्यात के अवसरों को बढ़ावा देने के लिए वाणिज्य विभाग ने जयपुर में ‘मुक्त व्यापार समझौतों का लाभ उठाने’ विषय पर जागरूकता कार्यक्रम आयोजित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324761",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T11:14:30Z"
-    },
-    {
-      "id": "f2126365602e4df0203333b7",
-      "title": "सीएक्यूएम ने एनसीआर में अनुपालन स्थिति और प्रवर्तन कार्रवाइयों की समीक्षा की; 25.09.2026 से 09.10.2026 के बीच 124 निरीक्षण किए गए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324760",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T11:14:30Z"
-    },
-    {
-      "id": "f4e6bfda337647e459e63092",
-      "title": "केंद्रीय युवा कार्यक्रम एवं खेल मंत्री डॉ. मनसुख मांडविया ने गुजरात में ‘विकसित भारत युवा संवाद’ के दौरान युवाओं को वर्ष 2047 तक विकसित भारत की परिकल्पना का मशाल वाहक बताया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324747",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T11:14:30Z"
-    },
-    {
-      "id": "1782675ebf83cf596af6ff9c",
-      "title": "माननीय सर्वोच्च न्यायालय ने जुलाई 2026 के दौरान दिल्ली के जंतर-मंतर और दिल्ली के बाहर विभिन्न स्थानों पर हुई हिंसा की घटनाओं के सभी पहलुओं की जांच करने हेतु एक उच्चाधिकार प्राप्त जांच समिति (एचपीईसी) का गठन किया था",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324754",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "914d91964a39ab33b62d1d62",
-      "title": "मंत्रालय और इसके क्षेत्रीय कार्यालयों ने स्वच्छता ही सेवा अभियान 2026 में सक्रिय रूप से भाग लिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324716",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "2b422aff1195ae672d74e462",
-      "title": "वंदे मातरम् के 150 गौरवशाली वर्ष पूर्ण होने पर युवा संवाद कार्यक्रम में शामिल हुए श्री शिवराज सिंह चौहान, सात राज्यों के युवाओं के साथ किया पौधारोपण",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324676",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "0379525f1a6e02d4e76f084f",
-      "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने ‘खेत बचाओ अभियान’ की तैयारियों की समीक्षा की; 22 अक्टूबर से 30 नवंबर तक चलेगा अभियान",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324673",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
-    },
-    {
-      "id": "435ef5dd409bc1f2026f65e1",
-      "title": "समानता और गरिमापूर्ण जीवन की ओर महाराष्ट्र के अनिकेत अधिक सपकाल और मीनाक्षी हनुमंत पटोले की जीवन-यात्रा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2324779",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-17T15:39:53Z",
-      "lastSeenAt": "2026-10-18T04:40:15Z"
     }
   ]
 }
