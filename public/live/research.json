@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T18:38:19Z",
+  "checkedAt": "2026-12-09T11:33:53Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-08T18:38:19Z",
-      "lastSuccessAt": "2026-12-08T18:38:19Z",
+      "checkedAt": "2026-12-09T11:33:53Z",
+      "lastSuccessAt": "2026-12-09T11:33:53Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-08T18:38:19Z",
-      "lastSuccessAt": "2026-12-08T18:38:19Z",
+      "checkedAt": "2026-12-09T11:33:53Z",
+      "lastSuccessAt": "2026-12-09T11:33:53Z",
       "count": 10,
       "error": null
     },
@@ -26,14 +26,399 @@
       "id": "nasa",
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
-      "ok": false,
-      "checkedAt": "2026-12-08T18:38:19Z",
-      "lastSuccessAt": "2026-12-07T08:23:15Z",
-      "count": 0,
-      "error": "Oversized XML or prohibited DTD/entity declaration"
+      "ok": true,
+      "checkedAt": "2026-12-09T11:33:53Z",
+      "lastSuccessAt": "2026-12-09T11:33:53Z",
+      "count": 10,
+      "error": null
     }
   ],
   "items": [
+    {
+      "id": "63676f9e14f75822be29369b",
+      "title": "केंद्रीय विधि एवं न्याय मंत्री श्री अर्जुन राम मेघवाल ने वीडियो कॉन्फ्रेंसिंग के माध्यम से शंघाई सहयोग संगठन (एससीओ) के न्याय मंत्रियों की 13वीं बैठक को संबोधित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347525",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "fd72f317a9a3e7ed0742d453",
+      "title": "प्रधानमंत्री ने सत्य, धर्म, न्याय और सभी प्राणियों के प्रति असीम करुणा उजागर करने वाला संस्कृत सुभाषितम साझा किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347520",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "13fc862157a90787cef8a035",
+      "title": "केंद्रीय मंत्रिमंडल ने 2027 सीजन के लिए खोपरा के न्यूनतम समर्थन मूल्य (एमएसपी) को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347524",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "083e84555889066baa4b3ce4",
+      "title": "केंद्रीय मंत्रिमंडल ने 2027 सीजन के लिए खोपरा के न्यूनतम समर्थन मूल्य (एमएसपी) को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347522",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "c967772d26b01d756a32ce5c",
+      "title": "केंद्रीय मंत्रिमंडल ने पश्चिम बंगाल और झारखंड राज्यों के 3 जिलों को कवर करने वाली एक मल्टीट्रैकिंग परियोजना को मंजूरी दी, जिससे भारतीय रेलवे के मौजूदा नेटवर्क में लगभग 59 किलोमीटर की वृद्धि होगी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347519",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "9d258ac3c63bee3437e1a943",
+      "title": "केंद्रीय मंत्रिमंडल ने पश्चिम बंगाल और झारखंड राज्यों के 3 जिलों को कवर करने वाली एक मल्टीट्रैकिंग परियोजना को मंजूरी दी, जिससे भारतीय रेलवे के मौजूदा नेटवर्क में लगभग 59 किलोमीटर की वृद्धि होगी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347517",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "e1304c02bd701c134c454866",
+      "title": "कैबिनेट ने भारत की विरासत के स्वरूप को बदलने के लिए राष्ट्रीय विरासत सार्वजनिक-निजी भागीदारी नीति को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347487",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "21fc08f5320b9b0d008879e3",
+      "title": "कैबिनेट ने भारत की विरासत के स्वरूप को बदलने के लिए राष्ट्रीय विरासत सार्वजनिक-निजी भागीदारी नीति को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347469",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "8fe5e9e84e27cbc861fe9150",
+      "title": "केंद्रीय मंत्रिमंडल ने 10 वर्षों (वित्त वर्ष 2026-27 से वित्त वर्ष 2035-36) की अवधि के लिए कुल 8,872 करोड़ रुपये के परिव्यय के साथ सागरमाला 2.0 को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347516",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "8aebe962ee0e1ac72c4768c0",
+      "title": "केंद्रीय मंत्रिमंडल ने 10 वर्षों (वित्त वर्ष 2026-27 से वित्त वर्ष 2035-36) की अवधि के लिए कुल 8,872 करोड़ रुपये के परिव्यय के साथ सागरमाला 2.0 को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347515",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "cdd7824cf28f689e4a2c7895",
+      "title": "केंद्रीय मंत्रिमंडल ने 16वें वित्त आयोग चक्र (वित्त वर्ष 2026-27 से 2030-31) के दौरान पूर्वोत्तर क्षेत्र विकास मंत्रालय की केंद्रीय क्षेत्र की योजनाओं को जारी रखने की मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347485",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "94fba727274802ea62b3005f",
+      "title": "केंद्रीय मंत्रिमंडल ने 16वें वित्त आयोग चक्र (वित्त वर्ष 2026-27 से 2030-31) के दौरान पूर्वोत्तर क्षेत्र विकास मंत्रालय की केंद्रीय क्षेत्र की योजनाओं को जारी रखने की मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347482",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "206829842b65e33789c1f7db",
+      "title": "राष्ट्रीय मानवाधिकार आयोग (एनएचआरसी) के अध्यक्ष न्यायमूर्ति वी. रामासुब्रमणियन का मानवाधिकार दिवस की पूर्व संध्या पर संदेश",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347521",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "8bd02955199073146530bb64",
+      "title": "केंद्रीय स्वास्थ्य मंत्रालय ने 30 जनवरी, 2026 से पहले ऑटिज्म स्पेक्ट्रम डिसऑर्डर के लिए स्टेम सेल थेरेपी प्राप्त करने वाले मरीजों के पंजीकरण पर सार्वजनिक सूचना जारी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347453",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "1a685100ad04eb5c4a0ff58c",
+      "title": "राष्ट्रीय होम्योपैथी आयोग ने होम्योपैथी शिक्षा और विद्यार्थी विकास को सुदृढ़ करने के लिए चार प्रमुख पहलों को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347458",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "db9ea2c291a98ce691634fa6",
+      "title": "भारत के उपराष्ट्रपति ने रोमानिया की सीनेट के अध्यक्ष से भेंट की : द्विपक्षीय संबंधों और संसदीय सहयोग को सुदृढ़ करने पर चर्चा हुई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347507",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "9d93ee6714641a85b1b30109",
+      "title": "खेलो इंडिया युवा खेल 2026 का भव्य उद्घाटन समारोह 11 दिसंबर को हैदराबाद में होगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347414",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "0f90856e821b5788273cc81f",
+      "title": "आत्मनिर्भर भारत : रक्षा मंत्रालय ने 32 भारतीय तटरक्षक डोर्नियर विमानों के लिए उन्नत इलेक्ट्रो ऑप्टिकल इन्फ्रारेड प्रणाली की खरीद, स्थापना और एकीकरण के लिए हिंदुस्तान एयरोनॉटिक्स के साथ 650 करोड़ रुपये का अनुबंध किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347427",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "f9e97071414fad10356806c7",
+      "title": "जीईएम ने दिल्ली-अमृतसर-कटरा एक्सप्रेसवे के किनारे गैर-ईंधन खुदरा सुविधाओं के विकास के लिए इंडियन ऑयल कॉर्पोरेशन लिमिटेड की फॉरवर्ड नीलामी को सुगम बनाया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347379",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "5ac825a43b279eb2c90adb12",
+      "title": "समुद्री सहयोग को मजबूत करने के लिए भारतीय तटरक्षक बल और रॉयल ओमान पुलिस तटरक्षक बल के बीच 7वीं उच्चस्तरीय बैठक संपन्न",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347376",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "52ad9ae5457b10315631c1f2",
+      "title": "Treasury Bills: Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 09 Dec 2026 14:40:00",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "f21f80aa7a9c53d815b1438f",
+      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64155",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 09 Dec 2026 13:10:00",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "6aa6b0b48186c966a15d8ff5",
+      "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 09 Dec 2026 13:00:00",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "975da060c1064b36ce9fa931",
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad – Extension of Period",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 09 Dec 2026 12:10:00",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "7ea90cf42555326ac8cdac5b",
+      "title": "Money Market Operations as on December 08, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64152",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 09 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "2ed31f850f57be98dd7706d1",
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-09T05:05:00+00:00",
+      "sourceDateText": "Wed, 09 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "12825387c56c3c15623459c9",
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-09T05:01:00+00:00",
+      "sourceDateText": "Wed, 09 Dec 2026 05:01:00 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "7c2082bc065fb40f2efa4df2",
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-09T02:03:37+00:00",
+      "sourceDateText": "Wed, 09 Dec 2026 02:03:37 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "3dc38548930ab9a4bc8acf73",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-08T22:09:10+00:00",
+      "sourceDateText": "Tue, 08 Dec 2026 22:09:10 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "c864ff376c756f7b2f3e0f33",
+      "title": "December 2026 Satellite Puzzler",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-08T22:08:54+00:00",
+      "sourceDateText": "Tue, 08 Dec 2026 22:08:54 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "a6b23be878cebe568d90a089",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-08T21:00:31+00:00",
+      "sourceDateText": "Tue, 08 Dec 2026 21:00:31 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "16f3f13f8e757106a7c3f8d4",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-08T18:04:11+00:00",
+      "sourceDateText": "Tue, 08 Dec 2026 18:04:11 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "fa2a8308cb7db75217ef9fa9",
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-08T18:00:51+00:00",
+      "sourceDateText": "Tue, 08 Dec 2026 18:00:51 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "56bc36eb0cf1dad2303e0e1f",
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-08T17:50:34+00:00",
+      "sourceDateText": "Tue, 08 Dec 2026 17:50:34 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
+    {
+      "id": "ef5f689388072b62771d3abd",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-08T17:49:50+00:00",
+      "sourceDateText": "Tue, 08 Dec 2026 17:49:50 +0000",
+      "firstSeenAt": "2026-12-09T11:33:53Z",
+      "lastSeenAt": "2026-12-09T11:33:53Z"
+    },
     {
       "id": "0791db95132861e9b1cdd125",
       "title": "भारत और यूनाइटेड किंगडम को अपने ऐतिहासिक संबंधों को नई गति देने के लिए संसदीय सहयोग को और गहरा करना चाहिए: लोक सभा अध्यक्ष",
@@ -263,7 +648,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 08 Dec 2026 16:30:00",
       "firstSeenAt": "2026-12-08T18:38:19Z",
-      "lastSeenAt": "2026-12-08T18:38:19Z"
+      "lastSeenAt": "2026-12-09T11:33:53Z"
     },
     {
       "id": "8ab2d6800c5b655b27d00c11",
@@ -274,7 +659,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 08 Dec 2026 16:05:00",
       "firstSeenAt": "2026-12-08T18:38:19Z",
-      "lastSeenAt": "2026-12-08T18:38:19Z"
+      "lastSeenAt": "2026-12-09T11:33:53Z"
     },
     {
       "id": "0d1f179f2520fcbc82ecaee1",
@@ -285,7 +670,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 08 Dec 2026 15:25:00",
       "firstSeenAt": "2026-12-08T18:38:19Z",
-      "lastSeenAt": "2026-12-08T18:38:19Z"
+      "lastSeenAt": "2026-12-09T11:33:53Z"
     },
     {
       "id": "4862d3cdbd522088c7377aee",
@@ -296,7 +681,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 08 Dec 2026 14:55:00",
       "firstSeenAt": "2026-12-08T18:38:19Z",
-      "lastSeenAt": "2026-12-08T18:38:19Z"
+      "lastSeenAt": "2026-12-09T11:33:53Z"
     },
     {
       "id": "b5089c8ae05b794baf8280e6",
@@ -307,7 +692,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 08 Dec 2026 10:30:00",
       "firstSeenAt": "2026-12-08T18:38:19Z",
-      "lastSeenAt": "2026-12-08T18:38:19Z"
+      "lastSeenAt": "2026-12-09T11:33:53Z"
     },
     {
       "id": "6d3f7a1f2ecc6effe6158e16",
@@ -21648,391 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-19T22:24:23Z",
       "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "393f0c9b194e5c22970e7c8a",
-      "title": "सम्मिलित रक्षा सेवा परीक्षा (II), 2026 – लिखित परीक्षा परिणाम की घोषणा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325341",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "de824fa9112c1d8464fdd328",
-      "title": "केन्‍द्रीय मंत्री डॉ. वीरेन्‍द्र कुमार ने सामाजिक न्याय और अधिकारिता मंत्रालय के अंतर्गत आने वाले प्रभागों, ब्यूरो और संस्थानों के कामकाज की समीक्षा की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325342",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "7369409a47dcfe2131c577d6",
-      "title": "भारत और सऊदी अरब ने द्विपक्षीय विद्युत इंटरकनेक्शन पहल पर चर्चा की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325285",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "f9655591390c2c6f2fc36c95",
-      "title": "भारत और ऑस्ट्रेलिया के बीच संयुक्त सैन्य अभ्यास ‘ऑस्ट्राहिंद’ के पांचवें संस्करण की शुरुआत तिरुवनंतपुरम में हुई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325343",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "ecdcae54ca565d3ab9083408",
-      "title": "सीएसआईआर-एनआईएससीपीआर ने पुस्तकालयों के लिए लाइब्रेरी ऑटोमेशन, डिजिटाइजेशन और आर्टिफिशियल इंटेलिजेंस पर दो सप्ताह का कौशल प्रशिक्षण कार्यक्रम सफलतापूर्वक संपन्न किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325284",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "c2b7917d060136757ac82159",
-      "title": "भारत-न्यूजीलैंड मुक्त व्यापार समझौता (एफटीए) 20 अक्टूबर 2026 को विजय दशमी के अवसर पर लागू होगा, जिससे भारतीय निर्यातकों के लिए नए अवसर खुलेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325286",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "4e54fdef4dc0c49a3e97edd0",
-      "title": "वित्तीय समावेशन (एफआई) योजनाओं का व्यापक अभियान 21 अक्टूबर 2026 से 31 दिसंबर 2026 तक जारी रहेगा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325262",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T04:56:51Z"
-    },
-    {
-      "id": "f054d002c3fd193888db70aa",
-      "title": "दशहरा की पूर्व संध्या पर भारत की राष्ट्रपति की शुभकामनाएं",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325229",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T04:56:51Z"
-    },
-    {
-      "id": "4014a866e04629032865dcf3",
-      "title": "भारतीय मानक ब्यूरो (बीआईएस) ने गुणवत्ता मानकों के साथ आयुष (आयुष) को बढ़ावा देने के लिए देशव्यापी संवाद सत्रों का आयोजन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325292",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T04:56:51Z"
-    },
-    {
-      "id": "bbda74848030d2b798e1895d",
-      "title": "नमस्ते के अंतर्गत सफलता की एक कहानी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325243",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T04:56:51Z"
-    },
-    {
-      "id": "7c1b9a9647f102d424908b48",
-      "title": "विशेष अभियान 6.0 के अंतर्गत सर्वोत्तम कार्यप्रणालियों को अपनाना: महिला एवं बाल विकास मंत्रालय के वरिष्ठ अधिकारियों के लिए कृत्रिम बुद्धिमत्ता कार्यशाला का आयोजन",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325242",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T04:56:51Z"
-    },
-    {
-      "id": "00d4abe74620b68835514f12",
-      "title": "केंद्रीय सामाजिक न्याय अधिकारिता सचिव श्री सुधांश पंत ने कर्नाटक के मैसूरु में केंद्र सरकार की प्रमुख योजनाओं, कार्यक्रमों, पहलों की समीक्षा की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325245",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-19T22:24:23Z"
-    },
-    {
-      "id": "e6f31747f4b39709ff524b91",
-      "title": "स्वावलंबन 2026 - पूर्वावलोकन प्रेस वार्ता",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325258",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-19T22:24:23Z"
-    },
-    {
-      "id": "37b54f0f2558901f505e8b9c",
-      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on October 21, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63833",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Mon, 19 Oct 2026 19:05:00",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-22T04:56:05Z"
-    },
-    {
-      "id": "6cab8ea372fc6c9dbee3b31f",
-      "title": "NASA Improves Shock, Vibration Analysis",
-      "url": "https://www.nasa.gov/centers-and-facilities/kennedy/nasa-improves-shock-vibration-analysis/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-19T19:28:32+00:00",
-      "sourceDateText": "Mon, 19 Oct 2026 19:28:32 +0000",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T21:41:07Z"
-    },
-    {
-      "id": "e15503340f1d14f14895e9f7",
-      "title": "Software",
-      "url": "https://www.nasa.gov/centers-and-facilities/glenn/acoustics-software/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-19T18:11:40+00:00",
-      "sourceDateText": "Mon, 19 Oct 2026 18:11:40 +0000",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T17:14:07Z"
-    },
-    {
-      "id": "134d7d2f1a2e8c4cf0f1643a",
-      "title": "Experimental Facilities",
-      "url": "https://www.nasa.gov/centers-and-facilities/glenn/acoustics-experimental-facilities/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-19T18:08:52+00:00",
-      "sourceDateText": "Mon, 19 Oct 2026 18:08:52 +0000",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T17:14:07Z"
-    },
-    {
-      "id": "a66ace63ea8798dc317d813e",
-      "title": "NASA’s Simulated Mars Crew Marks One Year Inside Habitat",
-      "url": "https://www.nasa.gov/humans-in-space/nasas-simulated-mars-crew-marks-one-year-inside-habitat/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-19T18:01:51+00:00",
-      "sourceDateText": "Mon, 19 Oct 2026 18:01:51 +0000",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "c6f3ba05ddf4993df9adc494",
-      "title": "Instrumentation",
-      "url": "https://www.nasa.gov/centers-and-facilities/glenn/acoustics-instrumentation/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-19T16:37:45+00:00",
-      "sourceDateText": "Mon, 19 Oct 2026 16:37:45 +0000",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "fbdb630466dd91a3bd9dc628",
-      "title": "Martian Dawn",
-      "url": "https://www.nasa.gov/image-article/martian-dawn/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-19T16:03:51+00:00",
-      "sourceDateText": "Mon, 19 Oct 2026 16:03:51 +0000",
-      "firstSeenAt": "2026-10-19T22:24:23Z",
-      "lastSeenAt": "2026-10-20T11:45:11Z"
-    },
-    {
-      "id": "a4c5b80348e1ba9c2597f76e",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह पुलिस स्मृति दिवस के उपलक्ष्य में बुधवार, 21 अक्टूबर 2026 को नई दिल्ली स्थित राष्ट्रीय पुलिस स्मारक पर शहीद पुलिसकर्मियों को श्रद्धांजलि अर्पित करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325197",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T22:24:23Z"
-    },
-    {
-      "id": "5374dde63972603d46c68945",
-      "title": "गुजरात के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325219",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T22:24:23Z"
-    },
-    {
-      "id": "5e0f4ffa7f2536d31e142d47",
-      "title": "रक्षा सचिव ने डीबीआईएम-अनुपालक रक्षा मंत्रालय और रक्षा विभाग की संशोधित वेबसाइट लॉन्च की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325212",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T22:24:23Z"
-    },
-    {
-      "id": "3bf8de2296985f3be57f1878",
-      "title": "एनएफएससी फैलोशिप",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325222",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "c9f40159a7bf09b85f7c2c9d",
-      "title": "केंद्रीय मंत्री जितेंद्र सिंह ने नई दिल्ली स्थित कर्तव्य भवन-3, में कार्यस्थल शिशु देखभाल केंद्र और रक्तदान शिविर का उद्घाटन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325225",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "fc55080597a27eb5219cbd7c",
-      "title": "विशेष स्वच्छता अभियान 6.0 ने 17 दिनों में तीन गुना अधिक स्वच्छता अभियान स्थलों का रिकॉर्ड बनाया और 491.28 करोड़ रुपये की कमाई की, यह विशेष अभियान 5.0 से अधिक की राशि है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325199",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "003bcf194a812000d9af1642",
-      "title": "राष्ट्रीय राजमार्ग यूजर्स के अनुभव को बेहतर बनाने के लिए राष्ट्रीय राजमार्ग प्राधिकरण ने राजमार्गयात्रा ऐप पर टोल प्लाजा फीडबैक फीचर शुरू की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325221",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "a293ba87e27d94f4533eaac4",
-      "title": "मेरा युवा भारत ने नशामुक्त युवा अभियान के पांचवें सप्ताह के तहत 36 राज्यों और केंद्र शासित प्रदेशों में 1,174 कार्यक्रम आयोजित किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325215",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "74e0dc3cf5d30e137d7165f4",
-      "title": "सीसीपीए ने विनियमित एवं खतरनाक विस्फोटक पदार्थों की ऑनलाइन सूचीबद्धता, होस्टिंग, विज्ञापन और बिक्री को सुगम बनाने के खिलाफ कार्रवाई की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325214",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "6e07341c15b445ed80224249",
-      "title": "देश में मादक पदार्थों की तस्करी पर कार्रवाई तेज करते हुए राजस्व खुफिया निदेशालय (डीआरआई) ने सात किलोग्राम से अधिक एम्फ़ैटेमिन और तीन किलोग्राम कोकीन जब्त की; तीन गिरफ्तार",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325163",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "0dc5ea9bb89be83d6b990deb",
-      "title": "डीएसआईआर में विशेष अभियान 6 के कार्यान्वयन चरण के दौरान महत्वपूर्ण प्रगति हुई है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325137",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "3ccfad4a894f73cc63597986",
-      "title": "मोबाइल पर लाइव रहेगी सरकार; केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने किसानों को समर्पित किया नया पोर्टल",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325071",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "3733a7ede294da830eff58d6",
-      "title": "प्रधानमंत्री ने एशियाई पैरा गेम्स 2026 में महिला 10 मीटर एयर राइफल स्टैंडिंग एसएच1 स्पर्धा में रजत पदक जीतने पर अवनी लेखारा को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325072",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "727a602f1cc868c4460cb382",
-      "title": "प्रधानमंत्री ने स्वर्ण पदक जीतने और एशियाई पैरा गेम्स में नया रिकॉर्ड बनाने पर मोना अग्रवाल को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325074",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
-    },
-    {
-      "id": "eecad34260ab02b1c42436af",
-      "title": "असम के राज्यपाल ने प्रधानमंत्री से मुलाकात की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2325059",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-19T13:26:14Z",
-      "lastSeenAt": "2026-10-19T13:26:14Z"
     }
   ]
 }
