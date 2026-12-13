@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T04:33:44Z",
+  "checkedAt": "2026-12-13T21:47:08Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-13T04:33:44Z",
-      "lastSuccessAt": "2026-12-13T04:33:44Z",
+      "checkedAt": "2026-12-13T21:47:08Z",
+      "lastSuccessAt": "2026-12-13T21:47:08Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-13T04:33:44Z",
-      "lastSuccessAt": "2026-12-13T04:33:44Z",
+      "checkedAt": "2026-12-13T21:47:08Z",
+      "lastSuccessAt": "2026-12-13T21:47:08Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,211 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-13T04:33:44Z",
-      "lastSuccessAt": "2026-12-13T04:33:44Z",
+      "checkedAt": "2026-12-13T21:47:08Z",
+      "lastSuccessAt": "2026-12-13T21:47:08Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "6c8082ca38075a6bf59bebdf",
+      "title": "प्रधानमंत्री ने श्री काशी विश्वनाथ धाम के लोकार्पण की पांचवीं वर्षगांठ पर देशवासियों को हार्दिक शुभकामनाएं दीं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349188",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "5d762a85e7e866de00191901",
+      "title": "भारत ने फरार नशीले पदार्थों के तस्करों को वापस लाकर कानून के सामने खड़ा कर दिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349140",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "3cfa3b94e7c82db861331dc8",
+      "title": "केंद्रीय वस्त्र राज्य मंत्री श्री पबित्रा मार्गेरिटा ने राष्ट्रीय हस्तशिल्प सप्ताह के दौरान ‘क्राफ्टेड फॉर द फ्यूचर’ और ‘काशी रिविजिटेड’ का उद्घाटन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349180",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "042911dfd47ba380fbaef442",
+      "title": "सीसीआरएएस ने 11वीं विश्व आयुर्वेद कांग्रेस में पंचकर्म, नेत्र क्रियाकल्प और अनुशस्त्र कर्म के लिए मानक संचालन प्रक्रिया जारी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349144",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "4686db1c954ec387d864579f",
+      "title": "सीसीआरएएस ने आयुर्वेद में स्नातकोत्तर अनुसंधान को सुदृढ़ करने के लिए एनसीआईएसएम के सहयोग से पीजी-स्टार सत्र 5.0 का शुभारंभ किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349148",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "e0acffeca8828c41c5a038b3",
+      "title": "सीएसआईआर- एनआईएससीपीआर, मैरी क्यूरी एलुमनी एसोसिएशन के इंडिया चैप्टर औरआइएनवाईएएस ने अनुसंधान उत्कृष्टता, वैश्विक गतिशीलता एवं उत्तरदायी विज्ञान विषय पर एक दिवसीय कार्यशाला का आयोजन किया।",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349104",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "dc55ca75588c21661551fa9f",
+      "title": "केन्द्रीय मंत्री श्री अर्जुन राम मेघवाल ने संविधान (107वां संशोधन) अधिनियम, 2026 को राष्ट्रपति की मंजूरी मिलने का स्वागत किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "1c05f68f60671c275010145f",
+      "title": "सीसीआरएएस ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में एजीएनआइ 4.0 के लिए रुचि अभिव्यक्ति शुरू की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349067",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "8d584b1c33b4c2492e63a428",
+      "title": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने आईआईटी कानपुर में 500 करोड़ रुपये के प्रारंभिक रक्षा निधि के साथ राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का शुभारंभ किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "dcf48566680647b5f6ff75d7",
+      "title": "भारत-कनाडा संयुक्त वक्तव्य",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349110",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "11252a0a218b89308f3847a6",
+      "title": "केंद्रीय राज्य मंत्री डॉ. पेम्मासानी चंद्रशेखर ने मेघालय के ईस्ट खासी हिल्स के मावकडोक गांव में ग्रामीण विकास की पहलों की समीक्षा की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349056",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "204c877ce03afc54a6796cf0",
+      "title": "राष्ट्रीय रैम्प सम्मेलन कल नई दिल्ली में आयोजित होगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349061",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "95f0138762c2de136421fb43",
+      "title": "भारत के उपराष्ट्रपति, लोकसभा अध्यक्ष और अन्य गणमान्य व्यक्तियों ने संसद हमले के शहीदों को श्रद्धांजलि अर्पित की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349031",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "2b67ecf2cd0131cf8e79d26b",
+      "title": "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सीईपीए) के लिए सफलतापूर्वक वार्ता संपन्न की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349028",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "e6e65868544e9da212548c7c",
+      "title": "प्रधानमंत्री ने कनाडा की गवर्नर जनरल से मुलाकात की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348976",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "1f0d416478e595c0aeecf0a2",
+      "title": "प्रधानमंत्री की कनाडा यात्रा : परिणामों की सूची",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348977",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "c10962271c1e4b9532f088dc",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-13T16:59:26+00:00",
+      "sourceDateText": "Sun, 13 Dec 2026 16:59:26 +0000",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
+    {
+      "id": "f51bebbbf3b60b9547bfdbad",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-13T05:05:00+00:00",
+      "sourceDateText": "Sun, 13 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-13T21:47:08Z",
+      "lastSeenAt": "2026-12-13T21:47:08Z"
+    },
     {
       "id": "7ff126085e611ceb12a22b68",
       "title": "वैश्विक देखभाल अर्थव्यवस्था",
@@ -43,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-13T04:33:44Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "40a98c6dd75c8f42040b50fe",
@@ -54,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-13T04:33:44Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "5d91c2e31e7dd8591582394f",
@@ -65,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-13T04:33:44Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "70ae8a1bc946d7b2b6c5dc98",
@@ -76,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-13T04:33:44Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "dfcdbcaf00b2be05d1324fa1",
@@ -472,7 +670,7 @@
       "publishedAt": "2026-12-12T05:05:00+00:00",
       "sourceDateText": "Sat, 12 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "6e8372986f92f2281f7ca49f",
@@ -483,7 +681,7 @@
       "publishedAt": "2026-12-11T19:22:28+00:00",
       "sourceDateText": "Fri, 11 Dec 2026 19:22:28 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "48dca8410a46db70857ee3c7",
@@ -494,7 +692,7 @@
       "publishedAt": "2026-12-11T17:05:34+00:00",
       "sourceDateText": "Fri, 11 Dec 2026 17:05:34 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "702295d202587eb357534e95",
@@ -505,7 +703,7 @@
       "publishedAt": "2026-12-11T17:04:57+00:00",
       "sourceDateText": "Fri, 11 Dec 2026 17:04:57 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "07785aad337902bcdd645942",
@@ -516,7 +714,7 @@
       "publishedAt": "2026-12-11T17:04:40+00:00",
       "sourceDateText": "Fri, 11 Dec 2026 17:04:40 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "c078c6b604de9ebdb7ec6311",
@@ -527,7 +725,7 @@
       "publishedAt": "2026-12-11T17:04:24+00:00",
       "sourceDateText": "Fri, 11 Dec 2026 17:04:24 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "81b4377814b27bd46ed2a4d7",
@@ -538,7 +736,7 @@
       "publishedAt": "2026-12-11T17:03:30+00:00",
       "sourceDateText": "Fri, 11 Dec 2026 17:03:30 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "dbad8821f6b15b40ee3298fa",
@@ -549,7 +747,7 @@
       "publishedAt": "2026-12-11T17:03:11+00:00",
       "sourceDateText": "Fri, 11 Dec 2026 17:03:11 +0000",
       "firstSeenAt": "2026-12-12T09:40:39Z",
-      "lastSeenAt": "2026-12-13T04:33:44Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "44b467047ef621f4b5d13ef6",
@@ -802,7 +1000,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "27b64b7f1f925ca12c22266f",
@@ -813,7 +1011,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 18:40:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "29ff13c406a454529c3fe0f9",
@@ -824,7 +1022,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:55:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "9eac539a8c1c6676f5444441",
@@ -835,7 +1033,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "11480fcc80a9d931a15411a5",
@@ -846,7 +1044,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "a1c4b854dd7306731d5edbc9",
@@ -857,7 +1055,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "bb61b143a5b0eab66f9289d5",
@@ -868,7 +1066,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "5f7dc82eddb6d01dd1d8d063",
@@ -879,7 +1077,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:30:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "67af0796fc4a5f7e5ff7369d",
@@ -890,7 +1088,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "0b1ebe4b6e62b215d6be278e",
@@ -901,7 +1099,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 11 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-11T15:15:33Z",
-      "lastSeenAt": "2026-12-11T15:15:33Z"
+      "lastSeenAt": "2026-12-13T21:47:08Z"
     },
     {
       "id": "a824eb7766ae152a32adb5d8",
@@ -21835,204 +22033,6 @@
       "sourceDateText": "Fri, 23 Oct 2026 17:00:00",
       "firstSeenAt": "2026-10-23T11:45:09Z",
       "lastSeenAt": "2026-10-26T04:54:03Z"
-    },
-    {
-      "id": "9b7cbca549d169c48fec7892",
-      "title": "RBI issues guidelines on the implementation of Leverage Ratio 2017 Standard",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63854",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 23 Oct 2026 16:30:00",
-      "firstSeenAt": "2026-10-23T11:45:09Z",
-      "lastSeenAt": "2026-10-26T04:54:03Z"
-    },
-    {
-      "id": "91ded245e2bdf1c9a2d3ed79",
-      "title": "Government Stock - Full Auction Results",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63853",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 23 Oct 2026 16:20:00",
-      "firstSeenAt": "2026-10-23T11:45:09Z",
-      "lastSeenAt": "2026-10-25T20:55:21Z"
-    },
-    {
-      "id": "0be3991c01b5f660000aa108",
-      "title": "Government Stock - Auction Results: Cut-off",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63852",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 23 Oct 2026 14:05:00",
-      "firstSeenAt": "2026-10-23T11:45:09Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "553f3218a3ea6b92202cdf96",
-      "title": "Result of the 3-day Variable Rate Repo (VRR) auction held on October 23, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63851",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 23 Oct 2026 10:25:00",
-      "firstSeenAt": "2026-10-23T11:45:09Z",
-      "lastSeenAt": "2026-10-23T11:45:09Z"
-    },
-    {
-      "id": "b0849f04c9f3097c024436bd",
-      "title": "APOD: 2026 October 23 – Andromeda in Southern Spring",
-      "url": "https://science.nasa.gov/image-article/apod-2026-october-23-andromeda-in-southern-spring/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-23T04:05:00+00:00",
-      "sourceDateText": "Fri, 23 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-23T11:45:09Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "ec3bc3e869d143fdc02d121b",
-      "title": "El Niño Then and Now",
-      "url": "https://science.nasa.gov/earth/earth-observatory/el-nino-then-and-now/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-23T04:00:00+00:00",
-      "sourceDateText": "Fri, 23 Oct 2026 04:00:00 +0000",
-      "firstSeenAt": "2026-10-23T11:45:09Z",
-      "lastSeenAt": "2026-10-26T04:54:03Z"
-    },
-    {
-      "id": "49222f1c6d5004bd3701e231",
-      "title": "भविष्य के लिए तैयार डेटा लीडर्सः सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय (एमओएसपीआई) की समिति द्वारा क्षमता निर्माण संबंधी व्यापक सिफारिशें",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327080",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T11:45:09Z"
-    },
-    {
-      "id": "84389fe6b8b57bc670d99e4a",
-      "title": "उत्तराखंड के राज्यपाल ने प्रधानमंत्री से मुलाकात की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327067",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "79cbbbae2de04debf70568f4",
-      "title": "प्रधानमंत्री ने एशियन पैरा गेम्स में कांस्य पदक जीतने पर स्वातिक पाटिल को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327076",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "8713e4eecdf5c9c5655385c7",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने नई दिल्ली में एनडीटीवी वर्ल्ड समिट 2026 को संबोधित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327071",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "de31b173ee564c2869f58135",
-      "title": "प्रधानमंत्री ने एशियन पैरा गेम्स में स्वर्ण पदक जीतने पर सोलाईराज धर्मराज को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327075",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "a17453e518a3ca85efb1ced5",
-      "title": "प्रधानमंत्री ने एशियन पैरा गेम्स में कांस्य पदक जीतने पर रवन्नी वलसानैनी को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327074",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "315bd6cee1d7216e68d14947",
-      "title": "प्रधानमंत्री ने एशियन पैरा गेम्स में कांस्य पदक जीतने पर तेजस नंदकुमार को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327073",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "ee5d4fcfd53f813ea4e19b64",
-      "title": "प्रधानमंत्री ने एशियन पैरा गेम्स में स्वर्ण पदक जीतने पर दिलीप को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327072",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "a08cd17e041adb33367d35ca",
-      "title": "'मानव जीवन और कृषि भूमि दोनों को बचाएं': केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने करनाल के तरावड़ी से राष्ट्रव्यापी 'खेत बचाओ अभियान' का शुभारंभ किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327081",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "835277a79140b6c91d629c57",
-      "title": "8-दिवसीय शिल्प समागम मेला 2026 जारी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327077",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "a452fc4ec85ec2b5b405c885",
-      "title": "केंद्रीय सामाजिक न्याय और अधिकारिता मंत्रालय के सचिव श्री सुधांश पंत ने जम्मू-कश्मीर में जमीनी स्तर पर कल्याणकारी कामों और नशीली दवाओं के दुरुपयोग के खिलाफ सरकार के दृष्टिकोण की सराहना की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327082",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T04:58:06Z"
-    },
-    {
-      "id": "82ddd6860eacf998b7571759",
-      "title": "Result of Underwriting Auction conducted on October 23, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63850",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 23 Oct 2026 09:55:00",
-      "firstSeenAt": "2026-10-23T04:58:06Z",
-      "lastSeenAt": "2026-10-23T11:45:09Z"
     }
   ]
 }
