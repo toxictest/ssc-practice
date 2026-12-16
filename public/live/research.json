@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T14:00:15Z",
+  "checkedAt": "2026-12-16T08:38:59Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-15T14:00:15Z",
-      "lastSuccessAt": "2026-12-15T14:00:15Z",
+      "checkedAt": "2026-12-16T08:38:59Z",
+      "lastSuccessAt": "2026-12-16T08:38:59Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-15T14:00:15Z",
-      "lastSuccessAt": "2026-12-15T14:00:15Z",
+      "checkedAt": "2026-12-16T08:38:59Z",
+      "lastSuccessAt": "2026-12-16T08:38:59Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,321 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-15T14:00:15Z",
-      "lastSuccessAt": "2026-12-15T14:00:15Z",
+      "checkedAt": "2026-12-16T08:38:59Z",
+      "lastSuccessAt": "2026-12-16T08:38:59Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "1c1c163e42d08e93cc8faf2f",
+      "title": "केंद्रीय शिक्षा राज्य मंत्री श्री जयंत चौधरी ने केवीएस के तीन महत्वपूर्ण प्रकाशनों का विमोचन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350265",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "636092f03ea19344618ace67",
+      "title": "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (जेएसजेबी:सीटीआर) – 2026 पर नागरिक प्रतिक्रिया लेना शुरू किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350221",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "9abfc97565049e81c4c3e7eb",
+      "title": "व्यावसायिक शिक्षा एवं प्रशिक्षण में सहयोग को सुदृढ़ करने के लिए एनसीवीईटी और कॉलेजेज एंड इंस्टीट्यूट्स कनाडा (सीआईसीएएन) ने आशय पत्र पर हस्ताक्षर किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350252",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "48656ecedf2c2dc4e1425466",
+      "title": "विजय दिवस: राष्ट्र ने वर्ष 1971 के युद्ध में भारत की विजय के वीर सपूतों को श्रद्धांजलि दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350250",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "f6790be0508a4388c7b8c6c7",
+      "title": "प्रधानमंत्री ने विजय दिवस पर 1971 युद्ध के वीर सैनिकों को श्रद्धांजलि अर्पित की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350262",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "91620a0acc4762c7f9763035",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे दिन पूर्ण सत्रों में भाग लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "93a71047cf913e69ae141772",
+      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "03c90fa520955e8bb5b1a596",
+      "title": "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पलवल और नूंह के नगर निगमों और शहरी स्थानीय निकायों (यूएलबी) को और अधिक जवाबदेही के साथ काम करने को कहा है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350142",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "d106f9abfe92431b3105afe9",
+      "title": "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350140",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "b3899f6f38b8662166ebd1ed",
+      "title": "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350141",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "d562bb0ade4b4d6c9d0a9fd3",
+      "title": "गृहिणी से राष्ट्रीय प्रेरणा तक: एक महान मानवीय उद्देश्य के लिए साइकिल यात्रा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350143",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "91050f71bc7edfa36d461f0d",
+      "title": "नक्शा 2026 पर राष्ट्रीय संगोष्ठी, इसके कार्यान्वयन की प्रगति और 1,000 शहरी स्थानीय निकायों तक इसके विस्तार पर केंद्रित होगी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350137",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "9448fe2527585084b21fa047",
+      "title": "केन्द्रीय मंत्री सर्बानंद सोनोवाल ने स्वराज द्वीप पर आधुनिक समुद्री बंदरगाह टर्मिनल का उद्घाटन किया, जिससे द्वीप की कनेक्टिविटी और पर्यटन को बढ़ावा मिलेगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350138",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "76fe8c1682744cc752361fef",
+      "title": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "9fd253361d01a6004460e5e6",
+      "title": "भारत मौसम विज्ञान विभाग (आईएमडी) और क्लाइमेट ट्रेंड्स ने अल नीनो एवं भारत के मौसम संबंधी जोखिमों पर मीडिया कार्यशाला का आयोजन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350144",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "caa6a6bd30f38131613b05b6",
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने नई दिल्ली स्थित एम्स की प्रगति की समीक्षा की; उन्नत स्वास्थ्य सुविधाओं का उद्घाटन किया और स्वदेशी एआई एप्लिकेशनों के प्रदर्शन को देखा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "748de016f3a190cb02be0e70",
+      "title": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "bfe5c1bb0d68290bc8738e01",
+      "title": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "334675e93d67ad03edf2a5b8",
+      "title": "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें जल व स्वच्छता की भूमिका को रेखांकित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "2c6b94bbca4bed637d4056dd",
+      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 16 Dec 2026 13:10:00",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "20327b11555aa990a287d872",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 16 Dec 2026 10:30:00",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "7552b8cba1dc93702b384513",
+      "title": "Money Market Operations as on December 15, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 16 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "02b589e44350dd09c0a8f3f7",
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-16T05:05:00+00:00",
+      "sourceDateText": "Wed, 16 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "999a3134b779590dab62b89f",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-16T05:01:00+00:00",
+      "sourceDateText": "Wed, 16 Dec 2026 05:01:00 +0000",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "502675bf07ba511491b1da98",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-16T00:30:35+00:00",
+      "sourceDateText": "Wed, 16 Dec 2026 00:30:35 +0000",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "78fd77c2905aa798c1fd7581",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-15T18:21:41+00:00",
+      "sourceDateText": "Tue, 15 Dec 2026 18:21:41 +0000",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "6fda7b351f3c12d2de0df4f1",
+      "title": "Great Egret at NASA Kennedy",
+      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-15T16:32:13+00:00",
+      "sourceDateText": "Tue, 15 Dec 2026 16:32:13 +0000",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
+    {
+      "id": "86dc4ead3a785c19d868f183",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-15T14:49:30+00:00",
+      "sourceDateText": "Tue, 15 Dec 2026 14:49:30 +0000",
+      "firstSeenAt": "2026-12-16T08:38:59Z",
+      "lastSeenAt": "2026-12-16T08:38:59Z"
+    },
     {
       "id": "7c856c8f8cdfdc6bb8ec2858",
       "title": "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा करेंगी",
@@ -43,7 +351,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "85f4dd03a1e5d30c5cebbd13",
@@ -263,7 +571,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 19:20:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "5ff24ac6ab91c8948807d6a7",
@@ -274,7 +582,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 19:00:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "9564458218feac893c89d3fc",
@@ -285,7 +593,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 18:20:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "02661a548a07f7331dd76a5b",
@@ -296,7 +604,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 16:45:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "526814132175e7c1f3fe237d",
@@ -307,7 +615,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 15:40:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "4d17f8d7820c25ef561027d8",
@@ -318,7 +626,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 10:10:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "4fb0f111d3a4c3028ea6a4f3",
@@ -329,7 +637,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "823a3d02e3213066254dfc3f",
@@ -340,7 +648,7 @@
       "publishedAt": "2026-12-15T13:25:33+00:00",
       "sourceDateText": "Tue, 15 Dec 2026 13:25:33 +0000",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "42cef52d9ffa7374692212d2",
@@ -351,7 +659,7 @@
       "publishedAt": "2026-12-15T05:05:00+00:00",
       "sourceDateText": "Tue, 15 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "c842bad561ef3d51862fa116",
@@ -362,7 +670,7 @@
       "publishedAt": "2026-12-15T05:01:00+00:00",
       "sourceDateText": "Tue, 15 Dec 2026 05:01:00 +0000",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "f713cad26e4481b829f0b87a",
@@ -373,7 +681,7 @@
       "publishedAt": "2026-12-14T21:57:22+00:00",
       "sourceDateText": "Mon, 14 Dec 2026 21:57:22 +0000",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-15T14:00:15Z"
+      "lastSeenAt": "2026-12-16T08:38:59Z"
     },
     {
       "id": "f66937d94665667496ae2335",
@@ -21725,314 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-25T04:49:01Z",
       "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "907e546a7349e4868cc33c68",
-      "title": "भारतीय नौसेना का प्रमुख कार्यक्रम 'स्वावलंबन 2026', उभरती प्रौद्योगिकियों और स्वदेशी रक्षा क्षमताओं पर केंद्रित होगा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328128",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-25T04:49:01Z",
-      "lastSeenAt": "2026-10-25T04:49:01Z"
-    },
-    {
-      "id": "8f7d239a65d0c68c320d7497",
-      "title": "लगभग 1,500 प्रतिनिधियों और विशेषज्ञों की भागीदारी के साथ भुवनेश्वर में 19वें अर्बन मोबिलिटी इंडिया सम्मेलन और प्रदर्शनी का समापन हुआ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328119",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T20:54:20Z",
-      "lastSeenAt": "2026-10-25T16:28:40Z"
-    },
-    {
-      "id": "89dd8652cf338b601d1f0b11",
-      "title": "एनआईसीडीसी ने बिहार इंटीग्रेटेड मैन्युफैक्चरिंग सिटी गया लिमिटेड की शुरुआत के साथ बिहार में औद्योगिक विकास को आगे बढ़ाया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328091",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T20:55:21Z"
-    },
-    {
-      "id": "4df0f37d5f493bb3dbabdcd1",
-      "title": "सतना–देवेंद्रनगर (53 किमी) एवं रीवा–चुरहट (65 किमी) रेलखंड देश को समर्पित; विंध्य एवं बुंदेलखंड आए करीब, सीधी जिले को बड़ा लाभ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328050",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "521ad6ff2775291504cf9696",
-      "title": "सीएक्यूएम ने अमृतसर और तरनतारन में धान के पराली प्रबंधन उपायों की समीक्षा की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328061",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "6d7b78f25ced84da4d03225f",
-      "title": "भारतीय नौसेना के डीज़ल-इलेक्ट्रिक पनडुब्बियों के लिए स्वदेशी एआईपी प्रणाली ने ‘काम शुरू करना चरण-2’ (सेटिंग टू वर्क फ़ेज़-2) गतिविधि के उद्घाटन के साथ महत्वपूर्ण उपलब्धि हासिल की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328090",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "9b1ca1750d288543330ff268",
-      "title": "केंद्रीय राज्य मंत्री रक्षा खडसे ने ऑल-वुमन कोचेस कोर्स में भारतीय खेलों में महिलाओं के लिए और बेहतर रास्ते बनाने का आह्वान किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328060",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "f5b6077a138810ad7aa4806d",
-      "title": "मेरा भारत-एनएसएस नशा मुक्त युवा अभियान के छठे सप्ताह में देशभर के गांवों में 'ग्राम सेवा एवं परंपरागत खेल दिवस' मना रहा है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328023",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "abac048ea013bb1b257f3677",
-      "title": "मुंबई में तीन दिन का कार्यक्रम ‘इंडिया केम-2026’ आज संपन्न",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328043",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "e75e6b0e92211c3d98630224",
-      "title": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने दिल्ली एनसीआर के लिए दुनिया की अपनी तरह की पहली 'एयर पॉल्यूशन एनालिसिस' सुविधा का उद्घाटन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328027",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T16:00:51Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "1a1798ca780c238ba32ad24d",
-      "title": "लखनऊ में 26 अक्टूबर को श्रम संहिता, श्रम कल्याण और सामाजिक सुरक्षा पर दो दिवसीय राज्य स्तरीय 'श्रम संवाद' कार्यक्रम",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327954",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "9352e71cb8b067f126296091",
-      "title": "​ऐतिहासिक उपलब्धि: पीएम मोदी का संकल्प हुआ साकार, 11 करोड़ किसानों को मिला फार्मर आईडी का सुरक्षा कवच",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327890",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-25T11:38:31Z"
-    },
-    {
-      "id": "df7f38290f2f2050c8dda9b0",
-      "title": "प्रधानमंत्री 25 अक्टूबर को उत्तर प्रदेश और ओडिशा का दौरा करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327952",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-25T04:49:01Z"
-    },
-    {
-      "id": "5c9653e8364fa051939ba717",
-      "title": "विकसित भारत- जी राम जी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327846",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-25T04:49:01Z"
-    },
-    {
-      "id": "acfd3f7cf32c2be5e9afd619",
-      "title": "वाणिज्य और उद्योग मंत्री श्री पीयूष गोयल ने बर्लिन में जर्मन उद्योग जगत के प्रमुखों और शोध संस्थानों के प्रतिनिधियों के साथ बैठक की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327867",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-25T04:49:01Z"
-    },
-    {
-      "id": "26f7d396bfcd6f3d086ea7e6",
-      "title": "जीआरपी प्रमुखों का 8वां अखिल भारतीय सम्मेलन नई दिल्ली में समाप्त हुआ, सम्मेलन में आसूचना आधारित पुलिस व्यवस्था और आरपीएफ, जीआरपी और राज्य पुलिस के मध्य मजबूत समन्वय पर जोर दिया गया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327891",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-25T04:49:01Z"
-    },
-    {
-      "id": "1eb964ccd2023140fbca90bc",
-      "title": "प्रधानमंत्री ने भारत-तिब्बत सीमा पुलिस (आईटीबीपी) कर्मियों को स्थापना दिवस की शुभकामनाएं दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327847",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T20:54:20Z"
-    },
-    {
-      "id": "62eccd2ce6d33f88d517a2f7",
-      "title": "प्रधानमंत्री ने एशियाई पैरा खेलों में कांस्य पदक जीतने पर राकेशभाई भट्ट को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327832",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T16:00:51Z"
-    },
-    {
-      "id": "ee7b7e0b10ecadcc137256c3",
-      "title": "प्रधानमंत्री ने एशियाई पैरा खेलों में कांस्य पदक जीतने पर नवदीप को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327824",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T11:08:38Z"
-    },
-    {
-      "id": "4c226c6abaa4245c6a7ac2f8",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने एशियाई पैरा खेलों में कांस्य पदक जीतने पर हिमांशु नंदल को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327815",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T11:08:38Z"
-    },
-    {
-      "id": "475922ed4daa24d04af2efbe",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने एशियाई पैरा खेलों में स्वर्ण पदक जीतने पर थुलसिमथी मुरुगेसन और मानसी जोशी को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327830",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T11:08:38Z"
-    },
-    {
-      "id": "11690698e83e4835b2113d3c",
-      "title": "प्रधानमंत्री ने एशियाई पैरा खेलों में रजत पदक जीतने पर नितेश कुमार और तुलसीमति मुरुगेसन को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327821",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T11:08:38Z"
-    },
-    {
-      "id": "be654ad4945be2f3401d6858",
-      "title": "प्रधानमंत्री ने एशियाई पैरा खेलों में स्वर्ण पदक जीतने और नया विश्व रिकॉर्ड बनाने पर मोना अग्रवाल को बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327817",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T11:08:38Z"
-    },
-    {
-      "id": "f533e876638b26269ce2d4b9",
-      "title": "सीएसआईआर-सीआरआरआई ने नई दिल्ली में भारतीय हवाई अड्डा फुटपाथ संगोष्ठी (आईएपीएस 2026) का उद्घाटन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327833",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T11:08:38Z"
-    },
-    {
-      "id": "14000274358779ccb45467ab",
-      "title": "प्रस्तावित ब्रॉडबैंड पब्लिक प्रोटेक्शन एंड डिजास्टर रिलीफ (बीबी-पीपीडीआर) सिस्टम के लिए नेटवर्क डिज़ाइन पर आम जनता की राय और हितधारकों के सुझाव आमंत्रित करना",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327897",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-24T11:08:38Z"
-    },
-    {
-      "id": "8360b681ee239812a57244cb",
-      "title": "APOD: 2026 October 24 – Rosetta’s Selfie",
-      "url": "https://science.nasa.gov/image-article/apod-2026-october-24-rosettas-selfie/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-24T04:05:00+00:00",
-      "sourceDateText": "Sat, 24 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-24T11:08:38Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "dfa3fdca5f1c10c780fa8ec6",
-      "title": "प्रधानमंत्री ने निमिषा चक्कुंगलपरम्बिल सुरेश को एशियाई पैरा खेल में रजत पदक जीतने पर बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327766",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T04:42:56Z",
-      "lastSeenAt": "2026-10-24T20:54:20Z"
-    },
-    {
-      "id": "2a06fdf37f34219bd86ed287",
-      "title": "प्रधानमंत्री ने संदीप को एशियाई पैरा खेल में कांस्य पदक जीतने पर बधाई दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2327765",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-24T04:42:56Z",
-      "lastSeenAt": "2026-10-24T20:54:20Z"
     }
   ]
 }
