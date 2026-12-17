@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T05:59:16Z",
+  "checkedAt": "2026-12-17T13:16:40Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": false,
-      "checkedAt": "2026-12-17T05:59:16Z",
+      "checkedAt": "2026-12-17T13:16:40Z",
       "lastSuccessAt": "2026-12-16T21:08:46Z",
       "count": 0,
       "error": "HTTP Error 404: Not Found"
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-17T05:59:16Z",
-      "lastSuccessAt": "2026-12-17T05:59:16Z",
+      "checkedAt": "2026-12-17T13:16:40Z",
+      "lastSuccessAt": "2026-12-17T13:16:40Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,57 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-17T05:59:16Z",
-      "lastSuccessAt": "2026-12-17T05:59:16Z",
+      "checkedAt": "2026-12-17T13:16:40Z",
+      "lastSuccessAt": "2026-12-17T13:16:40Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "64266cffc67731f8fa461783",
+      "title": "RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 17:35:00",
+      "firstSeenAt": "2026-12-17T13:16:40Z",
+      "lastSeenAt": "2026-12-17T13:16:40Z"
+    },
+    {
+      "id": "afaf573dda012c73db56f482",
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gauhati Co-operative Urban Bank Ltd., Guwahati – Extension of period",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 17:00:00",
+      "firstSeenAt": "2026-12-17T13:16:40Z",
+      "lastSeenAt": "2026-12-17T13:16:40Z"
+    },
+    {
+      "id": "ec3ba88ea2f0ebe3d1428d1d",
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat– Extension of period",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 13:35:00",
+      "firstSeenAt": "2026-12-17T13:16:40Z",
+      "lastSeenAt": "2026-12-17T13:16:40Z"
+    },
+    {
+      "id": "46679c6ed7c5826c9357d336",
+      "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 11:45:00",
+      "firstSeenAt": "2026-12-17T13:16:40Z",
+      "lastSeenAt": "2026-12-17T13:16:40Z"
+    },
     {
       "id": "de1f10ea9c58e75953440f62",
       "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
@@ -43,7 +87,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 11:20:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "a13c9b5fc031729ab18a9053",
@@ -54,7 +98,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 10:05:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "01e08761ff65a237f23d393f",
@@ -65,7 +109,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "ac6c5b06fb20a371d7f49f46",
@@ -76,7 +120,7 @@
       "publishedAt": "2026-12-17T05:05:00+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "ca8660b6b6671a12c3c1b56e",
@@ -87,7 +131,7 @@
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 05:00:00 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "cd43f6d8e2cbdc0bd3e22379",
@@ -98,7 +142,7 @@
       "publishedAt": "2026-12-16T23:03:19+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 23:03:19 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "3927149c5f3fecca1b0a7443",
@@ -109,7 +153,7 @@
       "publishedAt": "2026-12-16T21:08:26+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 21:08:26 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "b2c9076a9968d802783dd227",
@@ -340,7 +384,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "17091b518dc3ee765e99fc29",
@@ -351,7 +395,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 14:35:00",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "8e848783af9968bbba14f25c",
@@ -362,7 +406,7 @@
       "publishedAt": "2026-12-16T18:53:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 18:53:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "7e1ae5dbca1fab4131be6798",
@@ -373,7 +417,7 @@
       "publishedAt": "2026-12-16T16:45:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 16:45:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "e69c37f4571d6d6210a610f9",
@@ -384,7 +428,7 @@
       "publishedAt": "2026-12-16T16:00:54+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 16:00:54 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "e337042c10ce8f8494a81f66",
@@ -395,7 +439,7 @@
       "publishedAt": "2026-12-16T13:16:11+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 13:16:11 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "5c54b31f9f315e5a1f4d000e",
@@ -406,7 +450,7 @@
       "publishedAt": "2026-12-16T13:06:22+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 13:06:22 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "1c1c163e42d08e93cc8faf2f",
@@ -626,7 +670,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 13:10:00",
       "firstSeenAt": "2026-12-16T08:38:59Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "20327b11555aa990a287d872",
@@ -659,7 +703,7 @@
       "publishedAt": "2026-12-16T05:05:00+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-16T08:38:59Z",
-      "lastSeenAt": "2026-12-17T05:59:16Z"
+      "lastSeenAt": "2026-12-17T13:16:40Z"
     },
     {
       "id": "999a3134b779590dab62b89f",
@@ -21983,50 +22027,6 @@
       "id": "dd6bc0519f42e32eeb6e0697",
       "title": "कैबिनेट सचिव डॉ. टी.वी. सोमनाथन ने बंगाल की खाड़ी में आने वाले चक्रवात से निपटने की तैयारियों की समीक्षा के लिए राष्ट्रीय संकट प्रबंधन समिति (NCMC) की बैठक की अध्यक्षता की",
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328453",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "312ac7ee2499f21d3bc65d23",
-      "title": "राष्ट्रीय विदेश छात्रवृत्ति: युक्ति (बदला हुआ नाम) की बाधाओं से वैश्विक अवसरों तक यात्रा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328498",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "72366c1fb61ba4cde60c53c6",
-      "title": "उपराष्‍ट्रपति श्री सीपी राधाकृष्णन ने डॉ. एनटीआर विश्वविद्यालय के रूबी जयंती समारोह में कहा, चिकित्सा अनुसंधान का उपयोग मानवता की स्वास्थ्य संबंधी चुनौतियों के समाधान के लिए होना चाहिए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328525",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "60685311f8d570207a9296d3",
-      "title": "12वें BRICS संसदीय मंच, 2026 में माननीय लोक सभा अध्यक्ष श्री ओम बिरला के संबोधन का मूल पाठ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328426",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "60614bfd233fe8c54a156dc0",
-      "title": "गवर्नमेंट ई-मार्केटप्लेस (जीईएम) ने देश की सांस्कृतिक विरासत को दिखाने और स्थानीय कारीगरों को समर्थन देने के लिए 'आभार कलेक्शन' को बढ़ावा दिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328493",
       "sourceId": "pib",
       "sourceName": "Press Information Bureau",
       "publishedAt": null,
