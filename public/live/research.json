@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T21:08:46Z",
+  "checkedAt": "2026-12-17T05:59:16Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "ok": true,
-      "checkedAt": "2026-12-16T21:08:46Z",
+      "ok": false,
+      "checkedAt": "2026-12-17T05:59:16Z",
       "lastSuccessAt": "2026-12-16T21:08:46Z",
-      "count": 20,
-      "error": null
+      "count": 0,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "rbi",
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-16T21:08:46Z",
-      "lastSuccessAt": "2026-12-16T21:08:46Z",
+      "checkedAt": "2026-12-17T05:59:16Z",
+      "lastSuccessAt": "2026-12-17T05:59:16Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,90 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-16T21:08:46Z",
-      "lastSuccessAt": "2026-12-16T21:08:46Z",
+      "checkedAt": "2026-12-17T05:59:16Z",
+      "lastSuccessAt": "2026-12-17T05:59:16Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "de1f10ea9c58e75953440f62",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 11:20:00",
+      "firstSeenAt": "2026-12-17T05:59:16Z",
+      "lastSeenAt": "2026-12-17T05:59:16Z"
+    },
+    {
+      "id": "a13c9b5fc031729ab18a9053",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 10:05:00",
+      "firstSeenAt": "2026-12-17T05:59:16Z",
+      "lastSeenAt": "2026-12-17T05:59:16Z"
+    },
+    {
+      "id": "01e08761ff65a237f23d393f",
+      "title": "Money Market Operations as on December 16, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-17T05:59:16Z",
+      "lastSeenAt": "2026-12-17T05:59:16Z"
+    },
+    {
+      "id": "ac6c5b06fb20a371d7f49f46",
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-17T05:05:00+00:00",
+      "sourceDateText": "Thu, 17 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-17T05:59:16Z",
+      "lastSeenAt": "2026-12-17T05:59:16Z"
+    },
+    {
+      "id": "ca8660b6b6671a12c3c1b56e",
+      "title": "Terra’s Parting Shot",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "sourceDateText": "Thu, 17 Dec 2026 05:00:00 +0000",
+      "firstSeenAt": "2026-12-17T05:59:16Z",
+      "lastSeenAt": "2026-12-17T05:59:16Z"
+    },
+    {
+      "id": "cd43f6d8e2cbdc0bd3e22379",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-16T23:03:19+00:00",
+      "sourceDateText": "Wed, 16 Dec 2026 23:03:19 +0000",
+      "firstSeenAt": "2026-12-17T05:59:16Z",
+      "lastSeenAt": "2026-12-17T05:59:16Z"
+    },
+    {
+      "id": "3927149c5f3fecca1b0a7443",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-16T21:08:26+00:00",
+      "sourceDateText": "Wed, 16 Dec 2026 21:08:26 +0000",
+      "firstSeenAt": "2026-12-17T05:59:16Z",
+      "lastSeenAt": "2026-12-17T05:59:16Z"
+    },
     {
       "id": "b2c9076a9968d802783dd227",
       "title": "मजबूत लोकतांत्रिक संस्थाएँ, स्थिर नीतियाँ और निरंतर संवाद भारत की निवेश क्षमता को सुदृढ़ करते हैं: लोक सभा अध्यक्ष",
@@ -263,7 +340,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "17091b518dc3ee765e99fc29",
@@ -274,7 +351,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 14:35:00",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "8e848783af9968bbba14f25c",
@@ -285,7 +362,7 @@
       "publishedAt": "2026-12-16T18:53:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 18:53:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "7e1ae5dbca1fab4131be6798",
@@ -296,7 +373,7 @@
       "publishedAt": "2026-12-16T16:45:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 16:45:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "e69c37f4571d6d6210a610f9",
@@ -307,7 +384,7 @@
       "publishedAt": "2026-12-16T16:00:54+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 16:00:54 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "e337042c10ce8f8494a81f66",
@@ -318,7 +395,7 @@
       "publishedAt": "2026-12-16T13:16:11+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 13:16:11 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "5c54b31f9f315e5a1f4d000e",
@@ -329,7 +406,7 @@
       "publishedAt": "2026-12-16T13:06:22+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 13:06:22 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "1c1c163e42d08e93cc8faf2f",
@@ -549,7 +626,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 13:10:00",
       "firstSeenAt": "2026-12-16T08:38:59Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "20327b11555aa990a287d872",
@@ -560,7 +637,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 10:30:00",
       "firstSeenAt": "2026-12-16T08:38:59Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "7552b8cba1dc93702b384513",
@@ -571,7 +648,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-16T08:38:59Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "02b589e44350dd09c0a8f3f7",
@@ -582,7 +659,7 @@
       "publishedAt": "2026-12-16T05:05:00+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-16T08:38:59Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "999a3134b779590dab62b89f",
@@ -868,7 +945,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 19:20:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "5ff24ac6ab91c8948807d6a7",
@@ -879,7 +956,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 15 Dec 2026 19:00:00",
       "firstSeenAt": "2026-12-15T14:00:15Z",
-      "lastSeenAt": "2026-12-16T21:08:46Z"
+      "lastSeenAt": "2026-12-17T05:59:16Z"
     },
     {
       "id": "9564458218feac893c89d3fc",
@@ -21956,83 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-26T13:11:08Z",
       "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "250255d341aa604b82ec1db8",
-      "title": "सीबीएसई नई दिल्ली में 'स्कूली शिक्षा से रोज़गार तक की राह सुगम बनाने' के विषय पर चौथे राष्ट्रीय शिखर सम्मेलन का आयोजन कर रहा है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328496",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "a6a73ce1357a8092de46dcb8",
-      "title": "Auction of Government of India Dated Securities",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63868",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Mon, 26 Oct 2026 18:20:00",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "7e1408eac7ae1096954e949a",
-      "title": "Overseas Direct Investment for September 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63867",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Mon, 26 Oct 2026 17:45:00",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "d5bb48033bfcaaef209d8384",
-      "title": "Money Market Operations as on October 25, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63866",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Mon, 26 Oct 2026 10:50:00",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "6b616953f3cf44052f3a543b",
-      "title": "Money Market Operations as on October 24, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63865",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Mon, 26 Oct 2026 10:45:00",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "770f5db7ae9c219c43f171f0",
-      "title": "Result of the 4-day Variable Rate Repo (VRR) auction held on October 26, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63864",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Mon, 26 Oct 2026 10:25:00",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-27T22:19:05Z"
-    },
-    {
-      "id": "9e129dbd1a89bbfc66db156a",
-      "title": "APOD: 2026 October 26 – M42: The Great Nebula in Orion",
-      "url": "https://science.nasa.gov/image-article/apod/2026-october-26-m42-the-great-nebula-in-orion/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T04:05:00+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T22:43:28Z"
     }
   ]
 }
