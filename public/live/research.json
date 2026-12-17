@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T13:16:40Z",
+  "checkedAt": "2026-12-17T22:10:28Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "ok": false,
-      "checkedAt": "2026-12-17T13:16:40Z",
-      "lastSuccessAt": "2026-12-16T21:08:46Z",
-      "count": 0,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "checkedAt": "2026-12-17T22:10:28Z",
+      "lastSuccessAt": "2026-12-17T22:10:28Z",
+      "count": 20,
+      "error": null
     },
     {
       "id": "rbi",
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-17T13:16:40Z",
-      "lastSuccessAt": "2026-12-17T13:16:40Z",
+      "checkedAt": "2026-12-17T22:10:28Z",
+      "lastSuccessAt": "2026-12-17T22:10:28Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,266 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-17T13:16:40Z",
-      "lastSuccessAt": "2026-12-17T13:16:40Z",
+      "checkedAt": "2026-12-17T22:10:28Z",
+      "lastSuccessAt": "2026-12-17T22:10:28Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "99f3852f9a692d562308fcff",
+      "title": "इंजीननयररंग सेवा परीक्षा, 2026",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351144",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "7c0e73332ae4500398fc7127",
+      "title": "श्री शिवराज सिंह चौहान ने 'नक्शा' के कार्यान्वयन को मजबूत करने के लिए केंद्र और राज्यों के बीच बेहतर समन्वय पर जोर दिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351175",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "504d14cdc453d102206a4b76",
+      "title": "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल ने जल संबंधी विभागीय शिखर सम्मेलन की प्रगति की समीक्षा के लिए राज्यों और केंद्र शासित प्रदेशों के साथ आभासीय सम्मेलन की अध्यक्षता की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351157",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "0d36c1c2d23d4df769007afd",
+      "title": "केंद्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने नई दिल्ली में निर्यात संवर्धन परिषदों की समन्वय समिति की पहली बैठक का उद्घाटन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351153",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "90188d9ce9f10f5f2dc459a2",
+      "title": "डकार में ऐतिहासिक प्रदर्शन के बाद भारत के यूथ ओलंपिक पदक विजेताओं को डॉ. मनसुख मांडविया ने सम्मानित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351171",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "3d4013ab0bd622df51b64c70",
+      "title": "दिशा 2.0 योजना के अंतर्गत राष्ट्रीय विधि विश्वविद्यालय, जोधपुर में क्षेत्रीय कार्यशाला आयोजित",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351123",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "9c4133eb7f1538c9037915cc",
+      "title": "विज्ञान एवं प्रौद्योगिकी की पहलों ने 50 करोड़ भारतीयों को गरीबी से बाहर निकालने में बहुत मदद की है; प्रधानमंत्री नरेन्द्र मोदी की दूरदृष्टि ने गरीबी के खिलाफ भारत की लड़ाई में बदलाव लाया है: डॉ. जितेंद्र सिंह",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351174",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "906786555fd321d1f1a7e8f0",
+      "title": "कौशल विकास और उद्यमिता मंत्रालय ने गरीबी उन्मूलन में भारत की उपलब्धि का उत्सव मनाया; अधिकारियों, कर्मचारियों, हितधारकों और लाभार्थियों के योगदान को सराहा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351146",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "98478dde98324c8e5c3b22ce",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने नई दिल्ली में नेफेड के नवीनीकृत मुख्यालय का उद्घाटन किया तथा दिल्ली, गुजरात और हरियाणा में तीन सहकारी परियोजनाओं का भूमिपूजन एवं शिलान्यास किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351095",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "d52d7d566d52f5dd76b010c0",
+      "title": "लगभग 50 करोड़ भारतीय गरीबी से बाहर निकले, जो कल्याण से सशक्तीकरण की दिशा में निर्णायक बदलाव को दर्शाता है: सर्बानंद सोनोवाल",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351140",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "8ec63bdfbb9c2afe8a74e38e",
+      "title": "एम्स मदुरै वर्ष 2027 में अपनी प्रमुख परिचालन उपलब्धियों के लिए तैयार: इसकी ओपीडी सेवाएँ पोंगल पर और आईपीडी सेवाएँ तमिल नववर्ष पर शुरू होंगी — केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "ac87f6b3c853273fcb3f3991",
+      "title": "एपीडा (एपीईडीए) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन -टैग वाले तुलाईपंजी चावल और 8 मीट्रिक टन गोबिंदभोग चावल के पहले निर्यात की सुविधा प्रदान की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351104",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "b5cb24baa5abcae19a431d69",
+      "title": "भारतीय नौसेना विशाखापत्तनम में पनडुब्बी रोधी उथले जल के युद्धपोत अमीनी और गोताखोरी सहायता पोत डीएससी ए22 को नौसेना में शामिल करेगी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "ec1ebcf77d31ef48ffe18c15",
+      "title": "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव और राज्य मंत्री श्री जितेंद्र सिंह ने जम्मू तवी-श्रीनगर मार्ग पर तीसरी वंदे भारत रेलगाड़ियों को हरी झंडी दिखाकर रवाना किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "1916eb6af8875957881c5281",
+      "title": "प्रधानमंत्री ने बेल्जियम के महामहिम किंग फिलिप से मुलाकात की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "9cd42cdefc8dab0a641bb3f4",
+      "title": "भारत की राष्ट्रपति चेन्नई में ब्रह्माकुमारीज की एक पहल, ‘वैल्यू-बेस्ड सोसाइटी फॉर गोल्डन एरा ऑफ तमिलनाडु’ के राज्यस्तरीय उद्घाटन समारोह में शामिल हुईं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351044",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "5671a3eed84a78b7bccf5fd5",
+      "title": "नीति आयोग ने भारत के डिजिटल विश्वास और क्वांटम लचीलेपन को मजबूत करने के लिए क्वांटम जोखिम मूल्यांकन रूपरेखा जारी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351101",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "cf620b8c4ad7f2360e0b7c22",
+      "title": "जनजातीय कार्य मंत्रालय 18 दिसंबर, 2026 को नई दिल्ली के भारत मंडपम में रानी दुर्गावती महिला सम्मेलन आयोजित करेगा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351107",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "3f6ebe5711396cd744c4bcf8",
+      "title": "डीएफएस ने नवंबर 2026 के लिए सीपीजीआरएएमएस शिकायत निवारण मूल्यांकन में सर्वोच्च श्रेणी हासिल की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351073",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "df684ab58167de31b1620777",
+      "title": "व्यय विभाग - 2026 वर्षांत समीक्षा:",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351173",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "87011ba951ef15a25a6f2430",
+      "title": "Governor’s Interaction with MSMEs and Banks",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 17 Dec 2026 19:00:00",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "1d165b4f2e85d946bc25bd9f",
+      "title": "Northern Coalsack Nebula",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-17T17:13:58+00:00",
+      "sourceDateText": "Thu, 17 Dec 2026 17:13:58 +0000",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
+    {
+      "id": "8815a4d0bb401a5fd3eac9af",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-17T16:52:46+00:00",
+      "sourceDateText": "Thu, 17 Dec 2026 16:52:46 +0000",
+      "firstSeenAt": "2026-12-17T22:10:28Z",
+      "lastSeenAt": "2026-12-17T22:10:28Z"
+    },
     {
       "id": "64266cffc67731f8fa461783",
       "title": "RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd",
@@ -43,7 +296,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "afaf573dda012c73db56f482",
@@ -54,7 +307,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "ec3ba88ea2f0ebe3d1428d1d",
@@ -65,7 +318,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 13:35:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "46679c6ed7c5826c9357d336",
@@ -76,7 +329,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 11:45:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "de1f10ea9c58e75953440f62",
@@ -87,7 +340,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 11:20:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "a13c9b5fc031729ab18a9053",
@@ -98,7 +351,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 10:05:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "01e08761ff65a237f23d393f",
@@ -109,7 +362,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "ac6c5b06fb20a371d7f49f46",
@@ -120,7 +373,7 @@
       "publishedAt": "2026-12-17T05:05:00+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "ca8660b6b6671a12c3c1b56e",
@@ -131,7 +384,7 @@
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 05:00:00 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "cd43f6d8e2cbdc0bd3e22379",
@@ -142,7 +395,7 @@
       "publishedAt": "2026-12-16T23:03:19+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 23:03:19 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "3927149c5f3fecca1b0a7443",
@@ -153,7 +406,7 @@
       "publishedAt": "2026-12-16T21:08:26+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 21:08:26 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "b2c9076a9968d802783dd227",
@@ -384,7 +637,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "17091b518dc3ee765e99fc29",
@@ -395,7 +648,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 16 Dec 2026 14:35:00",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "8e848783af9968bbba14f25c",
@@ -406,7 +659,7 @@
       "publishedAt": "2026-12-16T18:53:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 18:53:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "7e1ae5dbca1fab4131be6798",
@@ -417,7 +670,7 @@
       "publishedAt": "2026-12-16T16:45:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 16:45:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "e69c37f4571d6d6210a610f9",
@@ -428,7 +681,7 @@
       "publishedAt": "2026-12-16T16:00:54+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 16:00:54 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "e337042c10ce8f8494a81f66",
@@ -439,7 +692,7 @@
       "publishedAt": "2026-12-16T13:16:11+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 13:16:11 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T13:16:40Z"
+      "lastSeenAt": "2026-12-17T22:10:28Z"
     },
     {
       "id": "5c54b31f9f315e5a1f4d000e",
@@ -21780,259 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-26T22:43:28Z",
       "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "d94fa48c48fcc08a8ceb4131",
-      "title": "रक्षा मंत्री ने ‘स्वावलंबन 2026’ में रक्षा क्षेत्र में आत्मनिर्भरता के अगले चरण ‘आत्मनिर्भरता 2.0’ का आह्वान किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328727",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "dfc519dd5290724ca6399d4e",
-      "title": "NASA’s Perseverance Offers Clues to Protect Crews From Mars Dust",
-      "url": "https://www.nasa.gov/missions/mars-2020-perseverance/nasas-perseverance-offers-clues-to-protect-crews-from-mars-dust/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T21:07:28+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 21:07:28 +0000",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-28T13:02:20Z"
-    },
-    {
-      "id": "83b9dd1ec61f14fb08ebbc20",
-      "title": "NEO Surveyor’s Sunshade Gets Inspected",
-      "url": "https://science.nasa.gov/photojournal/neo-surveyors-sunshade-gets-inspected/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T20:53:13+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 20:53:13 +0000",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T22:19:05Z"
-    },
-    {
-      "id": "c1f263340d4afb79776f35d3",
-      "title": "Solar Cells Inspected on NASA’s NEO Surveyor",
-      "url": "https://science.nasa.gov/photojournal/solar-cells-inspected-on-nasas-neo-surveyor/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T20:52:24+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 20:52:24 +0000",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T22:19:05Z"
-    },
-    {
-      "id": "ba3544ba46311085efc19b18",
-      "title": "NASA SEES Interns Tackle Real-World Challenges in Lunar Exploration",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-sees-interns-tackle-real-world-challenges-in-lunar-exploration/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T19:28:08+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 19:28:08 +0000",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T22:19:05Z"
-    },
-    {
-      "id": "89b82efc97f5f84f999a2d91",
-      "title": "NASA Invites Media to Moon Landing Simulation Experience in California",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-moon-landing-simulation-experience-in-california/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T17:13:44+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 17:13:44 +0000",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T12:19:31Z"
-    },
-    {
-      "id": "2ae86c2e6dfae3ef87c98d24",
-      "title": "NASA’s X-59 Aircraft and Test Pilot",
-      "url": "https://www.nasa.gov/image-article/nasas-x-59-aircraft-and-test-pilot/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T15:25:47+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 15:25:47 +0000",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T12:19:31Z"
-    },
-    {
-      "id": "4e6f5c4fdf0aa6532ef9c967",
-      "title": "NASA, USDA Sign Agreement Advancing Earth Science, Agriculture",
-      "url": "https://www.nasa.gov/news-release/nasa-usda-sign-agreement-advancing-earth-science-agriculture/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-26T13:54:25+00:00",
-      "sourceDateText": "Mon, 26 Oct 2026 13:54:25 +0000",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "a0fdebb4d20cd7883150c140",
-      "title": "रेल मंत्री एवं पश्चिम बंगाल के मुख्यमंत्री ने जयपुर (खातीपुरा) - टाटानगर - सांतरागाछी एक्सप्रेस ट्रेन का हरी झंडी दिखाकर किया शुभारंभ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328605",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "a6b0ab77eec1f8cffd40f169",
-      "title": "डॉ. जितेन्‍द्र सिंह ने लोकनायक भवन परिसर और पेंशन एवं पेंशनभोगी कल्याण विभाग के कार्यालयों में विशेष स्वच्छता अभियान की समीक्षा की; ‘सफाई’ कर्मचारियों को सम्मानित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328638",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "ebae45062b215b4f1ba12225",
-      "title": "पत्तन, पोत परिवहन और जलमार्ग मंत्रालय ने विशेष अभियान 6 के अंतर्गत स्वच्छता अभियानों को सुदृढ़ किया और सुशासन को बढ़ावा दिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328615",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "0040b7b39c5289fff986f116",
-      "title": "नशे से आज़ादी तक करीमगंज असम के राहुल शर्मा का नशे की लत से उबरते हुए पुनर्वास तक का सफ़र",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328596",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "6fe80994f21bf2fa202ad1a7",
-      "title": "सतर्कता जागरूकता सप्ताह के अवसर पर विधायी विभाग और विधिक मामलों के विभाग ने सत्यनिष्ठा की शपथ ली",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328616",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "30f771987dedeec95f51bf47",
-      "title": "कोयला मंत्रालय के अंतर्गत केंद्रीय सार्वजनिक क्षेत्र के उपक्रमों ने 'विशेष स्वच्छता अभियान 6' के तहत बड़ी उपलब्धियां हासिल की हैं; 130.16 लाख वर्ग फुट क्षेत्र की सफाई की गई और कबाड़ (स्क्रैप) के निपटान से 53.94 करोड़ रुपये की कमाई हुई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328598",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "fe90d2fd7bfd4e5df74448bc",
-      "title": "नवीन एवं नवीकरणीय ऊर्जा मंत्रालय ने विशेष अभियान 6.0 के अंतर्गत स्वच्छता और फाइल निपटान की प्रगति की समीक्षा की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328617",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "059cdaecbc559e9c014a64db",
-      "title": "केंद्रीय स्वास्थ्य और परिवार कल्याण मंत्रालय ने ईमानदारी की शपथ के साथ सतर्कता जागरूकता सप्ताह 2026 मनाया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328594",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "c28937efbdf94290286e969a",
-      "title": "रक्षा अधिग्रहण परिषद ने रक्षा बलों के लिए 2.12 लाख करोड़ रुपये के पूंजी अधिग्रहण प्रस्तावों को मंजूरी दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328597",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "f730c84f6875f332ab7f7f49",
-      "title": "भारतीय दूरसंचार नियामक प्राधिकरण ने एप्लिकेशन-आधारित रैखिक टेलीविजन वितरण सेवाओं के प्राधिकरण ढांचे पर अपनी सिफारिशें जारी की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328614",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "f471fcfbba2679e1e09acc9b",
-      "title": "केंद्रीय स्वास्थ्य और परिवार कल्याण मंत्रालय ने विशेष अभियान 6 की प्रगति और कायाकल्प गतिविधियों की तैयारियों की समीक्षा की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328595",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "d486daebb21e5bd8bb4ac82a",
-      "title": "आईएनएस त्रिशूल इटली के सिविटावेकिया शहर पहुंचा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328531",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "8c7375e2a3e4dbdb93a89b81",
-      "title": "लोकसभा अध्यक्ष ने 12वें BRICS संसदीय फोरम, 2026 का उद्घाटन किया; जन-केंद्रित विकास के लिए संसदों को सशक्त बनाने पर दिया जोर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328446",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "df93eb382a6580e9d0c08452",
-      "title": "सतर्कता जागरूकता सप्ताह 2026",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328515",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
-    },
-    {
-      "id": "dd6bc0519f42e32eeb6e0697",
-      "title": "कैबिनेट सचिव डॉ. टी.वी. सोमनाथन ने बंगाल की खाड़ी में आने वाले चक्रवात से निपटने की तैयारियों की समीक्षा के लिए राष्ट्रीय संकट प्रबंधन समिति (NCMC) की बैठक की अध्यक्षता की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328453",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T13:11:08Z",
-      "lastSeenAt": "2026-10-26T13:11:08Z"
     }
   ]
 }
