@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T22:10:28Z",
+  "checkedAt": "2026-12-18T05:29:56Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-17T22:10:28Z",
-      "lastSuccessAt": "2026-12-17T22:10:28Z",
+      "checkedAt": "2026-12-18T05:29:56Z",
+      "lastSuccessAt": "2026-12-18T05:29:56Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-17T22:10:28Z",
-      "lastSuccessAt": "2026-12-17T22:10:28Z",
+      "checkedAt": "2026-12-18T05:29:56Z",
+      "lastSuccessAt": "2026-12-18T05:29:56Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,123 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-17T22:10:28Z",
-      "lastSuccessAt": "2026-12-17T22:10:28Z",
+      "checkedAt": "2026-12-18T05:29:56Z",
+      "lastSuccessAt": "2026-12-18T05:29:56Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "fa2de3acd5edda42a6c7ccc5",
+      "title": "भारतीय तटरक्षक बल ने दूसरे स्वदेशी प्रदूषण नियंत्रण पोत समुद्र प्रचेत को देश की सेवा में शामिल किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351242",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "9274fce63ce2961014725a6a",
+      "title": "वायु सेना प्रमुख ने दक्षिणी वायु कमान में आयोजित कमांडरों के सम्मेलन की अध्यक्षता की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351241",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "cad332d1da6af43bb20df173",
+      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने गरीबी से बाहर निकलने वाले लगभग 50 करोड़ लोगों की ऐतिहासिक उपलब्धि का प्रदर्शन के लिए विशेष चर्चा कार्यक्रम आयोजित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351244",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "2db5d75d3ddea14fe64137bf",
+      "title": "वित्त मंत्रालय के आर्थिक कार्य विभाग ने भारत के जलवायु वित्त वर्गीकरण का फ्रेमवर्क जारी किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351245",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "1f08ef6d3b9161fd75e4fe97",
+      "title": "जम्मू और श्रीनगर के बीच तीसरी वंदे भारत ट्रेन की शुरुआत के अवसर पर डॉ. जितेंद्र सिंह ने कहा कि ‘कश्मीर तक ट्रेन’ का प्रधानमंत्री मोदी का विजन दिलों को जोड़ने का प्रतीक है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351240",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "2c61c48ee04a4e6b745da248",
+      "title": "वर्षांत समीक्षा 2026: भूमि संसाधन विभाग",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351243",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "acb018644aa72fb419349d97",
+      "title": "Result of Underwriting Auction conducted on December 18, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 18 Dec 2026 10:30:00",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "76c6ce2f685d437b1dba4395",
+      "title": "Money Market Operations as on December 17, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 18 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "eda05bd59225acbd0cf84d61",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-17T23:11:51+00:00",
+      "sourceDateText": "Thu, 17 Dec 2026 23:11:51 +0000",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
+    {
+      "id": "1f88abb01cf2a4914d019871",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-17T22:05:52+00:00",
+      "sourceDateText": "Thu, 17 Dec 2026 22:05:52 +0000",
+      "firstSeenAt": "2026-12-18T05:29:56Z",
+      "lastSeenAt": "2026-12-18T05:29:56Z"
+    },
     {
       "id": "99f3852f9a692d562308fcff",
       "title": "इंजीननयररंग सेवा परीक्षा, 2026",
@@ -43,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "7c0e73332ae4500398fc7127",
@@ -54,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "504d14cdc453d102206a4b76",
@@ -65,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "0d36c1c2d23d4df769007afd",
@@ -76,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "90188d9ce9f10f5f2dc459a2",
@@ -87,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "3d4013ab0bd622df51b64c70",
@@ -98,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "9c4133eb7f1538c9037915cc",
@@ -109,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "906786555fd321d1f1a7e8f0",
@@ -120,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "98478dde98324c8e5c3b22ce",
@@ -131,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "d52d7d566d52f5dd76b010c0",
@@ -142,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "8ec63bdfbb9c2afe8a74e38e",
@@ -153,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "ac87f6b3c853273fcb3f3991",
@@ -164,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "b5cb24baa5abcae19a431d69",
@@ -175,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "ec1ebcf77d31ef48ffe18c15",
@@ -186,7 +296,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "1916eb6af8875957881c5281",
@@ -263,7 +373,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 19:00:00",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "1d165b4f2e85d946bc25bd9f",
@@ -274,7 +384,7 @@
       "publishedAt": "2026-12-17T17:13:58+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 17:13:58 +0000",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "8815a4d0bb401a5fd3eac9af",
@@ -285,7 +395,7 @@
       "publishedAt": "2026-12-17T16:52:46+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 16:52:46 +0000",
       "firstSeenAt": "2026-12-17T22:10:28Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "64266cffc67731f8fa461783",
@@ -296,7 +406,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "afaf573dda012c73db56f482",
@@ -307,7 +417,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "ec3ba88ea2f0ebe3d1428d1d",
@@ -318,7 +428,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 13:35:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "46679c6ed7c5826c9357d336",
@@ -329,7 +439,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 11:45:00",
       "firstSeenAt": "2026-12-17T13:16:40Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "de1f10ea9c58e75953440f62",
@@ -340,7 +450,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 11:20:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "a13c9b5fc031729ab18a9053",
@@ -351,7 +461,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 10:05:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "01e08761ff65a237f23d393f",
@@ -362,7 +472,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 17 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "ac6c5b06fb20a371d7f49f46",
@@ -373,7 +483,7 @@
       "publishedAt": "2026-12-17T05:05:00+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "ca8660b6b6671a12c3c1b56e",
@@ -384,7 +494,7 @@
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "sourceDateText": "Thu, 17 Dec 2026 05:00:00 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "cd43f6d8e2cbdc0bd3e22379",
@@ -395,7 +505,7 @@
       "publishedAt": "2026-12-16T23:03:19+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 23:03:19 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "3927149c5f3fecca1b0a7443",
@@ -406,7 +516,7 @@
       "publishedAt": "2026-12-16T21:08:26+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 21:08:26 +0000",
       "firstSeenAt": "2026-12-17T05:59:16Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "b2c9076a9968d802783dd227",
@@ -659,7 +769,7 @@
       "publishedAt": "2026-12-16T18:53:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 18:53:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "7e1ae5dbca1fab4131be6798",
@@ -670,7 +780,7 @@
       "publishedAt": "2026-12-16T16:45:01+00:00",
       "sourceDateText": "Wed, 16 Dec 2026 16:45:01 +0000",
       "firstSeenAt": "2026-12-16T21:08:46Z",
-      "lastSeenAt": "2026-12-17T22:10:28Z"
+      "lastSeenAt": "2026-12-18T05:29:56Z"
     },
     {
       "id": "e69c37f4571d6d6210a610f9",
@@ -21917,116 +22027,6 @@
       "id": "aed91fb1f86a7f785495ffa5",
       "title": "महिला एवं बाल विकास मंत्रालय ने स्वच्छता और शिकायतों के निपटारे के लिए विशेष अभियान 6 की प्रगति की समीक्षा की",
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328784",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "d5cc8173f7e0267adc985fc7",
-      "title": "सीएसआईआर-राष्ट्रीय भौतिक प्रयोगशाला ने 53वें शांति स्वरूप भटनागर स्मृति टूर्नामेंट, प्रथम जोनल (आउटडोर) 2026 की मेजबानी की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328728",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "0346b20096dfcfc905252aad",
-      "title": "स्वच्छता अभियान 6.0",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328739",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "8d14d15837ecef9487c4177e",
-      "title": "भारत ने नई दिल्ली में विधिक माप विज्ञान की अंतरराष्ट्रीय समिति की 61वीं बैठक की मेजबानी की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328735",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "50ce5d2935f971c9d9e502f9",
-      "title": "प्रधानमंत्री 27 अक्टूबर को इमर्जिंग साइंस, टेक्नोलॉजी एंड इनोवेशन कॉन्क्लेव 2026 का उद्घाटन करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328693",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "8f6486dd7d84b2e0c8eebdbb",
-      "title": "मोरारजी देसाई राष्ट्रीय योग संस्थान ने पतंजल योगसूत्र पर पांच दिवसीय राष्ट्रीय कार्यशाला का उद्घाटन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328723",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "f8178ea1710394adc83e5747",
-      "title": "सड़क परिवहन एवं राजमार्ग मंत्रालय 28 अक्टूबर, 2026 को दिल्ली-एनसीआर में 'परिवर्तन' योजना के तहत 'ट्रांसपोर्ट मेला' आयोजित करेगा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328709",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "312e87d00cac36e86abe4834",
-      "title": "सड़क परिवहन एवं राजमार्ग मंत्रालय ने ई85/ई100 फ्लेक्स फ्यूल वाहनों को बढ़ावा देने के लिए नियमों में बदलाव किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328676",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "5ca36539b6bd4d76bcf696f1",
-      "title": "माननीय राज्यसभा उपसभापति श्री हरिवंश ने नई दिल्ली, भारतीय संसद के केंद्रीय कक्ष में 12वें ब्रिक्स संसदीय मंच के उद्घाटन सत्र में स्वागत भाषण दिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328669",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "5901da65b93dc31f6a5723c5",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जेपी नड्डा ने नशा मुक्ति सेवाओं में लगे चिकित्सा और संबद्ध स्वास्थ्य पेशेवरों के लिए क्षमता निर्माण कार्यक्रम की शुरुआत की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328738",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-26T22:43:28Z",
-      "lastSeenAt": "2026-10-27T05:11:44Z"
-    },
-    {
-      "id": "d5a43f5a9aecbc4c1158cc35",
-      "title": "'नशा मुक्त युवा अभियान' के छठे सप्ताह के दौरान, 'माय भारत ' ने 36 राज्यों और केंद्र शासित प्रदेशों में 2.11 लाख से अधिक प्रतिभागियों को एकजुट किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2328673",
       "sourceId": "pib",
       "sourceName": "Press Information Bureau",
       "publishedAt": null,
