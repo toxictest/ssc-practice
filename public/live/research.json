@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T05:21:18Z",
+  "checkedAt": "2026-12-19T12:20:51Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "ok": true,
-      "checkedAt": "2026-12-19T05:21:18Z",
+      "ok": false,
+      "checkedAt": "2026-12-19T12:20:51Z",
       "lastSuccessAt": "2026-12-19T05:21:18Z",
-      "count": 20,
-      "error": null
+      "count": 0,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "rbi",
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-19T05:21:18Z",
-      "lastSuccessAt": "2026-12-19T05:21:18Z",
+      "checkedAt": "2026-12-19T12:20:51Z",
+      "lastSuccessAt": "2026-12-19T12:20:51Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,35 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-19T05:21:18Z",
-      "lastSuccessAt": "2026-12-19T05:21:18Z",
+      "checkedAt": "2026-12-19T12:20:51Z",
+      "lastSuccessAt": "2026-12-19T12:20:51Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "0a0160d8b6c7f28e97c6c13c",
+      "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Sat, 19 Dec 2026 17:25:00",
+      "firstSeenAt": "2026-12-19T12:20:51Z",
+      "lastSeenAt": "2026-12-19T12:20:51Z"
+    },
+    {
+      "id": "721dbb573d6945857aaa2042",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-19T05:05:00+00:00",
+      "sourceDateText": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-19T12:20:51Z",
+      "lastSeenAt": "2026-12-19T12:20:51Z"
+    },
     {
       "id": "36114fe5283d0ade51a19e6b",
       "title": "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने सेमीकॉन इंडिया कार्यक्रम (सेमीकॉन 2.0) के दूसरे चरण के तहत स्तंभ 1 (डिजाइन) की शुरुआत की",
@@ -120,7 +142,7 @@
       "publishedAt": "2026-12-19T03:21:02+00:00",
       "sourceDateText": "Sat, 19 Dec 2026 03:21:02 +0000",
       "firstSeenAt": "2026-12-19T05:21:18Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "f244e535399f8e0301210fc8",
@@ -131,7 +153,7 @@
       "publishedAt": "2026-12-18T23:22:21+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 23:22:21 +0000",
       "firstSeenAt": "2026-12-19T05:21:18Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "1153c5807a6c199fc66a88c1",
@@ -351,7 +373,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 19:05:00",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "a935031cf8c50873ad4232da",
@@ -362,7 +384,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 18:30:00",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "6f4687eb996688edbc24bc61",
@@ -373,7 +395,7 @@
       "publishedAt": "2026-12-18T20:21:49+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 20:21:49 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "52ebae2a3a561380b96a98da",
@@ -384,7 +406,7 @@
       "publishedAt": "2026-12-18T19:22:10+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 19:22:10 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "280f9e69dd10cc38d7b904ab",
@@ -395,7 +417,7 @@
       "publishedAt": "2026-12-18T17:10:13+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 17:10:13 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "f0fc7e3dd2a16d8298b314d5",
@@ -406,7 +428,7 @@
       "publishedAt": "2026-12-18T16:56:28+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 16:56:28 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "605d7ccd3ae8cc67e29391c6",
@@ -417,7 +439,7 @@
       "publishedAt": "2026-12-18T16:00:00+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 16:00:00 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "657c5aabdd0e1f0646a40c80",
@@ -428,7 +450,7 @@
       "publishedAt": "2026-12-18T15:42:24+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 15:42:24 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "7130fc2768d7a5fb6ee66d09",
@@ -439,7 +461,7 @@
       "publishedAt": "2026-12-18T15:27:54+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 15:27:54 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "4412bb3a4c6d6a16555ceff9",
@@ -703,7 +725,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:30:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "ea9750b29cb0b781a0690976",
@@ -714,7 +736,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "ed09da3c4081a02c8fe9f22c",
@@ -725,7 +747,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "71f7c43ad4c7a3edecdb4c95",
@@ -736,7 +758,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 15:05:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "ff96d865c8c759b6d3acc218",
@@ -747,7 +769,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 14:15:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "add5e0c7c9a0829fbc00062c",
@@ -758,7 +780,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 12:40:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "4375aa1ea31a39ed33b1ecc7",
@@ -868,7 +890,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 10:30:00",
       "firstSeenAt": "2026-12-18T05:29:56Z",
-      "lastSeenAt": "2026-12-19T05:21:18Z"
+      "lastSeenAt": "2026-12-19T12:20:51Z"
     },
     {
       "id": "76c6ce2f685d437b1dba4395",
@@ -22005,28 +22027,6 @@
       "id": "fdbf6a2e29d970c7461d9789",
       "title": "प्रधानमंत्री से लिकटेंस्टीन के हेरेडिटरी प्रिंस एलॉइस ने मुलाकात की",
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329276",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "d34184fade6b035b37527079",
-      "title": "नागरिक उड्डयन मंत्रालय ने आने वाले सर्दियों के मौसम में कोहरे से निपटने की तैयारियां सुनिश्चित करने को लेकर पहली बैठक आयोजित की; इस दौरान यात्रियों को होने वाली असुविधा को कम करने पर जोर दिया गया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329283",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "d16bfffcf083942c2b2c36f1",
-      "title": "गोवा में 29वीं ऊर्जा प्रौद्योगिकी बैठक का उद्घाटन किया गया, इस दौरान नवाचार और भारत की ऊर्जा सुरक्षा प्राथमिकताओं पर प्रकाश डाला गया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329284",
       "sourceId": "pib",
       "sourceName": "Press Information Bureau",
       "publishedAt": null,
