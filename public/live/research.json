@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T22:04:58Z",
+  "checkedAt": "2026-12-19T05:21:18Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-18T22:04:58Z",
-      "lastSuccessAt": "2026-12-18T22:04:58Z",
+      "checkedAt": "2026-12-19T05:21:18Z",
+      "lastSuccessAt": "2026-12-19T05:21:18Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-18T22:04:58Z",
-      "lastSuccessAt": "2026-12-18T22:04:58Z",
+      "checkedAt": "2026-12-19T05:21:18Z",
+      "lastSuccessAt": "2026-12-19T05:21:18Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,112 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-18T22:04:58Z",
-      "lastSuccessAt": "2026-12-18T22:04:58Z",
+      "checkedAt": "2026-12-19T05:21:18Z",
+      "lastSuccessAt": "2026-12-19T05:21:18Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "36114fe5283d0ade51a19e6b",
+      "title": "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने सेमीकॉन इंडिया कार्यक्रम (सेमीकॉन 2.0) के दूसरे चरण के तहत स्तंभ 1 (डिजाइन) की शुरुआत की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351767",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "ea61da65ee651c52b0e725c6",
+      "title": "जापान ने दिल्ली मास रैपिड ट्रांसपोर्ट सिस्टम प्रोजेक्ट (चरण 5ए) (एक) के लिए भारत को 6,624.22 करोड़ रुपये की आधिकारिक विकास सहायता (ओडीए) देने की प्रतिबद्धता जताई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351773",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "5736959276c7c7f9c70e84e1",
+      "title": "इंडियाAI मिशन और आईआईटी दिल्ली ने “एक अरब उद्यमियों के लिए विश्वसनीय और उद्देश्यपूर्ण एआई का निर्माण” विषय पर डॉ. विशाल सिक्का का विशेष व्याख्यान आयोजित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351762",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "73e77bfee220f926c45fb50c",
+      "title": "डीजीजीआई कोयंबटूर जोनल इकाई ने सब्सिडी वाले यूरिया को पशु आहार निर्माताओं को डायवर्ट किए जाने के खिलाफ एक बड़ी कार्रवाई करते हुए 115 टन कृषि ग्रेड यूरिया (एजीयू) जब्त किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351770",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "72abdb5daabe5937b3936823",
+      "title": "डीआरआई ने मिजोरम में लगभग 67,000 किलोग्राम सब्सिडी वाला यूरिया जब्त किया; इसे म्यांमार में अनधिकृत रूप से निर्यात करने के लिए भेजे जाने की आशंका है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "1468f6673fa0d6c542addeac",
+      "title": "राष्ट्रव्यापी ‘नशा मुक्त भारत प्रश्नोत्तरी’ में करीब 24 हजार प्रतिभागियों ने हिस्सा लिया; सामाजिक न्‍याय और अधिकारिता मंत्रालय ने नशामुक्त भारत के निर्माण के लिए अधिक जनभागीदारी की अपील की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "35ad5b52ffb12c1a1d7f51d6",
+      "title": "छोटे व्यवसाय से वित्तीय आत्मनिर्भरता तक",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351766",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "578d573fc5aad4328dcf3db8",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-19T03:21:02+00:00",
+      "sourceDateText": "Sat, 19 Dec 2026 03:21:02 +0000",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
+    {
+      "id": "f244e535399f8e0301210fc8",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-18T23:22:21+00:00",
+      "sourceDateText": "Fri, 18 Dec 2026 23:22:21 +0000",
+      "firstSeenAt": "2026-12-19T05:21:18Z",
+      "lastSeenAt": "2026-12-19T05:21:18Z"
+    },
     {
       "id": "1153c5807a6c199fc66a88c1",
       "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
@@ -43,7 +142,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "410c4d3cc2a0cf0c7bfa6096",
@@ -54,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "a3df6ff62f589db48fc55c42",
@@ -65,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "aa3f1f397d3866c76413efce",
@@ -76,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "35fabbf63c9960e8889cfa1d",
@@ -87,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "4c448f78aa49f5846d3f1905",
@@ -98,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "3e0ac5e97216699529828717",
@@ -109,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "2619994bb3b3cbb2987f9f15",
@@ -120,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "b67e6482c67c9bf65a6b91c5",
@@ -131,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "38ca10fb2f349579279af63a",
@@ -142,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "2fc48adee4856bf3521c3f93",
@@ -153,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "4e7ed016a45fe9f58daaba4f",
@@ -164,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "1156073568a0852d86c0ad9f",
@@ -175,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "ad781a7cfa97880847a991e4",
@@ -252,7 +351,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 19:05:00",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "a935031cf8c50873ad4232da",
@@ -263,7 +362,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 18:30:00",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "6f4687eb996688edbc24bc61",
@@ -274,7 +373,7 @@
       "publishedAt": "2026-12-18T20:21:49+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 20:21:49 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "52ebae2a3a561380b96a98da",
@@ -285,7 +384,7 @@
       "publishedAt": "2026-12-18T19:22:10+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 19:22:10 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "280f9e69dd10cc38d7b904ab",
@@ -296,7 +395,7 @@
       "publishedAt": "2026-12-18T17:10:13+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 17:10:13 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "f0fc7e3dd2a16d8298b314d5",
@@ -307,7 +406,7 @@
       "publishedAt": "2026-12-18T16:56:28+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 16:56:28 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "605d7ccd3ae8cc67e29391c6",
@@ -318,7 +417,7 @@
       "publishedAt": "2026-12-18T16:00:00+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 16:00:00 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "657c5aabdd0e1f0646a40c80",
@@ -329,7 +428,7 @@
       "publishedAt": "2026-12-18T15:42:24+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 15:42:24 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "7130fc2768d7a5fb6ee66d09",
@@ -340,7 +439,7 @@
       "publishedAt": "2026-12-18T15:27:54+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 15:27:54 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "4412bb3a4c6d6a16555ceff9",
@@ -351,7 +450,7 @@
       "publishedAt": "2026-12-18T15:26:35+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 15:26:35 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "eea2c8231eba3bf3da9fe831",
@@ -604,7 +703,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:30:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "ea9750b29cb0b781a0690976",
@@ -615,7 +714,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "ed09da3c4081a02c8fe9f22c",
@@ -626,7 +725,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "71f7c43ad4c7a3edecdb4c95",
@@ -637,7 +736,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 15:05:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "ff96d865c8c759b6d3acc218",
@@ -648,7 +747,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 14:15:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "add5e0c7c9a0829fbc00062c",
@@ -659,7 +758,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 12:40:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "4375aa1ea31a39ed33b1ecc7",
@@ -769,7 +868,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 10:30:00",
       "firstSeenAt": "2026-12-18T05:29:56Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "76c6ce2f685d437b1dba4395",
@@ -780,7 +879,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-18T05:29:56Z",
-      "lastSeenAt": "2026-12-18T22:04:58Z"
+      "lastSeenAt": "2026-12-19T05:21:18Z"
     },
     {
       "id": "eda05bd59225acbd0cf84d61",
@@ -21934,105 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-28T05:48:59Z",
       "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "b09fe21f3742b11ea9ff7a90",
-      "title": "केन्द्रीय सचिव श्री सुधांश पंत ने गुवाहाटी में शिल्प समागम मेले का दौरा किया; कारीगरों के स्टॉलों और मंत्रालय के पवेलियन का जायजा लिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329287",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "21eb397d98e8fd7070a3057a",
-      "title": "केंद्रीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल की नीदरलैंड यात्रा से मजबूत हुई भारत-नीदरलैंड व्यापार और निवेश साझेदारी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329280",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "b02616d3a8405f71c7255816",
-      "title": "केंद्रीय शिक्षा मंत्री श्री प्रल्हाद जोशी ने नई दिल्ली में सीबीएसई अनुभव केंद्र का उद्घाटन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329279",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "826f3e6c0e827d91e58b4e4a",
-      "title": "भारत ने बुसान में जहाज निर्माण आपूर्ति श्रृंखला से लेकर जहाज पुनर्चक्रण तक अपने समुद्री सहयोग का विस्तार किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329285",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "fc7a1c4039af7bd2d255949b",
-      "title": "केंद्रीय राज्य मंत्री रक्षा खडसे ने खेल कूटनीति और युवा विकास को आगे बढ़ाने में भारत-न्यूजीलैंड रग्बी सीरीज की भूमिका पर प्रकाश डाला",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329281",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "29243bd616933e5755e057cc",
-      "title": "अगली पीढ़ी के अपतटीय गश्ती पोत (यार्ड 1283, सृष्टि) का जलावतरण",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329278",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-28T05:48:59Z"
-    },
-    {
-      "id": "564f4abfd42da56982333e3a",
-      "title": "Money Market Operations as on October 27, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63874",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Wed, 28 Oct 2026 09:00:00",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-29T05:54:16Z"
-    },
-    {
-      "id": "04104e8e8863440fcbde70e4",
-      "title": "Curiosity Blog, Sols 5043-5049: Preparing to Drill at ‘Nazca’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5043-5049-preparing-to-drill-at-nazca/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-28T05:39:46+00:00",
-      "sourceDateText": "Wed, 28 Oct 2026 05:39:46 +0000",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "232bbc9efcfd689d012ccde5",
-      "title": "APOD: 2026 October 28 – The Mutual Occultation of Ganymede and Io",
-      "url": "https://science.nasa.gov/image-article/apod-2026-october-28-the-mutual-occultation-of-ganymede-and-io/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-28T04:05:00+00:00",
-      "sourceDateText": "Wed, 28 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-28T05:48:59Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
     }
   ]
 }
