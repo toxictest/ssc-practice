@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T21:24:59Z",
+  "checkedAt": "2026-12-20T05:11:09Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-19T21:24:59Z",
-      "lastSuccessAt": "2026-12-19T21:24:59Z",
+      "checkedAt": "2026-12-20T05:11:09Z",
+      "lastSuccessAt": "2026-12-20T05:11:09Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-19T21:24:59Z",
-      "lastSuccessAt": "2026-12-19T21:24:59Z",
+      "checkedAt": "2026-12-20T05:11:09Z",
+      "lastSuccessAt": "2026-12-20T05:11:09Z",
       "count": 10,
       "error": null
     },
@@ -27,8 +27,8 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-19T21:24:59Z",
-      "lastSuccessAt": "2026-12-19T21:24:59Z",
+      "checkedAt": "2026-12-20T05:11:09Z",
+      "lastSuccessAt": "2026-12-20T05:11:09Z",
       "count": 10,
       "error": null
     }
@@ -43,7 +43,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "6124ee058ff756b8293d05c6",
@@ -54,7 +54,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "1391f8f317e7c5a372e8360e",
@@ -65,7 +65,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "1c2bc83e391eff6e813ea9f3",
@@ -76,7 +76,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "9018e57df6dbb3b3a041c44f",
@@ -87,7 +87,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "58123578b8c8226528eea843",
@@ -98,7 +98,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "f1572fd6ef8770451857362e",
@@ -109,7 +109,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "60fc348ded0525e6c732ad33",
@@ -120,7 +120,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "aca29e4fe3f1b60c0c6bc32b",
@@ -131,7 +131,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "f7d8feeed5fc54f663d8b6bb",
@@ -142,7 +142,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "9138763fdfc0ac2f710524de",
@@ -153,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "9447c25b122dde39b4e8fbb6",
@@ -164,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "bc37c017fb180552ed951248",
@@ -175,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "fa7eee8d959bd39ef239165c",
@@ -186,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "975e68fb544ac748168cadf7",
@@ -197,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "15d8861a578f05f39fe80f3c",
@@ -208,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "da10b43132385c1712ec760f",
@@ -219,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "e4ad473e5ec81033a8ce5e8c",
@@ -230,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "64e9baaba8011d2ed79c188f",
@@ -241,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "bd72f0de04bd4a90b83c8c39",
@@ -252,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-19T21:24:59Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "0a0160d8b6c7f28e97c6c13c",
@@ -263,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "Sat, 19 Dec 2026 17:25:00",
       "firstSeenAt": "2026-12-19T12:20:51Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "721dbb573d6945857aaa2042",
@@ -274,7 +274,7 @@
       "publishedAt": "2026-12-19T05:05:00+00:00",
       "sourceDateText": "Sat, 19 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-19T12:20:51Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "36114fe5283d0ade51a19e6b",
@@ -362,7 +362,7 @@
       "publishedAt": "2026-12-19T03:21:02+00:00",
       "sourceDateText": "Sat, 19 Dec 2026 03:21:02 +0000",
       "firstSeenAt": "2026-12-19T05:21:18Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "f244e535399f8e0301210fc8",
@@ -373,7 +373,7 @@
       "publishedAt": "2026-12-18T23:22:21+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 23:22:21 +0000",
       "firstSeenAt": "2026-12-19T05:21:18Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "1153c5807a6c199fc66a88c1",
@@ -593,7 +593,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 19:05:00",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "a935031cf8c50873ad4232da",
@@ -604,7 +604,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 18:30:00",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "6f4687eb996688edbc24bc61",
@@ -615,7 +615,7 @@
       "publishedAt": "2026-12-18T20:21:49+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 20:21:49 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "52ebae2a3a561380b96a98da",
@@ -626,7 +626,7 @@
       "publishedAt": "2026-12-18T19:22:10+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 19:22:10 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "280f9e69dd10cc38d7b904ab",
@@ -637,7 +637,7 @@
       "publishedAt": "2026-12-18T17:10:13+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 17:10:13 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "f0fc7e3dd2a16d8298b314d5",
@@ -648,7 +648,7 @@
       "publishedAt": "2026-12-18T16:56:28+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 16:56:28 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "605d7ccd3ae8cc67e29391c6",
@@ -659,7 +659,7 @@
       "publishedAt": "2026-12-18T16:00:00+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 16:00:00 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "657c5aabdd0e1f0646a40c80",
@@ -670,7 +670,7 @@
       "publishedAt": "2026-12-18T15:42:24+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 15:42:24 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "7130fc2768d7a5fb6ee66d09",
@@ -681,7 +681,7 @@
       "publishedAt": "2026-12-18T15:27:54+00:00",
       "sourceDateText": "Fri, 18 Dec 2026 15:27:54 +0000",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "4412bb3a4c6d6a16555ceff9",
@@ -945,7 +945,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:30:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "ea9750b29cb0b781a0690976",
@@ -956,7 +956,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "ed09da3c4081a02c8fe9f22c",
@@ -967,7 +967,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "71f7c43ad4c7a3edecdb4c95",
@@ -978,7 +978,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 15:05:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "ff96d865c8c759b6d3acc218",
@@ -989,7 +989,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 14:15:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "add5e0c7c9a0829fbc00062c",
@@ -1000,7 +1000,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 12:40:00",
       "firstSeenAt": "2026-12-18T12:54:09Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "4375aa1ea31a39ed33b1ecc7",
@@ -1110,7 +1110,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 10:30:00",
       "firstSeenAt": "2026-12-18T05:29:56Z",
-      "lastSeenAt": "2026-12-19T21:24:59Z"
+      "lastSeenAt": "2026-12-20T05:11:09Z"
     },
     {
       "id": "76c6ce2f685d437b1dba4395",
