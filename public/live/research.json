@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T15:35:54Z",
+  "checkedAt": "2026-12-22T00:42:49Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-21T15:35:54Z",
-      "lastSuccessAt": "2026-12-21T15:35:54Z",
+      "checkedAt": "2026-12-22T00:42:49Z",
+      "lastSuccessAt": "2026-12-22T00:42:49Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-21T15:35:54Z",
-      "lastSuccessAt": "2026-12-21T15:35:54Z",
+      "checkedAt": "2026-12-22T00:42:49Z",
+      "lastSuccessAt": "2026-12-22T00:42:49Z",
       "count": 10,
       "error": null
     },
@@ -26,14 +26,36 @@
       "id": "nasa",
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
-      "ok": true,
-      "checkedAt": "2026-12-21T15:35:54Z",
+      "ok": false,
+      "checkedAt": "2026-12-22T00:42:49Z",
       "lastSuccessAt": "2026-12-21T15:35:54Z",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "Oversized XML or prohibited DTD/entity declaration"
     }
   ],
   "items": [
+    {
+      "id": "6669dc61b10b66f30c1d2817",
+      "title": "नशा मुक्त भारत के लक्ष्य की दिशा में सामाजिक न्याय एवं अधिकारिता मंत्रालय ने मादक पदार्थों की मांग में कमी लाने संबंधी राष्ट्रीय कार्य योजना के माध्यम से देशव्यापी प्रयासों को मजबूती दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352743",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T00:42:49Z",
+      "lastSeenAt": "2026-12-22T00:42:49Z"
+    },
+    {
+      "id": "8df472e0e62973b84bfb9e3c",
+      "title": "डॉ. जितेंद्र सिंह ने कार्मिक मंत्रालय की उपलब्धियों पर आयोजित वर्षांत संवाददताता सम्‍मेलन में कहा:वर्ष 2026 में मोदी सरकार की 'रिफॉर्म एक्सप्रेस' ने कई नई उपलब्धियां हासिल कीं। प्रौद्योगिकी, नागरिक-केंद्रित सुधारों और सामाजिक सशक्तीकरण के माध्यम से शासन व्यवस्था में बदलाव आया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352751",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T00:42:49Z",
+      "lastSeenAt": "2026-12-22T00:42:49Z"
+    },
     {
       "id": "53782ad554a845d57ec61573",
       "title": "भारत की राष्ट्रपति ने राष्ट्रपति निलयम में उद्यान उत्सव-2027 के तृतीय संस्करण का उद्घाटन किया",
@@ -43,7 +65,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "7359fe3a5d1fe47ac7fd8f91",
@@ -54,7 +76,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "c6ad2e46b5fdd4297d60d8c2",
@@ -65,7 +87,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "00c14f3bdfbea24b686c1a15",
@@ -76,7 +98,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "d066071082197e81af4c7809",
@@ -87,7 +109,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "a1a581c1eccd58054cea33c2",
@@ -98,7 +120,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "1a8e944bd19f7dbabdfafbab",
@@ -109,7 +131,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "133a75cbe92d661f27c6c78a",
@@ -120,7 +142,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "b67a866e9970c12d326c9227",
@@ -131,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "f12541f285d37092480265f9",
@@ -142,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "8364c7fa44b75b1a8b02ea14",
@@ -153,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "ba03c17143ae29dbf6964e21",
@@ -164,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "eba1374f72ee7fee12a15948",
@@ -175,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "7aeaeec395aff85fb2959082",
@@ -186,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "37d5eccfb32336344e0ee54b",
@@ -197,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "e406751958cd1ab748816839",
@@ -208,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "0fe279e0ec9f4e6cd073f1f6",
@@ -219,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "87fbdcdd29fd30ca97dcc582",
@@ -230,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "df4d3ccfa21b9f0f5956d6df",
@@ -263,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 19:50:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "a7384db09c25c276e3f9de1d",
@@ -274,7 +296,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "d48b91d15867d1c81bcab181",
@@ -285,7 +307,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 17:55:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "ac6ca32d71ab1186d2e6a7c0",
@@ -296,7 +318,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "198dd77251a16b83221ea132",
@@ -307,7 +329,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 12:10:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "7a026415cff9b5645076a17e",
@@ -318,7 +340,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 12:05:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "453c2ab3d2c9946ae8aeebc2",
@@ -373,7 +395,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 10:30:00",
       "firstSeenAt": "2026-12-21T05:47:41Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "33c87492f60811a5199e8387",
@@ -384,7 +406,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-21T05:47:41Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "d9d7f058a196dce20e8972f6",
@@ -824,7 +846,7 @@
       "publishedAt": null,
       "sourceDateText": "Sat, 19 Dec 2026 17:25:00",
       "firstSeenAt": "2026-12-19T12:20:51Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "721dbb573d6945857aaa2042",
@@ -1154,7 +1176,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 18 Dec 2026 19:05:00",
       "firstSeenAt": "2026-12-18T22:04:58Z",
-      "lastSeenAt": "2026-12-21T15:35:54Z"
+      "lastSeenAt": "2026-12-22T00:42:49Z"
     },
     {
       "id": "a935031cf8c50873ad4232da",
@@ -22005,28 +22027,6 @@
       "id": "662002536a97ed757f22bd4e",
       "title": "भारत से अंताल्या तक: दिल्ली घोषणा-पत्र 2026 में सीओपी 31 से पहले जलवायु कार्रवाई के लिए बहुस्तरीय सहयोग मजबूत बनाने का आह्वान",
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330092",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "fa8aa9249a9ed5a7d4c428fe",
-      "title": "प्रधानमंत्री 30 और 31 अक्टूबर को गुजरात का दौरा करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330047",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "681e0b5da799e94e4acdb81e",
-      "title": "कर्नाटक की राज्यपाल ने प्रधानमंत्री से मुलाकात की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2329994",
       "sourceId": "pib",
       "sourceName": "Press Information Bureau",
       "publishedAt": null,
