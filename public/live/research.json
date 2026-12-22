@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T14:12:13Z",
+  "checkedAt": "2026-12-22T23:13:04Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-22T14:12:13Z",
-      "lastSuccessAt": "2026-12-22T14:12:13Z",
+      "checkedAt": "2026-12-22T23:13:04Z",
+      "lastSuccessAt": "2026-12-22T23:13:04Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-22T14:12:13Z",
-      "lastSuccessAt": "2026-12-22T14:12:13Z",
+      "checkedAt": "2026-12-22T23:13:04Z",
+      "lastSuccessAt": "2026-12-22T23:13:04Z",
       "count": 10,
       "error": null
     },
@@ -26,14 +26,278 @@
       "id": "nasa",
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
-      "ok": false,
-      "checkedAt": "2026-12-22T14:12:13Z",
-      "lastSuccessAt": "2026-12-21T15:35:54Z",
-      "count": 0,
-      "error": "Oversized XML or prohibited DTD/entity declaration"
+      "ok": true,
+      "checkedAt": "2026-12-22T23:13:04Z",
+      "lastSuccessAt": "2026-12-22T23:13:04Z",
+      "count": 10,
+      "error": null
     }
   ],
   "items": [
+    {
+      "id": "23cd2a03df4e0b225784ddce",
+      "title": "भारत की राष्ट्रपति खेलो इंडिया यूथ गेम्स के समापन समारोह में शामिल हुईं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353455",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "472371ede991e2af5cf2fac7",
+      "title": "सेल के स्कूलों को बंद किया जाना",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353430",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "d746086ebb832095b655fb5d",
+      "title": "इस्पात उद्योगों को प्रोत्साहित करने की योजना",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353427",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "68d7960e6fff3e1d97765982",
+      "title": "भिलाई इस्पात संयंत्र से भूमि हस्तांतरण",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353424",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "08c4a6d120abc4988f843a4e",
+      "title": "एमओएसजेई, श्रेष्ठ योजना के माध्यम से अनुसूचित जाति के छात्रों के शैक्षिक सशक्तिकरण को मजबूत कर रहा है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353534",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "95534a5e1068dba52059c284",
+      "title": "संस्कृति सचिव श्री विवेक अग्रवाल ने नई दिल्ली स्थित एनजीएमए में ‘वैन गॉग एंड डच मास्टर्स: विजन्स ऑफ क्लाउड्स एंड ट्रीज’ नामक प्रदर्शनी का उद्घाटन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353525",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "53970e3eebd7ed26c6d121cc",
+      "title": "प्रधानमंत्री ने वाराणसी में नारी सम्मान कार्यक्रम में भाग लिया; सीएम कमल योजना का शुभारंभ किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353466",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "b02b4f762c3783bb041e8a17",
+      "title": "राष्ट्रीय खेल बोर्ड ने ‘राष्ट्रीय खेल निकायों की मान्यता एवं नवीनीकरण तथा उनकी संबद्ध इकाइयों के पंजीकरण विनियम, 2026 के मसौदे’ पर आम जनता से सुझाव आमंत्रित किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353461",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "590b4f1b14d9607f91362b72",
+      "title": "रबी 2026–27 के दौरान उत्तर प्रदेश सहित पूरे देश में उर्वरकों की पर्याप्त उपलब्धता है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353533",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "3e0d109162b933847daa63f1",
+      "title": "उन्नत विनिर्माण तकनीक से लिथियम-आयन बैटरियों की ऊर्जा सघनता और भंडारण क्षमता बढ़ाने में मिलेगी मदद",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353441",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "ec1a432aa6fd420a93b3953d",
+      "title": "एसके फाइनेंस लिमिटेड में नियो सेकंडरीज़ फंड द्वारा प्रस्तावित अंशधारिता के अधिग्रहण को भारतीय प्रतिस्पर्धा आयोग की मंजूरी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353406",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "aceabc296e8e4144389cd961",
+      "title": "किसानों को उर्वरकों की समय पर आपूर्ति सुनिश्चित करने के लिए सरकार ने उपलब्धता, निगरानी और प्रवर्तन संबंधी उपायों को मजबूत किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353439",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "08ccf7d6f766bcc685bb5c37",
+      "title": "यूरिया की राष्ट्रीय निवेश नीति-2026: सरकार ने छह ब्राउनफील्ड यूरिया निर्माण परियोजनाओं को मंजूरी दी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353464",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "28008894dedb2b0fcc569296",
+      "title": "रबी 2026-27 के लिए पोषक तत्व आधारित सब्सिडी दरें घोषित: नाइट्रोजन (N) ₹94.21/किग्रा, फास्फोरस (P) ₹66.11/किग्रा, K (पोटाश) ₹2.38/किग्रा और सल्फर S ₹10.42/किग्रा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353395",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "b4cd195f2183a05037310047",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-22T22:28:49+00:00",
+      "sourceDateText": "Tue, 22 Dec 2026 22:28:49 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "32735b7ec05b5da999d934c3",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-22T21:57:06+00:00",
+      "sourceDateText": "Tue, 22 Dec 2026 21:57:06 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "8e794b3c946a1163848cd1e5",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-22T20:29:55+00:00",
+      "sourceDateText": "Tue, 22 Dec 2026 20:29:55 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "6d2aa140b855ce62a33a6e82",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-22T15:57:10+00:00",
+      "sourceDateText": "Tue, 22 Dec 2026 15:57:10 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "c2616efe866e181298d67c74",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-22T05:05:00+00:00",
+      "sourceDateText": "Tue, 22 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "96e5af4574c86620fd8e6ea7",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-21T23:43:48+00:00",
+      "sourceDateText": "Mon, 21 Dec 2026 23:43:48 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "bad74d8359e6338c01904802",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-21T22:06:50+00:00",
+      "sourceDateText": "Mon, 21 Dec 2026 22:06:50 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "ffc0746352c3f1befd86e95c",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-21T21:27:20+00:00",
+      "sourceDateText": "Mon, 21 Dec 2026 21:27:20 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "23ded68d04fc4ae6b5751e80",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-21T21:05:16+00:00",
+      "sourceDateText": "Mon, 21 Dec 2026 21:05:16 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
+    {
+      "id": "823db97135de9db345af171a",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-21T20:28:21+00:00",
+      "sourceDateText": "Mon, 21 Dec 2026 20:28:21 +0000",
+      "firstSeenAt": "2026-12-22T23:13:04Z",
+      "lastSeenAt": "2026-12-22T23:13:04Z"
+    },
     {
       "id": "7d67a3dd1350d2120b2dca38",
       "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में की भारतीय कृषि अनुसंधान परिषद की मासिक समीक्षा",
@@ -43,7 +307,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "05ac2cb65989883f6a093cb8",
@@ -54,7 +318,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "3e11e22fd60815dac02cf672",
@@ -263,7 +527,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "c71b962d10c7a2f7ecccecf1",
@@ -274,7 +538,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "2993a88887e29ef304a94690",
@@ -285,7 +549,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 15:50:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "2bf43f169a287aa6f9d9c1c2",
@@ -296,7 +560,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 15:35:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "b5d40e673c906e0ed77162f7",
@@ -307,7 +571,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 10:20:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "d4a4b0b4b6e44955b534c5b8",
@@ -318,7 +582,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "6669dc61b10b66f30c1d2817",
@@ -571,7 +835,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 19:50:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "a7384db09c25c276e3f9de1d",
@@ -582,7 +846,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "d48b91d15867d1c81bcab181",
@@ -593,7 +857,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 17:55:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "ac6ca32d71ab1186d2e6a7c0",
@@ -604,7 +868,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T14:12:13Z"
+      "lastSeenAt": "2026-12-22T23:13:04Z"
     },
     {
       "id": "198dd77251a16b83221ea132",
@@ -21769,270 +22033,6 @@
       "sourceDateText": "Fri, 30 Oct 2026 17:30:00",
       "firstSeenAt": "2026-10-30T13:02:23Z",
       "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "eaff7ec7e6b0a7188ed26953",
-      "title": "625 th Meeting of Central Board of the Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63892",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 17:10:00",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "8513a545b70edde203d431b6",
-      "title": "Sectoral Deployment of Bank Credit – September 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63891",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 17:00:00",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "8c08b1212e1fd1742613fbde",
-      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63890",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 17:00:00",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "6e95cd0102c52a7302612377",
-      "title": "Government Stock - Full Auction Results",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63889",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 15:40:00",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "9a9cda54fc737e514eed670a",
-      "title": "Government Stock - Auction Results: Cut-off",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63888",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 14:30:00",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-11-01T22:06:33Z"
-    },
-    {
-      "id": "cf83ba876333ba2e913de39f",
-      "title": "November’s Night Sky Notes: Light-Day Away",
-      "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/novembers-night-sky-notes-light-day-away/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-30T10:00:00+00:00",
-      "sourceDateText": "Fri, 30 Oct 2026 10:00:00 +0000",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "54bf7f64308abd73684cc366",
-      "title": "मत्स्य पालन क्षेत्र अब केवल उत्पादन तक सीमित नहीं, बल्कि मूल्य संवर्धन, उद्यमों और मोबाइल विपणन के माध्यम से भारत की उच्च मूल्य वाली नीली अर्थव्यवस्था को नई दिशा देने की ओर अग्रसर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330314",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "9cbae0144c16e02983ba6ff8",
-      "title": "आईडीबीआई बैंक लिमिटेड के रणनीतिक पुनर्गठन की प्रक्रिया पर स्पष्टीकरण",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330296",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "261623e56ceee840192c332d",
-      "title": "केंद्रीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल ने तेलंगाना से एफटीए का अधिक से अधिक उपयोग करने का आह्वान किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330295",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "77d15c5cd9a30795c3003cc7",
-      "title": "राष्ट्रीय लघु उद्योग निगम लिमिटेड (एनएसआईसी) ने वित्त वर्ष 2025-26 के लिए भारत सरकार को लाभांश प्रदान किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330294",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "baa674718fa9b94475ca1a2d",
-      "title": "माय भारत(MY Bharat) ने 12 राज्यों/केंद्रशासित प्रदेशों में 23 ‘विकसित भारत युवा संवाद: अपना वोट जानें’ कार्यक्रम आयोजित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330292",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "51a18d8d5a6efd185bd47c9a",
-      "title": "8-दिवसीय ‘शिल्प समागम मेला 2026’ असम के गुवाहाटी में सफलतापूर्वक संपन्न",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330293",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "fd51bda6a60314afddaaf755",
-      "title": "Scheduled Banks’ Statement of Position in India as on October 15, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63887",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 10:35:00",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "fe2c5a6a675df5d688633838",
-      "title": "Result of Underwriting Auction conducted on October 30, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63886",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 10:05:00",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "f4f6255368995ac14d8afb4f",
-      "title": "Money Market Operations as on October 29, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63885",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 09:00:00",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "e51da67c2ef8263b3c33ce35",
-      "title": "APOD: 2026 October 30 – Haunting the Cepheus Flare",
-      "url": "https://science.nasa.gov/image-article/apod-2026-october-30-haunting-the-cepheus-flare/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-30T04:05:00+00:00",
-      "sourceDateText": "Fri, 30 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "9917aa7e49dd71d1691678ce",
-      "title": "Vega Island Frozen in Fright",
-      "url": "https://science.nasa.gov/earth/earth-observatory/vega-island-frozen-in-fright/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-30T04:01:00+00:00",
-      "sourceDateText": "Fri, 30 Oct 2026 04:01:00 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "de440a44154745f5e3789dff",
-      "title": "Map Showing Potential Origins of Martian Meteorite Teghaza 001",
-      "url": "https://science.nasa.gov/photojournal/map-showing-potential-origins-of-martian-meteorite-teghaza-001/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-30T00:07:39+00:00",
-      "sourceDateText": "Fri, 30 Oct 2026 00:07:39 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-11-01T22:06:33Z"
-    },
-    {
-      "id": "9bbd0b7e75642bb10626ecd1",
-      "title": "Slice of Martian Meteorite Teghaza 001",
-      "url": "https://science.nasa.gov/photojournal/slice-of-martian-meteorite-teghaza-001/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-29T23:32:35+00:00",
-      "sourceDateText": "Thu, 29 Oct 2026 23:32:35 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-11-01T22:06:33Z"
-    },
-    {
-      "id": "ed6e3d4d78aea9350fe3c6ab",
-      "title": "Halloween Aboard the International Space Station",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/halloween-aboard-the-international-space-station/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-29T21:44:23+00:00",
-      "sourceDateText": "Thu, 29 Oct 2026 21:44:23 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-31T21:40:27Z"
-    },
-    {
-      "id": "4b2c059bd94e7ed8fd721e38",
-      "title": "NASA-funded Study Details One of Oldest Mars Meteorites Ever Found",
-      "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-funded-study-details-one-of-oldest-mars-meteorites-ever-found/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-29T18:18:09+00:00",
-      "sourceDateText": "Thu, 29 Oct 2026 18:18:09 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "6a8e8f4a60c542051cae5797",
-      "title": "NASA Names Troy Asher Armstrong Flight Research Center Director",
-      "url": "https://www.nasa.gov/news-release/nasa-names-troy-asher-armstrong-flight-research-center-director/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-29T18:00:35+00:00",
-      "sourceDateText": "Thu, 29 Oct 2026 18:00:35 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "dbf41850dbaefd91e251b867",
-      "title": "NIH–NASA QuSAFE Challenge",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-29T17:44:37+00:00",
-      "sourceDateText": "Thu, 29 Oct 2026 17:44:37 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "624e1e1e3d1bccd57060f312",
-      "title": "Envía tu nombre a Titán a bordo de la misión Dragonfly de la NASA",
-      "url": "https://www.nasa.gov/news-release/envia-tu-nombre-a-titan-a-bordo-de-la-mision-dragonfly-de-la-nasa/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-29T15:21:23+00:00",
-      "sourceDateText": "Thu, 29 Oct 2026 15:21:23 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
     }
   ]
 }
