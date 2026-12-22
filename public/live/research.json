@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T00:42:49Z",
+  "checkedAt": "2026-12-22T14:12:13Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-22T00:42:49Z",
-      "lastSuccessAt": "2026-12-22T00:42:49Z",
+      "checkedAt": "2026-12-22T14:12:13Z",
+      "lastSuccessAt": "2026-12-22T14:12:13Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-22T00:42:49Z",
-      "lastSuccessAt": "2026-12-22T00:42:49Z",
+      "checkedAt": "2026-12-22T14:12:13Z",
+      "lastSuccessAt": "2026-12-22T14:12:13Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,299 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": false,
-      "checkedAt": "2026-12-22T00:42:49Z",
+      "checkedAt": "2026-12-22T14:12:13Z",
       "lastSuccessAt": "2026-12-21T15:35:54Z",
       "count": 0,
       "error": "Oversized XML or prohibited DTD/entity declaration"
     }
   ],
   "items": [
+    {
+      "id": "7d67a3dd1350d2120b2dca38",
+      "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में की भारतीय कृषि अनुसंधान परिषद की मासिक समीक्षा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353340",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "05ac2cb65989883f6a093cb8",
+      "title": "भारत सरकार के अंतर-मंत्रालयी दल ने प्रस्तावित सियांग अपर बहुउद्देशीय परियोजना के संबंध में हितधारकों से संवाद के लिए अरुणाचल प्रदेश का अपना दौरा संपन्न किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353301",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "3e11e22fd60815dac02cf672",
+      "title": "प्रधानमंत्री आवास योजना-ग्रामीण के अंतर्गत 3डी कंक्रीट प्रिंटिंग प्रौद्योगिकी का उपयोग",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353366",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "ef409a2fd21794f158b1d979",
+      "title": "अमृत सरोवर का निर्माण",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353362",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "70db2dfb54e14c2d15ce18c6",
+      "title": "मिशन समृद्ध गांव",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353358",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "d3dbf0fd1184e054f7ec9f63",
+      "title": "शिकायत निवारण तंत्र",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353354",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "a8acd43f7128b1da5776b6a8",
+      "title": "प्रधानमंत्री आवास योजना–ग्रामीण के अंतर्गत स्वीकृत घर",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353350",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "412f4658c12aa8c8a0b53e7e",
+      "title": "रिलीफ पहल के तहत निर्यात ऋण बीमा कवर के ज़रिए 1,383 निर्यातकों को सहायता मिली",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353351",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "557b3e67f6dc8928b47e2f03",
+      "title": "गुजरात के मूंगफली किसानों को केंद्र सरकार का बड़ा तोहफा, 3,758 करोड़ रुपये से अधिक की एमएसपी खरीद को केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दी मंजूरी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353236",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "00e31aa4a395b0a87dda02a3",
+      "title": "विभाग-संबंधित कार्मिक, लोक शिकायत, विधि और न्याय संबंधी संसदीय स्थायी समिति की 167वीं से 171 वीं रिपोर्ट पर प्रेस विज्ञप्ति",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353233",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "31bda9044dd1debe8afbb6b1",
+      "title": "सहारा और पीएसीएल समूह द्वारा वापस की गई धनराशि",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353219",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "c772d5893974791c6ed89fe7",
+      "title": "आरसीएस कार्यालयों के लिए एकीकृत डिजिटल पोर्टल",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353211",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "92967e11df788e7a5d9e7daa",
+      "title": "बहुराज्यीय सहकारी क्षेत्र पर फर्जी संस्थाओं का प्रभाव",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353205",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "d71dcd9efe44b5db00f32f05",
+      "title": "डिजिटल परिवर्तन और ईआरपी कार्यान्वयन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353198",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "e6e5e2a97eaf69cc902431a1",
+      "title": "भारत टैक्सी की परिचालन स्थिति",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353193",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "23e578724f15d0978d7fcd7c",
+      "title": "राष्ट्रीय सहकारी प्रशिक्षण परिषद के अंतर्गत संस्थानों की स्थिति",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353186",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "3873f756280f9fea7176e1a0",
+      "title": "कर्नाटक में भारत टैक्सी का विस्तार",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353176",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "b6ecdcdc6f2d0c4804e6ebfa",
+      "title": "गजुलमंड्यम चीनी मिल का आधुनिकीकरण और विस्तार",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353170",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "54e495e9bf14a62cd4761976",
+      "title": "विकसित भारत के लिए नशा मुक्त युवा अभियान के 14वें सप्ताह में माय भारत-एनएसएस की 73,000 से अधिक सहभागिताएं दर्ज",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353268",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "d8f947aac6d01e2010b65217",
+      "title": "न्याय विभाग ने निःशुल्क विधिक सेवाओं को मजबूत करने के लिए न्याय बंधु कार्यक्रम के तहत दिल्ली-एनसीआर की विधि फर्मों के साथ बैठक की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353278",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "148364b22cabf56d30dce88a",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Tue, 22 Dec 2026 19:10:00",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "c71b962d10c7a2f7ecccecf1",
+      "title": "State Government Securities - Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Tue, 22 Dec 2026 17:00:00",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "2993a88887e29ef304a94690",
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Tue, 22 Dec 2026 15:50:00",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "2bf43f169a287aa6f9d9c1c2",
+      "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Tue, 22 Dec 2026 15:35:00",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "b5d40e673c906e0ed77162f7",
+      "title": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 22, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64235",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Tue, 22 Dec 2026 10:20:00",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
+    {
+      "id": "d4a4b0b4b6e44955b534c5b8",
+      "title": "Money Market Operations as on December 21, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Tue, 22 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-22T14:12:13Z",
+      "lastSeenAt": "2026-12-22T14:12:13Z"
+    },
     {
       "id": "6669dc61b10b66f30c1d2817",
       "title": "नशा मुक्त भारत के लक्ष्य की दिशा में सामाजिक न्याय एवं अधिकारिता मंत्रालय ने मादक पदार्थों की मांग में कमी लाने संबंधी राष्ट्रीय कार्य योजना के माध्यम से देशव्यापी प्रयासों को मजबूती दी",
@@ -285,7 +571,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 19:50:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T00:42:49Z"
+      "lastSeenAt": "2026-12-22T14:12:13Z"
     },
     {
       "id": "a7384db09c25c276e3f9de1d",
@@ -296,7 +582,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T00:42:49Z"
+      "lastSeenAt": "2026-12-22T14:12:13Z"
     },
     {
       "id": "d48b91d15867d1c81bcab181",
@@ -307,7 +593,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 17:55:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T00:42:49Z"
+      "lastSeenAt": "2026-12-22T14:12:13Z"
     },
     {
       "id": "ac6ca32d71ab1186d2e6a7c0",
@@ -318,7 +604,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 21 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-21T15:35:54Z",
-      "lastSeenAt": "2026-12-22T00:42:49Z"
+      "lastSeenAt": "2026-12-22T14:12:13Z"
     },
     {
       "id": "198dd77251a16b83221ea132",
@@ -21747,292 +22033,6 @@
       "sourceDateText": "Thu, 29 Oct 2026 15:21:23 +0000",
       "firstSeenAt": "2026-10-30T05:55:05Z",
       "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "dddd54e7732bfe4132ea0bf9",
-      "title": "Send Your Name to Titan Aboard NASA’s Dragonfly Mission",
-      "url": "https://www.nasa.gov/news-release/send-your-name-to-titan-aboard-nasas-dragonfly-mission/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-29T15:10:18+00:00",
-      "sourceDateText": "Thu, 29 Oct 2026 15:10:18 +0000",
-      "firstSeenAt": "2026-10-30T05:55:05Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "d0e4745a92353af065e9a686",
-      "title": "कार्यस्‍थल पर असुरक्षित परिस्थितियों से सुरक्षा और सम्मान तक का सफर: एनएएमएएसटीई योजना के अंतर्गत सफलता की एक कहानी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330254",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "dd044cf6293c8f2d05c13dc4",
-      "title": "AIIA-iCAINE के छठे स्थापना दिवस पर राष्ट्रीय आयुर्वेद AI चैलेंज का शुभारंभ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330196",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "71d58884e2be25b969b490e7",
-      "title": "इंडिया पोस्ट और यूटीआई म्यूचुअल फंड ने पैन-इंडिया केवाईसी सत्यापन सेवाओं का विस्तार करने के लिए अपनी साझेदारी को मजबूत किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330259",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "a56724d2c106e69f66ab8076",
-      "title": "डॉ. जितेंद्र सिंह के प्रौद्योगिकी के माध्यम से परिवर्तन के आह्वान के साथ 'ईएसटीआईसी 2026' संपन्न हुआ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330261",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "7e027bf088b4bdf50e0c0179",
-      "title": "केंद्रीय शिक्षा मंत्री श्री प्रल्हाद जोशी ने राष्ट्रीय शैक्षिक योजना एवं प्रशासन संस्थान (एनआईईपीए) के नए शैक्षणिक भवन का उद्घाटन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330211",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "384f0a398c8b85b07ef6c522",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी कल गुजरात के बनासकांठा में पीएम-किसान की 24वीं किस्त जारी करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330251",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "e0fd214078efc76f28c5790f",
-      "title": "दिव्यांगों के लिए राष्ट्रीय करियर सेवा केंद्र (एनसीएससी-डीए) दिवाली मेले में दिव्यांगजनों की शिल्प कौशल और उद्यमशीलता प्रतिभा का प्रदर्शन",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330206",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "e3f769cac3a25082ddbe5efb",
-      "title": "विशेष अभियान 6 के तहत उर्वरक विभाग और इसके सार्वजनिक क्षेत्र के उपक्रमों ने उल्लेखनीय प्रगति की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330228",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "70e63e7913f839dededf791c",
-      "title": "केंद्रीय मंत्री श्री राजीव रंजन सिंह कल नई दिल्ली में जन योजना अभियान 2026-27 पर राष्ट्रीय कार्यशाला का उद्घाटन करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330198",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "d6417e5299071d726bf544de",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जेपी नड्डा ने एम्स, नई दिल्ली में विशेष अभियान 6 के अंतर्गत स्वच्छता पहलकदमियों की समीक्षा की; रोगियों और तीमारदारों के लिए नवनिर्मित आश्रय का निरीक्षण किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330201",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "8257a395e6e0b6c40bd5d306",
-      "title": "नई दिल्ली में ‘ऐनहेंसिंग कोस्‍टल रीजीलिएंस थ्रू अडेप्टिव स्‍ट्रेटेजीज’ विषय पर राष्ट्रीय कार्यशाला का उद्घाटन",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330186",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "b7e04109dde0a49a08573b2b",
-      "title": "नर्मदा नियंत्रण प्राधिकरण की समीक्षा समिति की 15वीं बैठक में अटॉर्नी जनरल की राय और 7 जुलाई 2026 के समझौता ज्ञापन को मंजूरी दी गई। साथ ही वित्त वर्ष 2026-27 में एनडब्ल्यूडीटी अवॉर्ड परियोजनाओं के बकाया भुगतान की प्रक्रिया स्वीकृत की गई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330210",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "cfb57622f6affe28cb2c8559",
-      "title": "दूरसंचार विभाग के डीजीटी मुख्यालय के दूरसंचार-सीएसआईआरटी ने राष्ट्रीय साइबर सुरक्षा जागरूकता माह 2026 के हिस्से के रूप में \"साइबर स्वच्छता की संस्कृति का निर्माण\" विषय पर जागरूकता वेबिनार का आयोजन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330177",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-30T05:55:05Z"
-    },
-    {
-      "id": "cdd602cb9e96e17f27202e34",
-      "title": "अनुसंधान को समर्थन, ज्ञान को अग्रसर करना — शैक्षणिक उपलब्धि की एक यात्रा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330213",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-29T22:48:13Z"
-    },
-    {
-      "id": "348e599dce27b040ab480e40",
-      "title": "वस्त्र मंत्रालय ने छठे विशेष अभियान के तहत भारतीय जूट निगम की व्यापक जनभागीदारी और स्वच्छता गतिविधियों की सराहना की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330179",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T22:48:13Z",
-      "lastSeenAt": "2026-10-29T22:48:13Z"
-    },
-    {
-      "id": "5c482d20c20c07f4820a863f",
-      "title": "भारतीय रेल ने 31 अक्टूबर, 2026 को विशेष अभियान 6 के समापन से पहले प्रमुख लक्ष्यों को पार किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330155",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T22:48:13Z"
-    },
-    {
-      "id": "c00a28befc7f1887b07a746c",
-      "title": "सामाजिक न्याय मंत्रालय की अपर सचिव सुश्री मोना के. खंडार ने उत्तराखंड के रायवाला स्थित सरकारी नशामुक्ति केंद्र का दौरा किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330141",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T22:48:13Z"
-    },
-    {
-      "id": "8216c694a9a5c47993ce6547",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह की अध्यक्षता में राष्ट्रीय सहकारी विकास निगम (NCDC) की महापरिषद की 93वीं बैठक नई दिल्ली में आयोजित",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330076",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T22:48:13Z"
-    },
-    {
-      "id": "686c3b0fe528c63ced0717c6",
-      "title": "आईएनएस त्रिशूल ने इटली के सिवितावेचिया में पोर्ट कॉल का समापन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330139",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T22:48:13Z"
-    },
-    {
-      "id": "3bd365c00f46145f2fee8c98",
-      "title": "ट्राई ने सितंबर 2026 के दौरान गांधीधाम और भुज शहरों सहित कच्छ क्षेत्र और भुज से बाचाऊ राजमार्ग (गुजरात एलएसए में) पर मोबाइल नेटवर्क गुणवत्ता का आकलन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330157",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "07226b774b85bfab6d8b3db3",
-      "title": "डीआरडीओ ने लंबित मामलों के निपटान में तेजी लाने के लिए विशेष अभियान 6.0 चलाया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330074",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "5fdd8a3823f50909aff2005b",
-      "title": "केंद्रीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल ने कहा, भारत के औद्योगिक रूपांतरण को गति देने के लिए गुणवत्ता, बड़े पैमाने पर उत्पादन और वैश्विक बाजारों तक पहुंच आवश्यक",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330154",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "22d43b4d24b0b28265fc86fc",
-      "title": "एनआईसीएसआई ने विशेष अभियान 6.0 के तहत स्वच्छता और लंबित मामलों में कमी लाने की गतिविधियां शुरू की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330071",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "a78bc4fdefd5b72fde25844c",
-      "title": "सार्वभौमिक एवं समावेशी वरिष्ठ नागरिक स्वास्थ्य देखभाल को बढ़ावा: ‘आयुष्मान वय वंदना’ योजना के दो वर्ष पूरे, बुजुर्गों के लिए स्वास्थ्य सेवा में व्यापक बदलाव",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330113",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
-    },
-    {
-      "id": "662002536a97ed757f22bd4e",
-      "title": "भारत से अंताल्या तक: दिल्ली घोषणा-पत्र 2026 में सीओपी 31 से पहले जलवायु कार्रवाई के लिए बहुस्तरीय सहयोग मजबूत बनाने का आह्वान",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330092",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-29T13:09:39Z",
-      "lastSeenAt": "2026-10-29T13:09:39Z"
     }
   ]
 }
