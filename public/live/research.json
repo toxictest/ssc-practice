@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T13:55:49Z",
+  "checkedAt": "2026-12-23T23:04:47Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-23T13:55:49Z",
-      "lastSuccessAt": "2026-12-23T13:55:49Z",
+      "checkedAt": "2026-12-23T23:04:47Z",
+      "lastSuccessAt": "2026-12-23T23:04:47Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-23T13:55:49Z",
-      "lastSuccessAt": "2026-12-23T13:55:49Z",
+      "checkedAt": "2026-12-23T23:04:47Z",
+      "lastSuccessAt": "2026-12-23T23:04:47Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,211 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-23T13:55:49Z",
-      "lastSuccessAt": "2026-12-23T13:55:49Z",
+      "checkedAt": "2026-12-23T23:04:47Z",
+      "lastSuccessAt": "2026-12-23T23:04:47Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "829fc3a4b8a0a99df3e7cb37",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी से आज कैप्टन स्मित मच्छार ने भेंट की, श्री मोदी ने कैप्टन स्मित के साहस की प्रशंसा की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354313",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "5cea304f248479018b3b9382",
+      "title": "राष्ट्रीय मानवाधिकार आयोग-एनएचआरसी, ने पश्चिम बंगाल के बर्धमान जिले में एक खदान में 42 कोयला खदान श्रमिकों की मौत के परिणामस्वरूप ईसीएल और डीजीएमएस द्वारा लापरवाही के आरोपों की शिकायत पर संज्ञान लिया है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354314",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "0fe2826f41e7c3380930a3c5",
+      "title": "एमओएसजेई वेंचर कैपिटल फंड के माध्यम से अनुसूचित जातियों में उद्यमिता व आर्थिक सशक्तिकरण को कर रहा मजबूत",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354303",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "87062fbc427141ebde37fa9f",
+      "title": "सामाजिक न्याय और अधिकारिता मंत्रालय(एमओएसजेई) ने अन्य पिछड़ा वर्ग के कल्याण और सामाजिक-आर्थिक सशक्तीकरण के प्रति अपनी प्रतिबद्धता दोहराई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354247",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "7922f6e1f103114ba61f2041",
+      "title": "वाइस एडमिरल अनिल जग्गी ने पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में पदभार संभाला",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "939b924228fce947959bc8a5",
+      "title": "व्यापक कल्याणकारी योजनाओं के माध्यम से अनुसूचित जातियों और अन्य पिछड़े वर्गों के शैक्षिक एवं आर्थिक सशक्तिकरण को मजबूती",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "0d3fdee212cae88df609b00e",
+      "title": "सामाजिक न्याय और अधिकारिता मंत्रालय ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थियों के शैक्षिक सशक्तीकरण को और मजबूत किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354205",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "9c69bca9851b0c8afc6e0a13",
+      "title": "जनगणना 2027 में दिव्यांगता की गणना",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354308",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "b3d8872daec0798b12b31493",
+      "title": "यात्रियों के लिए त्वरित आप्रवासन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354307",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "28bfb346bbf961d0cf755941",
+      "title": "आपदा प्रबंधन (संशोधन) अधिनियम, 2025 का कार्यान्वयन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354260",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "740108f3082658bb6a9fd769",
+      "title": "सिल्क फैब राज्य हैंडलूम एक्सपो– जयपुर",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354175",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "b06391f0c78bc817baddf038",
+      "title": "सरकार ने उच्च शिक्षण संस्थानों में एससी/एसटी छात्रो के विरुद्ध जाति-आधारित भेदभाव को रोकने के उपायों को किया सशक्त",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354200",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "4b268aee4b1ebaf6bbeb6fed",
+      "title": "मुस्लिम वर्ल्ड लीग के महासचिव ने माननीय उपराष्ट्रपति से भेंट की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354194",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "2b3ecea7fad2c72af7600fb2",
+      "title": "पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख लाभार्थी घरों का लक्ष्य प्राप्त किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354183",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "553595c62a8d116277672008",
+      "title": "सामाजिक न्‍याय और अधिकारिता मंत्रालय ने व्यापक सहायता पहलों के माध्यम से वरिष्ठ नागरिकों के कल्याण, सामाजिक समावेशन और गरिमापूर्ण वृद्धावस्था को बढ़ावा दिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354218",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "c1b642f09203404f6d9a5c18",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-23T17:00:09+00:00",
+      "sourceDateText": "Wed, 23 Dec 2026 17:00:09 +0000",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "7980afe341d966dd59aefe79",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-23T16:02:41+00:00",
+      "sourceDateText": "Wed, 23 Dec 2026 16:02:41 +0000",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
+    {
+      "id": "75bba19e0a126e8e041520e1",
+      "title": "Christmas in Low Earth Orbit",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-23T15:53:02+00:00",
+      "sourceDateText": "Wed, 23 Dec 2026 15:53:02 +0000",
+      "firstSeenAt": "2026-12-23T23:04:47Z",
+      "lastSeenAt": "2026-12-23T23:04:47Z"
+    },
     {
       "id": "7fb2dd773500ffb77b039bde",
       "title": "लद्दाख की कृषि, बागवानी और ग्रामीण विकास को नई गति देने के लिए केंद्र सरकार मिशन मोड में करेगी काम: शिवराज सिंह चौहान",
@@ -43,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "57a3d84edf45eee639fbf82e",
@@ -54,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "f769b08736fb33aa3b5ce4cc",
@@ -65,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "ee981c1117e5454c81328b18",
@@ -76,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "9644408cce64182c2e1a43e0",
@@ -87,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "3c7b9d509f125037027345ab",
@@ -263,7 +461,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 15:40:00",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "bf39ef35da4a429429142da1",
@@ -274,7 +472,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 13:55:00",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "e99d6aec2eb424b56d9ccb47",
@@ -285,7 +483,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 12:00:00",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "9f10d3db6d9f9fffab889591",
@@ -373,7 +571,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 11:25:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "dfec23ad681494a7b852928f",
@@ -384,7 +582,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 11:05:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "e550e7bce1a2e57378618773",
@@ -395,7 +593,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 10:20:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "6329413a128e8e4434c9d868",
@@ -406,7 +604,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "607e628d25626aa459fefcb2",
@@ -417,7 +615,7 @@
       "publishedAt": "2026-12-23T05:05:00+00:00",
       "sourceDateText": "Wed, 23 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "23cd2a03df4e0b225784ddce",
@@ -582,7 +780,7 @@
       "publishedAt": "2026-12-22T22:28:49+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 22:28:49 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "32735b7ec05b5da999d934c3",
@@ -593,7 +791,7 @@
       "publishedAt": "2026-12-22T21:57:06+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 21:57:06 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "8e794b3c946a1163848cd1e5",
@@ -604,7 +802,7 @@
       "publishedAt": "2026-12-22T20:29:55+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 20:29:55 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "6d2aa140b855ce62a33a6e82",
@@ -615,7 +813,7 @@
       "publishedAt": "2026-12-22T15:57:10+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 15:57:10 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "c2616efe866e181298d67c74",
@@ -626,7 +824,7 @@
       "publishedAt": "2026-12-22T05:05:00+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "96e5af4574c86620fd8e6ea7",
@@ -637,7 +835,7 @@
       "publishedAt": "2026-12-21T23:43:48+00:00",
       "sourceDateText": "Mon, 21 Dec 2026 23:43:48 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "bad74d8359e6338c01904802",
@@ -912,7 +1110,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "c71b962d10c7a2f7ecccecf1",
@@ -923,7 +1121,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "2993a88887e29ef304a94690",
@@ -934,7 +1132,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 15:50:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-23T13:55:49Z"
+      "lastSeenAt": "2026-12-23T23:04:47Z"
     },
     {
       "id": "2bf43f169a287aa6f9d9c1c2",
@@ -21835,204 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-31T12:40:28Z",
       "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "e8c7f0914291bdb509dca4a4",
-      "title": "विभिन्न राज्यों/संघशासित प्रदेशों/CAPFs/CPOs के 490 कर्मियों को वर्ष 2026 के लिए 'केन्द्रीय गृहमंत्री दक्षता पदक'",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330730",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "e6c3b8a1a6189f5e79757fbd",
-      "title": "भारत का सामाजिक सुरक्षा कवरेज",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330729",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "e72d2dcc7b48b8a6658282e9",
-      "title": "ग्रामीण संपर्क को सुदृढ़ करने के लिए पीएमजीएसवाई-IV के तहत मिजोरम में नई सड़क निर्माण परियोजनाओं को मंजूरी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330726",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "73375acf801e7a183754f7fc",
-      "title": "सरकार ने चक्रवात अर्नब के दौरान दूरसंचार कनेक्टिविटी की निरंतरता सुनिश्चित की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330744",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "a6e2f289cc88cb7e4ce470bb",
-      "title": "मेसर्स ट्रांसभारत एविएशन प्रा. लि. का हेलीकॉप्टर उत्तराखंड के जोशीमठ में दुर्घटनाग्रस्त हुआ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330745",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "fe2ae40709d926d9df692221",
-      "title": "वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल ने व्यापार के डिजिटलीकरण पर चिंतन शिविर की अध्यक्षता की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330741",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "29c188655f11072adea6f991",
-      "title": "14वें अंतर्राष्ट्रीय पर्यटन मार्ट के आधिकारिक सत्र क्षेत्रीय पर्यटन मंत्रियों की बैठक के साथ संपन्न हुए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330743",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "ebf9e7f0e97f4b65a13c3566",
-      "title": "APOD: 2026 October 31 – Night on a Spooky Planet",
-      "url": "https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-31T04:05:00+00:00",
-      "sourceDateText": "Sat, 31 Oct 2026 04:05:00 +0000",
-      "firstSeenAt": "2026-10-31T05:51:34Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "9552cd90bb07904d7cbd65d9",
-      "title": "पुस्तकें जीवन को बदलने और समाज में सकारात्मक परिवर्तन लाने का सशक्त माध्यम हैं: लोक सभा अध्यक्ष",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330688",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "6137e632618b294b8083db3f",
-      "title": "मसौदा दूरसंचार (प्रसारण एवं केबल) सेवा डीआरएम आधारित डिजिटल एड्रेसेबल प्रणालियों के ऑडिट मैनुअल, 2026’ पर हितधारकों से टिप्पणियां जमा करने की अंतिम तिथि बढ़ाई गई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330669",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "6721b05a442de8c7e19157fc",
-      "title": "भारतीय नौसेना का पोत आईएनएस तरकश मॉरीशस के पोर्ट लुईस बंदरगाह पहुंचा",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330667",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "11a0a46a18981be3703e4ef6",
-      "title": "विशेष अभियान 6: जल संसाधन, नदी विकास और गंगा संरक्षण विभाग की उपलब्धियां",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330652",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "4513c060c9cd5f4189ae0a48",
-      "title": "युवाओं में चुनावी जागरूकता बढ़ाने के लिए 21 राज्यों और केंद्र शासित प्रदेशों में ‘विकसित भारत युवा संवाद: अपना वोट जानें’ के 46 कार्यक्रम आयोजित किए गए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330655",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "eb98970603ddf3b374452eb8",
-      "title": "व्यावसायिक जोखिमों से गरिमापूर्ण कार्य की ओर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330671",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "9b968b61a66257fcb5eb067b",
-      "title": "केंद्रीय स्वास्थ्य और परिवार कल्याण मंत्रालय के सहयोग से, डाक विभाग ने स्तन कैंसर के प्रति जागरूकता बढ़ाने के लिए स्मारक डाक टिकट जारी किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330674",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "976f9eff2a1ecc0156a044ad",
-      "title": "भारत सरकार ने ‘विकसित भारत के लिए बैंकिंग पर उच्च स्तरीय समिति’ का गठन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330631",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "b20982bedfd816b569ab6bba",
-      "title": "भारत की राष्ट्रपति 31 अक्तूबर से 1 नवंबर, 2026 तक महाराष्ट्र और हरियाणा का दौरा करेंगी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330591",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "9a15e8248b33cdceaf9f055c",
-      "title": "एबीपी के तहत तमिलनाडु में भारतनेट नेटवर्क के उपयोग के लिए, डिजिटल भारत निधि, दूरसंचार विभाग, तमिलनाडु सरकार एवं तमिलनाडु फाइबरनेट कॉर्पोरेशन के बीच समझौता",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330639",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
     }
   ]
 }
