@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T06:08:22Z",
+  "checkedAt": "2026-12-23T13:55:49Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-23T06:08:22Z",
-      "lastSuccessAt": "2026-12-23T06:08:22Z",
+      "checkedAt": "2026-12-23T13:55:49Z",
+      "lastSuccessAt": "2026-12-23T13:55:49Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-23T06:08:22Z",
-      "lastSuccessAt": "2026-12-23T06:08:22Z",
+      "checkedAt": "2026-12-23T13:55:49Z",
+      "lastSuccessAt": "2026-12-23T13:55:49Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,266 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-23T06:08:22Z",
-      "lastSuccessAt": "2026-12-23T06:08:22Z",
+      "checkedAt": "2026-12-23T13:55:49Z",
+      "lastSuccessAt": "2026-12-23T13:55:49Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "7fb2dd773500ffb77b039bde",
+      "title": "लद्दाख की कृषि, बागवानी और ग्रामीण विकास को नई गति देने के लिए केंद्र सरकार मिशन मोड में करेगी काम: शिवराज सिंह चौहान",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "57a3d84edf45eee639fbf82e",
+      "title": "वैज्ञानिकों ने पदार्थों के अवस्था-व्यवहार को बदलने का एक अनोखे तरीके का पता लगाया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354127",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "f769b08736fb33aa3b5ce4cc",
+      "title": "केंद्रीय गृह मंत्री श्री अमित शाह 24 दिसंबर 2026 को ग्वालियर में एशिया के पहले दूरसंचार विनिर्माण क्षेत्र के भूमिपूजन समारोह में शामिल होंगे",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354134",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "ee981c1117e5454c81328b18",
+      "title": "आयुष मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354110",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "9644408cce64182c2e1a43e0",
+      "title": "एआई भाषा प्लेटफॉर्म के माध्यम से भारतीय भाषाओं को प्रोत्साहन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354108",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "3c7b9d509f125037027345ab",
+      "title": "बहुराज्यीय सहकारी समितियों में विनियामक अनुपालन और वित्तीय रक्षोपाय",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353927",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "f3e1d627248a3713f53dd652",
+      "title": "रखरखाव कमान, कमांडरों का सम्मेलन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354113",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "0b6be9def9ff39eb5737184e",
+      "title": "पंजाब की सहकारी समितियों द्वारा सृजित अनाज भंडारण क्षमता",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353921",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "cc382901ce4f7efa758feba4",
+      "title": "एनसीडीसी का 25 वर्षीय रोडमैप",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353918",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "a8950e3678e3119f84158d43",
+      "title": "सहारा रिफंड पोर्टल",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353912",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "964bed7bf6cbbae8983b2a2c",
+      "title": "डीआरआई ने कोलकाता हवाईअड्डे पर अंतर्राष्ट्रीय तस्करी गिरोह का भंडाफोड़ किया; 3 किलोग्राम सोना, 110 आईफोन, 40 ड्रोन और अन्य सामान जब्त किया, जिनकी कीमत करीब 6 करोड़ रुपए है; चार लोगों को गिरफ्तार किया गया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354058",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "864aec1233049bdf45559bc2",
+      "title": "डीआरआई ने मुंद्रा बंदरगाह पर निर्यात रिफंड से जुड़े एक बड़े घोटाले का पर्दाफाश किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354061",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "28df810dd7cd24d9aee11034",
+      "title": "ग्रामीण पाइप जलापूर्ति योजनाओं के संचालन और रख-रखाव में पीएसीएस की भागीदारी",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353908",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "e28400eb4e53fddf71af4d7a",
+      "title": "डीआरआई ने दिल्ली के रेलवे स्टेशनों पर लगभग 4.5 किलोग्राम सोना जब्त किया; तीन शख्स गिरफ्तार",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354091",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "04436f667df8ace0e8741a54",
+      "title": "बहु-राज्य सहकारी सोसाइटी (लेखापरीक्षक की रिपोर्ट) आदेश, 2026",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353904",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "e08a6bd877c2a7534f26151e",
+      "title": "नई टीआरपी नीति के माध्यम से पारदर्शिता और जवाबदेही को सुदृढ़ करना",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354076",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "fb8b1a96a877140195956754",
+      "title": "पीएमजेवीके स्वास्थ्य, शिक्षा, कौशल विकास, महिलाओं से जुड़ी परियोजनाओं, स्वच्छता, खेल, नवीकरणीय ऊर्जा और सामुदायिक बुनियादी ढाँचे जैसे प्रमुख क्षेत्रों में अधोसंरचना के विकास को बढ़ावा देता है।",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354012",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "2449eb87eb5d233842061733",
+      "title": "राष्ट्रीय किसान दिवस पर केंद्रीय मंत्री श्री शिवराज सिंह ने किया अनूठा सम्मान: गुंटूर (आंध्र प्रदेश) के किसान को अपनी कुर्सी पर बैठाकर पहनाई पगड़ी, कहा- मंत्री नहीं, अन्नदाता ही असली मुख्य अतिथि",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353862",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "76435012eb3535e11db3f239",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज अयोध्या में श्री राम जन्मभूमि मंदिर में रामलला के दर्शन एवं पूजन किए और श्रीराम जन्मभूमि आंदोलन में अपना जीवन समर्पित करने वाले कारसेवकों की स्मृति में निर्मित 'हुतात्मा स्मारक' का लोकार्पण किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353855",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "dc2fe23d6c18fdfa99849646",
+      "title": "प्रशासनिक सुधार एवं लोक शिकायत विभाग ने प्रधानमंत्री पुरस्कार 2026 के अंतर्गत नामांकन प्रक्रिया में तेजी लाने के लिए राज्यों, केंद्र शासित प्रदेशों और केंद्रीय मंत्रालयों के प्रतिनिधियों के साथ बैठक की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354078",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "c53f5dcd1c5d6614fb003532",
+      "title": "Treasury Bills: Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 23 Dec 2026 15:40:00",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "bf39ef35da4a429429142da1",
+      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 23 Dec 2026 13:55:00",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
+    {
+      "id": "e99d6aec2eb424b56d9ccb47",
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Wed, 23 Dec 2026 12:00:00",
+      "firstSeenAt": "2026-12-23T13:55:49Z",
+      "lastSeenAt": "2026-12-23T13:55:49Z"
+    },
     {
       "id": "9f10d3db6d9f9fffab889591",
       "title": "खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह में राष्ट्रपति द्रौपदी मुर्मु ने कहा कि बेटी की जीत परिवार और समाज का नजरिया बदल देती है",
@@ -120,7 +373,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 11:25:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "dfec23ad681494a7b852928f",
@@ -131,7 +384,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 11:05:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "e550e7bce1a2e57378618773",
@@ -142,7 +395,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 10:20:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "6329413a128e8e4434c9d868",
@@ -153,7 +406,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "607e628d25626aa459fefcb2",
@@ -164,7 +417,7 @@
       "publishedAt": "2026-12-23T05:05:00+00:00",
       "sourceDateText": "Wed, 23 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "23cd2a03df4e0b225784ddce",
@@ -329,7 +582,7 @@
       "publishedAt": "2026-12-22T22:28:49+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 22:28:49 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "32735b7ec05b5da999d934c3",
@@ -340,7 +593,7 @@
       "publishedAt": "2026-12-22T21:57:06+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 21:57:06 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "8e794b3c946a1163848cd1e5",
@@ -351,7 +604,7 @@
       "publishedAt": "2026-12-22T20:29:55+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 20:29:55 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "6d2aa140b855ce62a33a6e82",
@@ -362,7 +615,7 @@
       "publishedAt": "2026-12-22T15:57:10+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 15:57:10 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "c2616efe866e181298d67c74",
@@ -373,7 +626,7 @@
       "publishedAt": "2026-12-22T05:05:00+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "96e5af4574c86620fd8e6ea7",
@@ -384,7 +637,7 @@
       "publishedAt": "2026-12-21T23:43:48+00:00",
       "sourceDateText": "Mon, 21 Dec 2026 23:43:48 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "bad74d8359e6338c01904802",
@@ -395,7 +648,7 @@
       "publishedAt": "2026-12-21T22:06:50+00:00",
       "sourceDateText": "Mon, 21 Dec 2026 22:06:50 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "ffc0746352c3f1befd86e95c",
@@ -406,7 +659,7 @@
       "publishedAt": "2026-12-21T21:27:20+00:00",
       "sourceDateText": "Mon, 21 Dec 2026 21:27:20 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "23ded68d04fc4ae6b5751e80",
@@ -417,7 +670,7 @@
       "publishedAt": "2026-12-21T21:05:16+00:00",
       "sourceDateText": "Mon, 21 Dec 2026 21:05:16 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "823db97135de9db345af171a",
@@ -659,7 +912,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "c71b962d10c7a2f7ecccecf1",
@@ -670,7 +923,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "2993a88887e29ef304a94690",
@@ -681,7 +934,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 15:50:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-23T06:08:22Z"
+      "lastSeenAt": "2026-12-23T13:55:49Z"
     },
     {
       "id": "2bf43f169a287aa6f9d9c1c2",
@@ -21780,259 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-10-30T22:25:34Z",
       "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "af05b6eefe23b0be358737c5",
-      "title": "आर्थिक चुनौतियों से शोध के सपनों तक का सफर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330605",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "a23d98c7a48b375b8387cbf8",
-      "title": "'एट द टॉप, बुर्ज खलीफा' और 'रिसॉर्ट्स वर्ल्ड सेंटोसा' में ऑनलाइन बुकिंग के लिए यूपीआई की सुविधा शुरू",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330601",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "6092f15ce012ef387fbe4e5a",
-      "title": "एयर मार्शल इंदरपाल सिंह वालिया को वायुसेना का उप प्रमुख नियुक्त किया गया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330632",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-31T05:51:34Z"
-    },
-    {
-      "id": "b608c8deed650b1722ef20a1",
-      "title": "डाक विभाग ने स्तन कैंसर जागरूकता पर विशेष स्मारक डाक टिकट जारी किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330604",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "36df99da6650ee4ff34e944c",
-      "title": "'नशा मुक्त युवा, विकसित भारत क्विज़' में 7,597 से अधिक नागरिकों ने भाग लिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330602",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "6d66c588d6f679f6d658c816",
-      "title": "निफ्ट ने 'विशेष अभियान 6' के तहत स्वच्छता, सतत विकास और हरित परिसर को बढ़ावा देने की दिशा में महत्वपूर्ण उपलब्धियां हासिल कीं",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330651",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "eed59327ab0bd9b14578f710",
-      "title": "एनसीएलटी के न्यायिक एवं तकनीकी सदस्यों की नियुक्ति प्रक्रिया में एमसीए केवल प्रशासनिक भूमिका निभाता है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330596",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "23fd248f1b9ca17feb95ccb7",
-      "title": "ग्रामीण विकास विभाग में हिंदी पखवाड़ा 2026 का समापन, विभिन्न प्रतियोगिताओं के विजेताओं को किया गया सम्मानित",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330545",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "b5b194ba06aceab388671521",
-      "title": "ईस्टर्न कोलफील्ड्स लिमिटेड ने खनन से निकले कबाड़ का उपयोग कर युद्धपोत का मॉडल तैयार किया और इसके माध्यम से भारतीय नौसेना के प्रति आभार व्यक्त किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330606",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "b044852e90a0d851d2835c2e",
-      "title": "प्रधानमंत्री पुरस्कार (पीएमए) के अंतर्गत सम्मानित पहलों की सततता एवं प्रतिकृति विषय पर राष्ट्रीय सुशासन वेबिनार श्रृंखला का 41वां वेबिनार 30 अक्टूबर, 2026 को आयोजित किया गया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330590",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-10-30T22:25:34Z"
-    },
-    {
-      "id": "1a162d626b2f05640669b444",
-      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VII due on November 02, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63897",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Fri, 30 Oct 2026 18:40:00",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "41fa33a940a90fd4f50dce1c",
-      "title": "NASA Releases MAX POWER Key Events for Media, Participants",
-      "url": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-30T19:31:02+00:00",
-      "sourceDateText": "Fri, 30 Oct 2026 19:31:02 +0000",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "9fe773cbfea8af218499ce45",
-      "title": "NASA’s James Webb Space Telescope Captures Eerie Cat’s Head",
-      "url": "https://www.nasa.gov/image-article/nasas-james-webb-space-telescope-captures-eerie-cats-head/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-30T15:56:26+00:00",
-      "sourceDateText": "Fri, 30 Oct 2026 15:56:26 +0000",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "7aa6dab0376044f6c887c5ca",
-      "title": "NASA Explores Potential Commercial Servicing for Hubble Telescope",
-      "url": "https://science.nasa.gov/missions/hubble/nasa-explores-potential-commercial-servicing-for-hubble-telescope/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-10-30T14:51:21+00:00",
-      "sourceDateText": "Fri, 30 Oct 2026 14:51:21 +0000",
-      "firstSeenAt": "2026-10-30T22:25:34Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "0236ad4d2b46ae862ab7d84c",
-      "title": "केन्द्रीय सामाजिक न्याय और अधिकारिता मंत्री द्वारा एलिम्को की समीक्षा एवं अवलोकन",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330474",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "817c9e8a5f3dc8ac8616ee0f",
-      "title": "डीआरआई ने म्यांमार से जुड़े मादक पदार्थों की तस्करी के नेटवर्क को बड़ा झटका दिया; पूर्वोत्तर में 50 किलोग्राम मेथामफेटामाइन की गोलियों और क्रिस्टल मेथ की भारी खेप जब्त की गई; चार गिरफ्तार",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330504",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "f6844556a83bde316becb665",
-      "title": "भारतीय दूरसंचार विनियामक प्राधिकरण",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330502",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "67bc1fe76fcdfca694d26f81",
-      "title": "पीएम-किसान की 24वीं किस्त",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330416",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "0bd99c5cf97ee2eb5ac7b2f3",
-      "title": "गुजरात के बनासकांठा में विकास परियोजनाओं के शुभारंभ के अवसर पर प्रधानमंत्री के भाषण का मूल पाठ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330412",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "2874c0ccb9c4b6db98371abe",
-      "title": "ट्राई ने सितंबर 2026 के दौरान अदोनी-मंत्रालयम और हैदराबाद के आसपास के क्षेत्रों में किए गए स्‍वतंत्र ड्राइव टेस्ट (आईडीटी) के निष्कर्ष जारी किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330491",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "7ac967b8adb07493be59d4e8",
-      "title": "विकसित भारत @2047 के लक्ष्य की प्राप्ति के लिए उपराष्ट्रपति ने समग्र ग्रामीण विकास पर दिया जोर; गांधीग्राम ग्रामीण संस्थान के स्वर्ण जयंती समारोह एवं 39वें दीक्षांत समारोह में हुए शामिल",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330418",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "d377f5d76c40310b5c22fa04",
-      "title": "ट्राई ने अगस्त 2026 में जम्मू-कश्मीर एलएसए के तहत लेह और आस-पास के इलाकों में मोबाइल नेटवर्क क्वालिटी का आकलन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330426",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
-    },
-    {
-      "id": "61f10f75c04804722f2883ad",
-      "title": "भारत 12 से 17 अप्रैल, 2027 तक नई दिल्ली में आईसीएआर-सीजीआईएआर विज्ञान एवं साझेदारी सप्ताह 2027 की मेजबानी करेगा; इसमें 5,000 से अधिक प्रतिनिधियों के भाग लेने की उम्मीद है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330436",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-30T13:02:23Z",
-      "lastSeenAt": "2026-10-30T13:02:23Z"
     }
   ]
 }
