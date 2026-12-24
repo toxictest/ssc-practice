@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T23:04:47Z",
+  "checkedAt": "2026-12-24T06:14:50Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-23T23:04:47Z",
-      "lastSuccessAt": "2026-12-23T23:04:47Z",
+      "checkedAt": "2026-12-24T06:14:50Z",
+      "lastSuccessAt": "2026-12-24T06:14:50Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-23T23:04:47Z",
-      "lastSuccessAt": "2026-12-23T23:04:47Z",
+      "checkedAt": "2026-12-24T06:14:50Z",
+      "lastSuccessAt": "2026-12-24T06:14:50Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,156 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-23T23:04:47Z",
-      "lastSuccessAt": "2026-12-23T23:04:47Z",
+      "checkedAt": "2026-12-24T06:14:50Z",
+      "lastSuccessAt": "2026-12-24T06:14:50Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "3d9e6e375f033e57029b0684",
+      "title": "प्रधानमंत्री ने सामाजिक कल्याण के लिए सत्य, सरलता और धर्मपरायणता की प्रेरणा देने वाला एक संस्कृत सुभाषितम् साझा किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354379",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "08f31debe1eb0f66c7ce4059",
+      "title": "विद्युत क्षेत्र को कोयले की आपूर्ति 512 रेक प्रतिदिन तक पहुँचने से ताप विद्युत संयंत्रों में कोयले का भंडार बढ़कर 25.87 मिलियन टन हुआ",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354381",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "895ab3bbf8badd6f13b76db0",
+      "title": "भारत ने राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत 100 पेटाफ्लॉप्स की कंप्यूटिंग क्षमता वाले 43 स्वदेशी सुपरकंप्यूटर स्थापित किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "6add4310b0c79e0828d984e7",
+      "title": "डीपीडीपी अधिनियम, 2023 के तहत बच्चों के व्यक्तिगत डेटा को प्रोसेस करने से पहले माता-पिता की सत्यापन योग्य सहमति लेना अनिवार्य",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "beb748a03a811087598d8c93",
+      "title": "महिलाओं के खिलाफ साइबर अपराध और ऑनलाइन उत्पीड़न की रोकथाम",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354345",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "e2cf632cfc11f845150f6365",
+      "title": "राष्ट्रीय मादक पदार्थ नियंत्रण दृष्टि दस्तावेज",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354348",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "6778db2b8bfceae5610faecf",
+      "title": "नीति आयोग ने भारत में अनुसंधान के व्यावहारिक उपयोग और नवाचार व्यवस्था को मजबूत करने के लिए संस्थागत अनुसंधान रूपांतरण स्कोर (आईआरटीएस) रिपोर्ट जारी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354353",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "10eed814d5bba76c8ca86723",
+      "title": "बीएनएस में न्याय-केंद्रित दृष्टिकोण",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354349",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "d410c9e41c306593de0ef2e3",
+      "title": "धोखाधड़ी वाले डिजिटल ऋण देने वाले एप्लिकेशन से संबंधित साइबर अपराध की शिकायतें",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354352",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "4985089d30eef48339153caa",
+      "title": "Result of Underwriting Auction conducted on December 24, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 24 Dec 2026 10:00:00",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "b56a73d24f9ef122129a9661",
+      "title": "Money Market Operations as on December 23, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Thu, 24 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "44a238c09a9fcbdabddad641",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-24T05:05:00+00:00",
+      "sourceDateText": "Thu, 24 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
+    {
+      "id": "0092c554ba20ae8158a3ab89",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-23T22:42:08+00:00",
+      "sourceDateText": "Wed, 23 Dec 2026 22:42:08 +0000",
+      "firstSeenAt": "2026-12-24T06:14:50Z",
+      "lastSeenAt": "2026-12-24T06:14:50Z"
+    },
     {
       "id": "829fc3a4b8a0a99df3e7cb37",
       "title": "प्रधानमंत्री श्री नरेन्द्र मोदी से आज कैप्टन स्मित मच्छार ने भेंट की, श्री मोदी ने कैप्टन स्मित के साहस की प्रशंसा की",
@@ -43,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "5cea304f248479018b3b9382",
@@ -54,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "0fe2826f41e7c3380930a3c5",
@@ -65,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "87062fbc427141ebde37fa9f",
@@ -76,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "7922f6e1f103114ba61f2041",
@@ -87,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "939b924228fce947959bc8a5",
@@ -98,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "0d3fdee212cae88df609b00e",
@@ -109,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "9c69bca9851b0c8afc6e0a13",
@@ -120,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "b3d8872daec0798b12b31493",
@@ -131,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "28bfb346bbf961d0cf755941",
@@ -142,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "740108f3082658bb6a9fd769",
@@ -208,7 +351,7 @@
       "publishedAt": "2026-12-23T17:00:09+00:00",
       "sourceDateText": "Wed, 23 Dec 2026 17:00:09 +0000",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "7980afe341d966dd59aefe79",
@@ -219,7 +362,7 @@
       "publishedAt": "2026-12-23T16:02:41+00:00",
       "sourceDateText": "Wed, 23 Dec 2026 16:02:41 +0000",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "75bba19e0a126e8e041520e1",
@@ -230,7 +373,7 @@
       "publishedAt": "2026-12-23T15:53:02+00:00",
       "sourceDateText": "Wed, 23 Dec 2026 15:53:02 +0000",
       "firstSeenAt": "2026-12-23T23:04:47Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "7fb2dd773500ffb77b039bde",
@@ -241,7 +384,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "57a3d84edf45eee639fbf82e",
@@ -461,7 +604,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 15:40:00",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "bf39ef35da4a429429142da1",
@@ -472,7 +615,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 13:55:00",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "e99d6aec2eb424b56d9ccb47",
@@ -483,7 +626,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 12:00:00",
       "firstSeenAt": "2026-12-23T13:55:49Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "9f10d3db6d9f9fffab889591",
@@ -571,7 +714,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 11:25:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "dfec23ad681494a7b852928f",
@@ -582,7 +725,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 11:05:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "e550e7bce1a2e57378618773",
@@ -593,7 +736,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 10:20:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "6329413a128e8e4434c9d868",
@@ -604,7 +747,7 @@
       "publishedAt": null,
       "sourceDateText": "Wed, 23 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "607e628d25626aa459fefcb2",
@@ -615,7 +758,7 @@
       "publishedAt": "2026-12-23T05:05:00+00:00",
       "sourceDateText": "Wed, 23 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-23T06:08:22Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "23cd2a03df4e0b225784ddce",
@@ -780,7 +923,7 @@
       "publishedAt": "2026-12-22T22:28:49+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 22:28:49 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "32735b7ec05b5da999d934c3",
@@ -791,7 +934,7 @@
       "publishedAt": "2026-12-22T21:57:06+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 21:57:06 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "8e794b3c946a1163848cd1e5",
@@ -802,7 +945,7 @@
       "publishedAt": "2026-12-22T20:29:55+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 20:29:55 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "6d2aa140b855ce62a33a6e82",
@@ -813,7 +956,7 @@
       "publishedAt": "2026-12-22T15:57:10+00:00",
       "sourceDateText": "Tue, 22 Dec 2026 15:57:10 +0000",
       "firstSeenAt": "2026-12-22T23:13:04Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "c2616efe866e181298d67c74",
@@ -1110,7 +1253,7 @@
       "publishedAt": null,
       "sourceDateText": "Tue, 22 Dec 2026 19:10:00",
       "firstSeenAt": "2026-12-22T14:12:13Z",
-      "lastSeenAt": "2026-12-23T23:04:47Z"
+      "lastSeenAt": "2026-12-24T06:14:50Z"
     },
     {
       "id": "c71b962d10c7a2f7ecccecf1",
@@ -21884,149 +22027,6 @@
       "id": "da1bb41479041505ebefc8d2",
       "title": "सीसीआई ने एमआईएच पेमेंट्स होल्डिंग्स बी.वी. द्वारा नवी लिमिटेड में कुछ शेयरधारिता के अधिग्रहण को मंजूरी दी",
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330902",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "0a73dc717e6091a0f1149ba8",
-      "title": "भारतीय प्रतिस्पर्धा आयोग(सीसीआई) ने सैफायर फूड्स इंडिया के देवयानी इंटरनेशनल में विलय तथा संबंधित लेन-देन को मंजूरी दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330872",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "d6605c2b3ff4539ee12b00ff",
-      "title": "भारतीय प्रतिस्पर्धा आयोग(सीसीआई) ने आदित्य बिड़ला रिन्यूएबल्स लिमिटेड(अधिग्रहणकर्ता) द्वारा सोलेनर्जी पावर(लक्षित कंपनी) की 100% जारी शेयर पूंजी के अधिग्रहण को मंजूरी दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330893",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "71469359ced04813f3edd312",
-      "title": "सीसीआई ने वेगा एसएएस द्वारा वोडाफोन ग्रुप पीएलसी में कुछ हिस्सेदारी के अधिग्रहण को मंजूरी दी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330899",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "b05bd4c8024150281410e7b8",
-      "title": "एमसीए ने स्वच्छता पर राष्ट्रव्यापी विशेष अभियान 6.0 सफलतापूर्वक सम्पन्न किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330890",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "2f013e3716ffef9c47b6f144",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज नई दिल्ली में सरदार वल्लभभाई पटेल की 151वीं जयंती के अवसर पर राष्ट्रीय एकता दिवस पर आयोजित 'एकता दौड़' का शुभारंभ किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330811",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "33b9cc047ae03f8dd1234d76",
-      "title": "लोकसभा अध्यक्ष ने भारत के आध्यात्मिक पुनर्जागरण, सामाजिक परिवर्तन और राष्ट्र निर्माण में गायत्री परिवार के योगदान की सराहना की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330790",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "ca4b107a9ccd82e6b4151621",
-      "title": "कृषि अनुसंधान एवं शिक्षा विभाग/भारतीय कृषि अनुसंधान परिषद ने 'विशेष अभियान 6.0' को और तेज किया; इसके तहत संस्थानों में साफ-सफाई, स्‍थायी अपशिष्ट प्रबंधन और बेहतर कार्यालय वातावरण को बढ़ावा दिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330912",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "107e0a5c6bdfec0345d90220",
-      "title": "आयुष मंत्रालय ने राष्ट्रीय एकता दिवस 2026 पर 'एकता के लिए योग' को बढ़ावा दिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330892",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "058a06c1d87bcf8d595a3b58",
-      "title": "भारत की राष्ट्रपति ने सरदार वल्लभभाई पटेल की जयंती पर पुष्पांजलि अर्पित की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330758",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "069dc139fdfe2ea3ef3e6e7f",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे.पी.नड्डा ने सरदार वल्लभ भाई पटेल की जयंती के उपलक्ष्य में राष्ट्रीय एकता दिवस की शपथ दिलाई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330805",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "aec1b28c47c38b9dcbe66029",
-      "title": "केंद्रीय मंत्री श्री राजीव रंजन सिंह ने नई दिल्ली में जन योजना अभियान पर राष्ट्रीय कार्यशाला में 'आत्मनिर्भर पंचायतों' के निर्माण के लिए मज़बूत प्रयास करने का आग्रह किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330837",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "0606879adaabeb8d470a925f",
-      "title": "प्रधानमंत्री ने सरदार वल्लभभाई पटेल की जयंती पर उन्हें श्रद्धांजलि अर्पित की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330783",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-10-31T12:40:28Z",
-      "lastSeenAt": "2026-10-31T12:40:28Z"
-    },
-    {
-      "id": "a9052dcc85dd0e0f21ffc9d6",
-      "title": "माननीय प्रधानमंत्री ने गुजरात के एकता नगर में भारत पर्व 2026 में सीसीआईसी पवेलियन का दौरा किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330799",
       "sourceId": "pib",
       "sourceName": "Press Information Bureau",
       "publishedAt": null,
