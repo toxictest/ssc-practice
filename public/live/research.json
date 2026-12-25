@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T06:14:06Z",
+  "checkedAt": "2026-12-25T14:00:24Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-25T06:14:06Z",
-      "lastSuccessAt": "2026-12-25T06:14:06Z",
+      "checkedAt": "2026-12-25T14:00:24Z",
+      "lastSuccessAt": "2026-12-25T14:00:24Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-25T06:14:06Z",
-      "lastSuccessAt": "2026-12-25T06:14:06Z",
+      "checkedAt": "2026-12-25T14:00:24Z",
+      "lastSuccessAt": "2026-12-25T14:00:24Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,189 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": false,
-      "checkedAt": "2026-12-25T06:14:06Z",
+      "checkedAt": "2026-12-25T14:00:24Z",
       "lastSuccessAt": "2026-12-24T06:14:50Z",
       "count": 0,
       "error": "Oversized XML or prohibited DTD/entity declaration"
     }
   ],
   "items": [
+    {
+      "id": "cd9d839dcdc82a3a68e96f5a",
+      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने पूर्व प्रधानमंत्री भारत रत्न अटल बिहारी वाजपेयी जी की जयंती पर उन्हें श्रद्धांजलि अर्पित की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355330",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "fb1d68ae9cefbfd9169c6b1f",
+      "title": "भारत ने पेंशन सुधारों में बड़ी छलांग लगाई; 'एक पेंशनर, एक पोर्टल' से कई पेंशन सेवाएं एक डिजिटल प्लेटफॉर्म के अंतर्गत आएंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355347",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "4cfe2a5d236af2a9f82cdc83",
+      "title": "अटल जी की जयंती पर तेलंगाना को बड़ी सौगात: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने सौंपी 401 करोड़ रुपए की ग्रामीण सड़कें और 43 पुलों की स्वीकृति",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355309",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "66cbe3760c23e0f352891436",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज मध्य प्रदेश के नीमच में असम के वीर अहोम सेनापति लाचित बरफुकन की प्रतिमा का अनावरण किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355300",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "ed0bbc2742e6c29e0a3a0b9f",
+      "title": "उपराष्ट्रपति ने बेंगलुरु में पिंछी परिवर्तन समारोह में भाग लिया; विश्व शांति के मार्ग के रूप में जैन धर्म के अहिंसा और अनेकांतवाद के सिद्धांतों को रेखांकित किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355331",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "d44ddb16dba0ef5a913f782c",
+      "title": "लोक सभा अध्यक्ष ने महामना पंडित मदन मोहन मालवीय और श्री अटल बिहारी वाजपेयी को पुष्पांजलि अर्पित की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355289",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "f991cf2f23fa286af5186edd",
+      "title": "उपराष्ट्रपति ने बेंगलुरु में 'ग्लोबल एक्सेलेरेटर्स एंड विज़न समिट' (जीएवीएस) में युवाओं से सफल उद्यमों के निर्माता बनने का आह्वान किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355298",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "cbc5624b12708d32fbb58bdf",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह आज मध्य प्रदेश के भोपाल में सशस्त्र सीमा बल (SSB) के 63वें स्थापना दिवस समारोह में मुख्य अतिथि के रूप में शामिल हुए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355236",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "b70823388e23e683c18a6c0b",
+      "title": "व्यापार और निवेश कानून केन्द्र तथा चाणक्य राष्ट्रीय विधि विश्वविदयालय ने जेंडर और अंतरराष्ट्रीय व्यापार पर पहली 'भारत-पेरू संयुक्त डब्ल्यूटीओ चेयर प्रोग्राम एकेडमिक रिसर्च कॉन्फ्रेंस' का आयोजन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355277",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "11fbe46aac4a2d91d984cafb",
+      "title": "प्रधानमंत्री ने एक केस स्टडी साझा कर बताया कि कैसे भारत ने दुनिया की सबसे व्यापक डिजिटल गवर्नेंस प्रणालियों में से एक का निर्माण किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355246",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "220a1dec529a7437285e3fe6",
+      "title": "रक्षा अनुसंधान एवं विकास संगठन ने हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल के गहरे समुद्र में सफल परीक्षण किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355222",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "2e1a45eb7ab4e6b3526d9306",
+      "title": "महिला एवं बाल विकास मंत्रालय राष्ट्रीय स्तर पर ‘वीर बाल दिवस’ मनाएगा; कल ‘प्रधानमंत्री राष्ट्रीय बाल पुरस्कार’ प्रदान किए जाएंगे",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355238",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "b5ad92bfdb5c8c9db210b784",
+      "title": "प्रधानमंत्री 26-27 दिसंबर को दिल्ली में मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन की अध्यक्षता करेंगे",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355221",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "966e76b65b9c2130dd77137f",
+      "title": "वर्षांत समीक्षा 2026: नवीन और नवीकरणीय ऊर्जा मंत्रालय",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355239",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "64109e68c180103b97b36d1b",
+      "title": "वर्षांत समीक्षा 2026 - आयुष मंत्रालय",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355280",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
+    {
+      "id": "9d53c16cd5f293a20f95d9aa",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Fri, 25 Dec 2026 17:00:00",
+      "firstSeenAt": "2026-12-25T14:00:24Z",
+      "lastSeenAt": "2026-12-25T14:00:24Z"
+    },
     {
       "id": "14dbc0e3868f4a7832108c59",
       "title": "शहरी अवसंरचना के वित्तपोषण के लिए कार्बन क्रेडिट का लाभ उठाने हेतु आवासन और शहरी कार्य मंत्रालय ने शहरी स्थानीय निकायों की क्षमता को मजबूत किया",
@@ -43,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-25T06:14:06Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "3367ddf282f6a0c39e74d1ac",
@@ -54,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-25T06:14:06Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "5c0936da5826e3fb0cd65827",
@@ -65,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-25T06:14:06Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "d65d2de0f542ee275bae88e5",
@@ -76,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-25T06:14:06Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "efc204f27800a1273220a264",
@@ -87,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-25T06:14:06Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "9f8a49708ec0eb3a25f324d1",
@@ -538,7 +714,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 18:45:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "2a721514744c27e077032247",
@@ -549,7 +725,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 18:20:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "09ceaa9a9dd7e1247947f74a",
@@ -560,7 +736,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 17:15:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "fea939987689ddd48407311d",
@@ -571,7 +747,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 17:05:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "566b67d3d6076e4a591badf7",
@@ -582,7 +758,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 16:25:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "836e03ea736f8bf7980876e8",
@@ -593,7 +769,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 15:25:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "640cd07471ace52c8c4e8928",
@@ -604,7 +780,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 14:15:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "3d9e6e375f033e57029b0684",
@@ -714,7 +890,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 10:00:00",
       "firstSeenAt": "2026-12-24T06:14:50Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "b56a73d24f9ef122129a9661",
@@ -725,7 +901,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-24T06:14:50Z",
-      "lastSeenAt": "2026-12-25T06:14:06Z"
+      "lastSeenAt": "2026-12-25T14:00:24Z"
     },
     {
       "id": "44a238c09a9fcbdabddad641",
@@ -21857,182 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-11-02T06:16:00Z",
       "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "e467cd61a2c50ded84732e00",
-      "title": "खेत बचाओ अभियान - रबी 2026",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331387",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T06:16:00Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "d96d516d862f7064a34321b6",
-      "title": "वाणिज्य सचिव श्री राजेश अग्रवाल ने ब्रुसेल्स में यूरोपीय आयोग के अधिकारियों और उद्योग प्रतिनिधियों के साथ उच्च स्तरीय बैठकें कीं",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331382",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T06:16:00Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "62292263ef7cb152bf259c3b",
-      "title": "माननीय केंद्रीय मंत्री श्री राजीव रंजन सिंह 2–3 नवंबर, 2026 को सिक्किम के गंगटोक और मंगन जिलों का दौरा करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331381",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T06:16:00Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "f89c3400ac6338dee2514fde",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी के 'हर घर स्वदेशी, घर घर स्वदेशी' के आह्वान को नई पीढ़ी (जेन-जी) तक पहुंचाने के उद्देश्य से दिल्ली के कनॉट प्लेस में 'खादी दिवाली उत्सव-2026' का आयोजन किया जा रहा है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331375",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T06:16:00Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "ca67f89ceee8e4e6e4631202",
-      "title": "Money Market Operations as on October 30, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63898",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Mon, 02 Nov 2026 09:00:00",
-      "firstSeenAt": "2026-11-02T06:16:00Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "52a09350e0c433fa0b2333cc",
-      "title": "APOD: 2026 November 2 – A Long Cloud on Mars",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-2-a-long-cloud-on-mars/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-02T05:05:00+00:00",
-      "sourceDateText": "Mon, 02 Nov 2026 05:05:00 +0000",
-      "firstSeenAt": "2026-11-02T06:16:00Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "10b2cfbe94432620fe2f747b",
-      "title": "Pennsylvania’s Grand Canyon",
-      "url": "https://science.nasa.gov/earth/earth-observatory/pennsylvanias-grand-canyon/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-02T05:01:00+00:00",
-      "sourceDateText": "Mon, 02 Nov 2026 05:01:00 +0000",
-      "firstSeenAt": "2026-11-02T06:16:00Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "62f53e2dae10cbd76761ddda",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने नई दिल्ली में अखिल विश्व गायत्री परिवार द्वारा आयोजित 'शताब्दी समारोह 2026' को संबोधित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331363",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "ffa0891377c3714812cdafab",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज चंडीगढ़ प्रशासन की 258 करोड़ रूपए की विभिन्न परियोजनाओं का लोकार्पण एवं शिलान्यास किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331304",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "13fe5b29ca3d4dba86923099",
-      "title": "केन्द्रीय रेल मंत्री ने बेंगलुरु-मुंबई वंदे भारत स्लीपर एक्सप्रेस ट्रेन को हरी झंडी दिखाकर रवाना किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331353",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "f87689f22640d1403cd73237",
-      "title": "रचनात्मक जन-जागरूकता गतिविधियों एवं पक्षी भ्रमण के साथ राष्ट्रीय प्राणी उद्यान का 67वाँ स्थापना दिवस मनाया गया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331319",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "53a47ae2a84354ef1d5b399a",
-      "title": "एयर मार्शल मेहताब सिंह देसवाल, एवीएसएम, वीएम ने पूर्वी वायु कमान के एयर ऑफिसर कमांडिंग-इन-चीफ के रूप में कार्यभार संभाला",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331316",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "cb85e48569466078d5d29a32",
-      "title": "प्रधानमंत्री ने बेंगलुरु-मुंबई वंदे भारत स्लीपर ट्रेन को रेल संपर्क की दिशा में बड़ी पहल बताया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331339",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "655775de5ac674aa8849dce2",
-      "title": "कोल इंडिया ने अक्टूबर 2026 में रिकॉर्ड तोड़ प्रदर्शन के साथ अपने 51 शानदार वर्षों का जश्न मनाया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331308",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "3834d5fbae67aa6069f9a69b",
-      "title": "प्रधानमंत्री 2 नवंबर को ‘भारत नवीकरणीय ऊर्जा शिखर सम्मेलन एवं एक्सपो 2026’ का उद्घाटन करेंगे",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331293",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-02T06:16:00Z"
-    },
-    {
-      "id": "4c2c678fee6fb4a818ecd67e",
-      "title": "ईपीएफओ की 74 साल की यात्रा श्रमिकों के विश्वास, सेवा और प्रतिबद्धता पर आधारित है: डॉ. मनसुख मांडविया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331292",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-01T22:06:33Z",
-      "lastSeenAt": "2026-11-01T22:06:33Z"
     }
   ]
 }
