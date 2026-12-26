@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T13:16:13Z",
+  "checkedAt": "2026-12-26T21:56:41Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-26T13:16:13Z",
-      "lastSuccessAt": "2026-12-26T13:16:13Z",
+      "checkedAt": "2026-12-26T21:56:41Z",
+      "lastSuccessAt": "2026-12-26T21:56:41Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-26T13:16:13Z",
-      "lastSuccessAt": "2026-12-26T13:16:13Z",
+      "checkedAt": "2026-12-26T21:56:41Z",
+      "lastSuccessAt": "2026-12-26T21:56:41Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,145 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": false,
-      "checkedAt": "2026-12-26T13:16:13Z",
+      "checkedAt": "2026-12-26T21:56:41Z",
       "lastSuccessAt": "2026-12-24T06:14:50Z",
       "count": 0,
       "error": "Oversized XML or prohibited DTD/entity declaration"
     }
   ],
   "items": [
+    {
+      "id": "bb88f68d3e7f82ef362d46ee",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज अहमदाबाद में गुजरात आर्ट्स एंड साइंस कॉलेज के नवनिर्माणाधीन भवन का शिलान्यास किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355583",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "bf45f46b500d3e8e36465215",
+      "title": "राष्ट्रीय वीर बाल दिवस 2026 कार्यक्रम का नई दिल्ली के भारत मंडपम में आयोजन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355598",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "292fec38f3c3f4cd6b16047a",
+      "title": "युवा कार्यक्रम और खेल मंत्रालय ने देहरादून में उत्तराखंड माय भारत युवा स्वयंसेवक सम्मेलन का आयोजन किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355575",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "c55c4a99c02fc3b6e27f7449",
+      "title": "गुजरात की गांधीनगर तहसील देश की पहली ऐसी तहसील बनी, जिसके शत-प्रतिशत गाँव पाइप्ड नेचुरल गैस (PNG) नेटवर्क से जुड़ गए हैं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355532",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "104e7785739d7303a92c2110",
+      "title": "पंचायती राज मंत्रालय और मत्स्य पालन विभाग ने मिलकर भारत की उस सफलता का उत्सव मनाया, जिसके तहत लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकाला गया है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355559",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "029fd7df63929b77611f4a9e",
+      "title": "वीर बाल दिवस 2026: चारों साहिबजादों का बलिदान पीढ़ियों तक प्रेरणा देता रहेगा – रक्षा मंत्री श्री राजनाथ सिंह का वक्तव्य",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355560",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "0caf4547fb0b4295a0433ecc",
+      "title": "केन्द्रीय मंत्री डॉ. जितेन्द्र सिंह ने कहा, एसपीओ के मानदेय में बढ़ोतरी जम्मू-कश्मीर के प्रति प्रधानमंत्री श्री नरेन्द्र मोदी की निरंतर संवेदनशीलता को दर्शाती है",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355529",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "3eaa57830459f5ca823171df",
+      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने एनएसएफडीसी शिक्षा ऋण योजना से अनुसूचित जाति के विद्यार्थियों का शैक्षिक सशक्तिकरण किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355556",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "32e1977811bd95d9bb0f3695",
+      "title": "उपराष्ट्रपति ने कर्नाटक में नेहरू मेमोरियल कॉलेज के स्वर्ण जयंती समारोह में शिक्षण संस्थानों से विद्यार्थियों को एआई एवं तकनीक के क्षेत्र में उभरते अवसरों के लिए तैयार करने का आह्वान किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355557",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "6fe040d92ca1042402701f1f",
+      "title": "केंद्रीय मंत्री श्री राजीव रंजन सिंह ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि के लिए आयोजित समारोह की मेजबानी की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355568",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "74e27e12d9072cea1f299aad",
+      "title": "भारत की राष्ट्रपति ने आज विज्ञान भवन में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार (पीएमआरबीपी) 2026 प्रदान किए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355563",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
+    {
+      "id": "4e5393aca205446dfc878e31",
+      "title": "पेसा (PESA) के 30 वर्ष",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355539",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-26T21:56:41Z",
+      "lastSeenAt": "2026-12-26T21:56:41Z"
+    },
     {
       "id": "6b1d83e98d0dcc62b719e29d",
       "title": "भारत की राष्‍ट्रपति ने प्रधानमंत्री राष्‍ट्रीय बाल पुरस्‍कार प्रदान किए",
@@ -43,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "15213ead247425b44b1648e2",
@@ -54,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "46dd26aeff49abaa37046e7c",
@@ -65,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "88bb55ba6d2eff3fb91310b9",
@@ -76,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "d12126d622b743fadc3b06ac",
@@ -87,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "5a4f880262c1140ac38c69ce",
@@ -98,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "efb5fdaf8f1c197281fa2368",
@@ -109,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "972f9cd3e5e03f509ca8a184",
@@ -120,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T13:16:13Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "d81add72da6668df4b6e096d",
@@ -340,7 +472,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 25 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-25T14:00:24Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "14dbc0e3868f4a7832108c59",
@@ -846,7 +978,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 18:45:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "2a721514744c27e077032247",
@@ -857,7 +989,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 18:20:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "09ceaa9a9dd7e1247947f74a",
@@ -868,7 +1000,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 17:15:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "fea939987689ddd48407311d",
@@ -879,7 +1011,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 17:05:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "566b67d3d6076e4a591badf7",
@@ -890,7 +1022,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 16:25:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "836e03ea736f8bf7980876e8",
@@ -901,7 +1033,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 15:25:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "640cd07471ace52c8c4e8928",
@@ -912,7 +1044,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 14:15:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "3d9e6e375f033e57029b0684",
@@ -1022,7 +1154,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 10:00:00",
       "firstSeenAt": "2026-12-24T06:14:50Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "b56a73d24f9ef122129a9661",
@@ -1033,7 +1165,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-24T06:14:50Z",
-      "lastSeenAt": "2026-12-26T13:16:13Z"
+      "lastSeenAt": "2026-12-26T21:56:41Z"
     },
     {
       "id": "44a238c09a9fcbdabddad641",
@@ -21895,138 +22027,6 @@
       "id": "8a8d011e987e5091e41166f5",
       "title": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने की देश में कृषि क्षेत्र की स्थिति की समग्र समीक्षा, किसानों को समय पर हरसंभव मदद के दिए निर्देश",
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331762",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "fcbab99f9e3b24be44377be0",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने भारत नवीकरणीय ऊर्जा शिखर सम्मेलन एवं एक्सपो 2026 का उद्घाटन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331787",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "b7de638a7fef56058e0e857d",
-      "title": "दिल्ली में 'भारत रिन्यूएबल एनर्जी समिट एंड एक्सपो' के उद्घाटन के अवसर पर प्रधानमंत्री के संबोधन का मूल पाठ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331739",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "28563ad9e5d4998a651c720b",
-      "title": "केंद्रीय स्वास्थ्य मंत्री जे.पी. नड्डा ने एम्स राजकोट में उन्नत रेडियोथेरेपी सुविधा का उद्घाटन किया, प्रत्येक नागरिक को बेहतर कैंसर उपचार उपलब्ध कराने की प्रतिबद्धता दोहराई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331764",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "4948f96319a3fd8f6a2c2acd",
-      "title": "भारतीय दूरसंचार विनियामक प्राधिकरण ने दूरसंचार उपभोक्ता शिकायत निवारण (चौथा संशोधन) विनियम, 2026 जारी किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331773",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "4c61104ccbe8ab2d3a0a3250",
-      "title": "पेंशन और पेंशनभोगी कल्याण विभाग ने राष्ट्रव्यापी 'डिजिटल जीवन प्रमाणपत्र अभियान-5' के माध्यम से पेंशनभोगियों का डिजिटल सशक्तिकरण तेज़ किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331720",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "9774934eaf320ff165a898fe",
-      "title": "पीएम-सेतु, उद्योग नेतृत्व वाले आईटीआई परिवर्तन के माध्यम से पूर्वोत्तर के कौशल इकोसिस्टम को सुदृढ़ करेगा; पर्यटन और आतिथ्य की वैश्विक रोजगार के अवसरों के लिए प्रमुख क्षेत्रों के रूप में पहचान की गई",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331736",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "ec1cf68551f51b4f47f5ff05",
-      "title": "खान मंत्रालय ने छठा विशेष अभियान ई-कचरा प्रबंधन, स्वच्छता और सुशासन के क्षेत्र में महत्वपूर्ण उपलब्धियों के साथ संपन्न किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331718",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "ed8167f7c83e058171638f22",
-      "title": "मुख्यालय एकीकृत रक्षा स्टाफ और सेंटर फॉर जॉइंट वॉरफेयर स्टडीज की साइबर-इनेबल्ड कॉग्निटिव वॉरफेयर पर संगोष्ठी का नई दिल्ली में शुभारंभ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331708",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "0768ffe65da3d0902ec7b79a",
-      "title": "पहले अंतर्राष्ट्रीय मक्का सम्मेलन 2026 में उच्च उत्पादकता, इनोवेटिव ब्रीडिंग और किसान-केंद्रित अनुसंधान का आह्वान किया गया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331768",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "233f5e95371253378f4280c0",
-      "title": "भारतीय रेल ने राष्ट्रीय एकता दिवस और स्वच्छता ही सेवा 2026 मनाया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331677",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "4e557d0e0d308185d5fd25d3",
-      "title": "वित्तीय सहायता से करियर विकास: एनएफएससी रिसर्च स्कॉलरों को कैसे सशक्त बना रहा है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331688",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-02T16:16:43Z",
-      "lastSeenAt": "2026-11-03T01:01:59Z"
-    },
-    {
-      "id": "4d980b4d6c62bb01b4090554",
-      "title": "डॉ. जितेंद्र सिंह ने उच्च भूकंपीय क्षेत्र किश्तवाड़ में नई भूकंपीय वेधशाला का उद्घाटन करते हुए आपदा तैयारियों और मौसम निगरानी संबंधी बुनियादी ढांचे के विस्तार पर प्रकाश डाला",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2331741",
       "sourceId": "pib",
       "sourceName": "Press Information Bureau",
       "publishedAt": null,
