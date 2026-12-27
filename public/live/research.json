@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T13:27:37Z",
+  "checkedAt": "2026-12-27T22:22:15Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-27T13:27:37Z",
-      "lastSuccessAt": "2026-12-27T13:27:37Z",
+      "checkedAt": "2026-12-27T22:22:15Z",
+      "lastSuccessAt": "2026-12-27T22:22:15Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-27T13:27:37Z",
-      "lastSuccessAt": "2026-12-27T13:27:37Z",
+      "checkedAt": "2026-12-27T22:22:15Z",
+      "lastSuccessAt": "2026-12-27T22:22:15Z",
       "count": 10,
       "error": null
     },
@@ -27,13 +27,57 @@
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": false,
-      "checkedAt": "2026-12-27T13:27:37Z",
+      "checkedAt": "2026-12-27T22:22:15Z",
       "lastSuccessAt": "2026-12-24T06:14:50Z",
       "count": 0,
       "error": "Oversized XML or prohibited DTD/entity declaration"
     }
   ],
   "items": [
+    {
+      "id": "3957d02d76015fa247f83090",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज गुजरात के अहमदाबाद में सिंधी सांस्कृतिक केंद्र का भूमिपूजन समारोह व अहमदाबाद नगर निगम के विविध विकास कार्यों का लोकार्पण एवं शिलान्यास किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355739",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-27T22:22:15Z",
+      "lastSeenAt": "2026-12-27T22:22:15Z"
+    },
+    {
+      "id": "ebd6e98496aae595d80556b5",
+      "title": "एमओएसजेई सचिव श्री सुधांश पंत ने तमिलनाडु के पुडुचेरी दौरे के दौरान नशा मुक्ति उपचार और पुनर्वास सुविधाओं की समीक्षा की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355749",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-27T22:22:15Z",
+      "lastSeenAt": "2026-12-27T22:22:15Z"
+    },
+    {
+      "id": "4203b96ed6a0d87c37ff7a69",
+      "title": "रेलवे ने भारी बर्फबारी के बीच कश्मीर घाटी से संपर्क बनाए रखा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355731",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-27T22:22:15Z",
+      "lastSeenAt": "2026-12-27T22:22:15Z"
+    },
+    {
+      "id": "3e49a32a9b6e93297e0c7ee8",
+      "title": "भारत में लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि माननीय प्रधानमंत्री श्री नरेन्द्र मोदी के दूरदर्शी नेतृत्व का परिणाम है– श्री राजीव रंजन सिंह, केन्द्रीय मत्स्य पालन, पशुपालन और डेयरी मंत्री",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355738",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-27T22:22:15Z",
+      "lastSeenAt": "2026-12-27T22:22:15Z"
+    },
     {
       "id": "baa2875cf6a7c07687eb32b7",
       "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज अहमदाबाद में साणंद मतविस्तार की लगभग 1038 करोड़ रुपये की विकास परियोजनाओं का लोकार्पण एवं शिलान्यास किया",
@@ -43,7 +87,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "48ea7a370887db92af1bea67",
@@ -54,7 +98,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "d73db18e071b135448935198",
@@ -65,7 +109,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "461066c21d73a1a435a16897",
@@ -76,7 +120,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "8b6ace4a93776c0c63007df5",
@@ -87,7 +131,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "a1700562be701e09cf483bac",
@@ -98,7 +142,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "efc057d3099618b4aeac64ca",
@@ -109,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "1fc349dbbf1e518bb4ce2125",
@@ -120,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "b22dd4d9280b17c38863baec",
@@ -131,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "38e954be4999e142b9be180c",
@@ -142,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "0cad05028dfea27ba9fbae3e",
@@ -153,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "529cb0a8d66f53cf57533961",
@@ -164,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T13:27:37Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "e6ab276cd7edd29a302dfdb6",
@@ -186,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-27T05:53:13Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "be4a968d62f9ed0877f09143",
@@ -219,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T21:56:41Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "bf45f46b500d3e8e36465215",
@@ -230,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T21:56:41Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "292fec38f3c3f4cd6b16047a",
@@ -241,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-26T21:56:41Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "c55c4a99c02fc3b6e27f7449",
@@ -648,7 +692,7 @@
       "publishedAt": null,
       "sourceDateText": "Fri, 25 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-25T14:00:24Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "14dbc0e3868f4a7832108c59",
@@ -1154,7 +1198,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 18:45:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "2a721514744c27e077032247",
@@ -1165,7 +1209,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 18:20:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "09ceaa9a9dd7e1247947f74a",
@@ -1176,7 +1220,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 17:15:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "fea939987689ddd48407311d",
@@ -1187,7 +1231,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 17:05:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "566b67d3d6076e4a591badf7",
@@ -1198,7 +1242,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 16:25:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "836e03ea736f8bf7980876e8",
@@ -1209,7 +1253,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 15:25:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "640cd07471ace52c8c4e8928",
@@ -1220,7 +1264,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 14:15:00",
       "firstSeenAt": "2026-12-24T14:04:38Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "3d9e6e375f033e57029b0684",
@@ -1330,7 +1374,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 10:00:00",
       "firstSeenAt": "2026-12-24T06:14:50Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "b56a73d24f9ef122129a9661",
@@ -1341,7 +1385,7 @@
       "publishedAt": null,
       "sourceDateText": "Thu, 24 Dec 2026 09:00:00",
       "firstSeenAt": "2026-12-24T06:14:50Z",
-      "lastSeenAt": "2026-12-27T13:27:37Z"
+      "lastSeenAt": "2026-12-27T22:22:15Z"
     },
     {
       "id": "44a238c09a9fcbdabddad641",
@@ -21989,50 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-11-03T14:24:03Z",
       "lastSeenAt": "2026-11-03T14:24:03Z"
-    },
-    {
-      "id": "b394315c83fff41f6e35d7a7",
-      "title": "सार्वजनिक धन के एक-एक रुपये का हिसाब होना चाहिए और उसका उपयोग उसके वांछित उद्देश्य के लिए किया जाना चाहिए: लोकसभा अध्यक्ष",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332124",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-03T14:24:03Z",
-      "lastSeenAt": "2026-11-03T14:24:03Z"
-    },
-    {
-      "id": "836d2f7ed27f4eb04d3cbeb0",
-      "title": "भारत अंताल्या में आयोजित यूएनएफसीसीसी सीओपी31 में समाधान-उन्मुख और न्यायसंगत जलवायु कार्रवाई को आगे बढ़ाएगा: श्री भूपेंद्र यादव",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332130",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-03T14:24:03Z",
-      "lastSeenAt": "2026-11-03T14:24:03Z"
-    },
-    {
-      "id": "0180f547d436eb936e1892b3",
-      "title": "आईएनएस सह्याद्रि ने बुसान में भारत-कोरिया गणराज्य नौसेना द्विपक्षीय अभ्यास संपन्न किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332081",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-03T14:24:03Z",
-      "lastSeenAt": "2026-11-03T14:24:03Z"
-    },
-    {
-      "id": "53ce4c68811a57a774ad00a3",
-      "title": "RBI to conduct Overnight Variable Rate Reverse Repo (VRRR) auction under LAF on November 04, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63911",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Tue, 03 Nov 2026 19:10:00",
-      "firstSeenAt": "2026-11-03T14:24:03Z",
-      "lastSeenAt": "2026-11-04T19:49:16Z"
     }
   ]
 }
