@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T22:34:23Z",
+  "checkedAt": "2026-12-29T07:16:03Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-28T22:34:23Z",
-      "lastSuccessAt": "2026-12-28T22:34:23Z",
+      "checkedAt": "2026-12-29T07:16:03Z",
+      "lastSuccessAt": "2026-12-29T07:16:03Z",
       "count": 20,
       "error": null
     },
@@ -17,8 +17,8 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": true,
-      "checkedAt": "2026-12-28T22:34:23Z",
-      "lastSuccessAt": "2026-12-28T22:34:23Z",
+      "checkedAt": "2026-12-29T07:16:03Z",
+      "lastSuccessAt": "2026-12-29T07:16:03Z",
       "count": 10,
       "error": null
     },
@@ -26,14 +26,234 @@
       "id": "nasa",
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
-      "ok": false,
-      "checkedAt": "2026-12-28T22:34:23Z",
-      "lastSuccessAt": "2026-12-24T06:14:50Z",
-      "count": 0,
-      "error": "Oversized XML or prohibited DTD/entity declaration"
+      "ok": true,
+      "checkedAt": "2026-12-29T07:16:03Z",
+      "lastSuccessAt": "2026-12-29T07:16:03Z",
+      "count": 10,
+      "error": null
     }
   ],
   "items": [
+    {
+      "id": "461e71a130630e1540a4b3d7",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की अध्यक्षता में प्रधानमंत्री की आर्थिक सलाहकार परिषद (ईएसी-पीएम) की बैठक",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "dca674b7dbb0b7eb2b22855e",
+      "title": "विकसित भारत युवा संवाद - नारी शक्ति संस्करण उत्तर प्रदेश के सभी 75 जिलों में संपन्न हुआ",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356317",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "c57234d560e22b68a5ba1ef7",
+      "title": "सीएलसी (सी) के फील्ड अधिकारियों ने दिसंबर 2026 में जामनगर, मंगलुरु, भोपाल और कोयंबटूर में 'इंडस्ट्रियल टेक्नोलॉजी एक्सपोजर प्रोग्राम' (औद्योगिक प्रौद्योगिकी अनुभव कार्यक्रम) में हिस्सा लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356318",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "dcc37e4fb861521abf1f01e6",
+      "title": "डीएफएस सचिव ने सार्वजनिक क्षेत्र के बैंकों के प्रदर्शन और तैयारियों की समीक्षा की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356312",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "b3766ff1b554bf51c7ccdc8f",
+      "title": "27 दिसंबर 2026 को ताप ऊर्जा संयंत्रों में कोयले की रिकॉर्ड प्राप्ति",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356310",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "816069d6536db106b0105ae9",
+      "title": "सरकार ने धोखाधड़ी वाले डिजिटल लेंडिंग ऐप्स पर लगाम लगाने और कर्ज लेने वालों को शोषण से बचाने के लिए बड़े कदम अपनाए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356315",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "5af431d480669ce3b670c22f",
+      "title": "वर्ष 2026 के अंत के लिए इनपुट",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356309",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "e10e31a4090b1f9a0cb60a96",
+      "title": "सरकार ने भारत के पारंपरिक उत्पादों के संरक्षण को सुदृढ़ करने के लिए 'वस्तुओं के भौगोलिक संकेतक (पंजीकरण और संरक्षण) (संशोधन) विधेयक, 2026' पेश किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356325",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "e6221390a991ce5890be041b",
+      "title": "भारत में ब्रांड संरक्षण के परिवेश को सुदृढ़ बनाने के लिए सरकार ने ट्रेड मार्क्स (संशोधन) विधेयक 2026 पेश किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356327",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "0ead4c1a3d589bea1ae7a772",
+      "title": "Money Market Operations as on December 28, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "publishedAt": null,
+      "sourceDateText": "Tue, 29 Dec 2026 09:00:00",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "77294fd068944534aed3f01b",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-29T05:05:00+00:00",
+      "sourceDateText": "Tue, 29 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "a0cefe0d34f3a438a95bbf69",
+      "title": "Counting Down to 2027: Three",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "sourceDateText": "Tue, 29 Dec 2026 05:00:00 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "01733e69ea2847a027738dba",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-28T20:58:44+00:00",
+      "sourceDateText": "Mon, 28 Dec 2026 20:58:44 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "54a1067bace669f93807723b",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-28T15:25:51+00:00",
+      "sourceDateText": "Mon, 28 Dec 2026 15:25:51 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "ce054c200a0b2cd3da43ba27",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-28T15:13:01+00:00",
+      "sourceDateText": "Mon, 28 Dec 2026 15:13:01 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "285409cb3a1a9e48272132cc",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-28T05:05:00+00:00",
+      "sourceDateText": "Mon, 28 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "1f9cbf386e503c2b0ccaa79e",
+      "title": "Counting Down to 2027: Four",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-28T05:01:00+00:00",
+      "sourceDateText": "Mon, 28 Dec 2026 05:01:00 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "e04410d5b0f6b77e309adfaa",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-27T05:05:00+00:00",
+      "sourceDateText": "Sun, 27 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "0d6532f1a7a839a6e37cbf2a",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-26T05:05:00+00:00",
+      "sourceDateText": "Sat, 26 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
+    {
+      "id": "8d0a388468812d0c4afb4ba2",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-25T05:05:00+00:00",
+      "sourceDateText": "Fri, 25 Dec 2026 05:05:00 +0000",
+      "firstSeenAt": "2026-12-29T07:16:03Z",
+      "lastSeenAt": "2026-12-29T07:16:03Z"
+    },
     {
       "id": "61291faa8a63557e400a4135",
       "title": "भारत की राष्ट्रपति 29 दिसंबर से 2 जनवरी तक उत्तराखंड और ओड़िशा का दौरा करेंगी",
@@ -43,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "94248b52917f95c3655e3c97",
@@ -54,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "46d3b4a27cd1f48e6c27fcce",
@@ -65,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "ac499be58c39fed51e431a37",
@@ -76,7 +296,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "b685c70e52d9866b4478205b",
@@ -87,7 +307,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "387644a0eed5e6323b41cbd2",
@@ -98,7 +318,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "883ba718865020d10ad5100e",
@@ -109,7 +329,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "37abf8f43a95d0b6682411d0",
@@ -120,7 +340,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "89193bb52e30e33e4f2ddd9a",
@@ -131,7 +351,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "7698d48451c9afc677a0458b",
@@ -142,7 +362,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "93d45515f3c4cc54b7ded654",
@@ -153,7 +373,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "a49666fe36ee747b6b81190c",
@@ -263,7 +483,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:50:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "6b90ccd6025b64bad0de78ce",
@@ -274,7 +494,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:40:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "bce4f70bda5018868201282b",
@@ -285,7 +505,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "cb817a09c3915a40a769fd15",
@@ -296,7 +516,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "a2ebae92ba160cdee37bb1dc",
@@ -307,7 +527,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "197475dbad06de3bc069f623",
@@ -318,7 +538,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "486a70e28095eb015f96003c",
@@ -329,7 +549,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:35:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "90773db524fdd6a416de0e3c",
@@ -340,7 +560,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:15:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "4ebbad723d37750e24b08f55",
@@ -351,7 +571,7 @@
       "publishedAt": null,
       "sourceDateText": "Mon, 28 Dec 2026 17:00:00",
       "firstSeenAt": "2026-12-28T22:34:23Z",
-      "lastSeenAt": "2026-12-28T22:34:23Z"
+      "lastSeenAt": "2026-12-29T07:16:03Z"
     },
     {
       "id": "27295eb2a0d1b3c721aa89f4",
@@ -21813,226 +22033,6 @@
       "sourceDateText": "Wed, 04 Nov 2026 14:05:00",
       "firstSeenAt": "2026-11-04T19:49:16Z",
       "lastSeenAt": "2026-11-05T06:54:57Z"
-    },
-    {
-      "id": "2a0ea47e013b6a8d9802a1a0",
-      "title": "Result of the Second Overnight Variable Rate Reverse Repo (VRRR) auction held on November 04, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63916",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Wed, 04 Nov 2026 13:05:00",
-      "firstSeenAt": "2026-11-04T19:49:16Z",
-      "lastSeenAt": "2026-11-05T06:54:57Z"
-    },
-    {
-      "id": "cd0ba9e55f0ac239252844ba",
-      "title": "RBI to conduct Second Overnight Variable Rate Reverse Repo (VRRR) auction under LAF on November 04, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63915",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Wed, 04 Nov 2026 12:05:00",
-      "firstSeenAt": "2026-11-04T19:49:16Z",
-      "lastSeenAt": "2026-11-05T06:54:57Z"
-    },
-    {
-      "id": "ab404887a11508dc6c7e9520",
-      "title": "NASA Announces Ka-Band Satellite Relay Awards for Space Communications",
-      "url": "https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-04T18:00:02+00:00",
-      "sourceDateText": "Wed, 04 Nov 2026 18:00:02 +0000",
-      "firstSeenAt": "2026-11-04T19:49:16Z",
-      "lastSeenAt": "2026-11-06T06:54:42Z"
-    },
-    {
-      "id": "ab7f6159295de7e7d1d0f381",
-      "title": "NASA Navigation Experiment Shows Promise for Planetary Landings",
-      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-04T16:52:43+00:00",
-      "sourceDateText": "Wed, 04 Nov 2026 16:52:43 +0000",
-      "firstSeenAt": "2026-11-04T19:49:16Z",
-      "lastSeenAt": "2026-11-05T20:00:20Z"
-    },
-    {
-      "id": "c8e96499cc64f9630b45be31",
-      "title": "NASA Space Grant Students Fuel Agency’s Inspiration Tour",
-      "url": "https://www.nasa.gov/learning-resources/nasa-space-grant-students-fuel-agencys-inspiration-tour/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-04T16:16:41+00:00",
-      "sourceDateText": "Wed, 04 Nov 2026 16:16:41 +0000",
-      "firstSeenAt": "2026-11-04T19:49:16Z",
-      "lastSeenAt": "2026-11-05T20:00:20Z"
-    },
-    {
-      "id": "7075eb26867dc026e14c513a",
-      "title": "Hubble Reveals Cosmic Mystery",
-      "url": "https://www.nasa.gov/image-article/hubble-reveals-cosmic-mystery/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-04T15:59:36+00:00",
-      "sourceDateText": "Wed, 04 Nov 2026 15:59:36 +0000",
-      "firstSeenAt": "2026-11-04T19:49:16Z",
-      "lastSeenAt": "2026-11-05T06:54:57Z"
-    },
-    {
-      "id": "ba17754318500901a55fcde1",
-      "title": "NASA, NOAA Track 2026 Antarctic Ozone Hole",
-      "url": "https://science.nasa.gov/earth/2026-ozone-hole/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-04T15:00:14+00:00",
-      "sourceDateText": "Wed, 04 Nov 2026 15:00:14 +0000",
-      "firstSeenAt": "2026-11-04T19:49:16Z",
-      "lastSeenAt": "2026-11-04T19:49:16Z"
-    },
-    {
-      "id": "a415d8aba4fdcbc3c5ec64cf",
-      "title": "प्रधानमंत्री ने सीआरपीएफ की उस उपलब्धि की जानकारी दी, जिसमें 47 वर्षों में पहली बार लगातार 12 महीनों तक की हताहत नहीं हुआ",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332348",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
-    },
-    {
-      "id": "d395378e7b0ba28cf5bc3243",
-      "title": "इंडियाएआई मिशन ने 'इंडियाएआई इनोवेशन सेंटर' पिलर के तहत स्वदेशी फाउंडेशन मॉडल- सॉकेट का ईकेए-1 और जेंटीक्यू के धीर 2बी तथा धीर 5बी- पेश किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332358",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
-    },
-    {
-      "id": "4c584fc04e6f66b36d960838",
-      "title": "सीएसआईआर- एनआईएससीपीआर ने सीडीटीके-2026 पर अंतरराष्ट्रीय सम्मेलन का सफलतापूर्वक समापन किया; यह 'इंडियन जर्नल ऑफ ट्रेडिशनल नॉलेज' (आईजेटीके) के 25 वर्ष पूरे होने का प्रतीक",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332347",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
-    },
-    {
-      "id": "a94e8b6c87fc49e893c2ae21",
-      "title": "'माई भारत' के 'युवा संवाद: नो योर वोट' अभियान ने 30 राज्यों/केंद्र शासित प्रदेशों में 59,000 से अधिक युवाओं तक पहुंच बनाई है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332349",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
-    },
-    {
-      "id": "fcd592c9a5e8a74a8f5d1642",
-      "title": "बीआरई शिखर सम्मेलन और एक्स्पो 2026 वैश्विक निवेशकों और उद्योग जगत के दिग्गजों को एक साथ एक मंच पर लाता है",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332350",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
-    },
-    {
-      "id": "2339bb35dacb9d025a3c4d8e",
-      "title": "नीति आयोग और TEXMiN ने भारत के महत्वपूर्ण खनिज इकोसिस्टम को मजबूत करने के लिए संयुक्त आशय पत्र पर किए हस्ताक्षर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332374",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
-    },
-    {
-      "id": "3fcae3f74d958f79141a48ee",
-      "title": "Constitution of the Technical Consultative Committee for Financial Markets (TCCFM)",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63914",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Wed, 04 Nov 2026 11:15:00",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-05T06:54:57Z"
-    },
-    {
-      "id": "8c395befe075f731bbcbbab1",
-      "title": "Result of the Overnight Variable Rate Reverse Repo (VRRR) auction held on November 04, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63913",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Wed, 04 Nov 2026 10:35:00",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T19:49:16Z"
-    },
-    {
-      "id": "b8f03d66decc03b3e06001f1",
-      "title": "Money Market Operations as on November 03, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63912",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "publishedAt": null,
-      "sourceDateText": "Wed, 04 Nov 2026 09:00:00",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-04T19:49:16Z"
-    },
-    {
-      "id": "466c197613e722d54c951e79",
-      "title": "APOD: 2026 November 4 – The Not-So-Hidden Galaxy, IC 342",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-4-the-not-so-hidden-galaxy-ic-342/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-04T05:05:00+00:00",
-      "sourceDateText": "Wed, 04 Nov 2026 05:05:00 +0000",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-05T06:54:57Z"
-    },
-    {
-      "id": "6c9c75b33fa93c42bb10ffd8",
-      "title": "Before the Dawn in America’s Heartland",
-      "url": "https://science.nasa.gov/earth/earth-observatory/before-the-dawn-in-americas-heartland/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-04T05:01:00+00:00",
-      "sourceDateText": "Wed, 04 Nov 2026 05:01:00 +0000",
-      "firstSeenAt": "2026-11-04T06:32:32Z",
-      "lastSeenAt": "2026-11-05T06:54:57Z"
-    },
-    {
-      "id": "308caf2f331eb7395d2f6ff8",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज रायपुर में छत्तीसगढ़ राज्योत्सव के समापन समारोह को संबोधित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332278",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-03T23:27:11Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
-    },
-    {
-      "id": "85acb205694e43b8fd402a75",
-      "title": "सर्बानंद सोनोवाल ने 2047 तक तटीय और जलमार्ग माल ढुलाई (फ्रेट) हिस्सेदारी को दोगुना करके 12% करने की योजना प्रस्तुत की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2332287",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-03T23:27:11Z",
-      "lastSeenAt": "2026-11-04T06:32:32Z"
     }
   ]
 }
