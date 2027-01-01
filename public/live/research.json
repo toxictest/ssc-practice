@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T19:55:25Z",
+  "checkedAt": "2027-01-01T07:03:23Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2026-12-31T19:55:25Z",
-      "lastSuccessAt": "2026-12-31T19:55:25Z",
+      "checkedAt": "2027-01-01T07:03:23Z",
+      "lastSuccessAt": "2027-01-01T07:03:23Z",
       "count": 20,
       "error": null
     },
@@ -16,24 +16,101 @@
       "id": "rbi",
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
-      "ok": true,
-      "checkedAt": "2026-12-31T19:55:25Z",
+      "ok": false,
+      "checkedAt": "2027-01-01T07:03:23Z",
       "lastSuccessAt": "2026-12-31T19:55:25Z",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "nasa",
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2026-12-31T19:55:25Z",
-      "lastSuccessAt": "2026-12-31T19:55:25Z",
+      "checkedAt": "2027-01-01T07:03:23Z",
+      "lastSuccessAt": "2027-01-01T07:03:23Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "96b61193983fda8f8de7954c",
+      "title": "वर्षांत समीक्षा – 2026",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T07:03:23Z",
+      "lastSeenAt": "2027-01-01T07:03:23Z"
+    },
+    {
+      "id": "81ab5e24d223088dd6dd74bc",
+      "title": "प्रसार भारती के पीबी-शब्द ने भारत की विकास यात्रा को दिखाने के लिए देश भर में फोटोग्राफी कॉन्टेस्ट 'Republic@78' शुरू किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T07:03:23Z",
+      "lastSeenAt": "2027-01-01T07:03:23Z"
+    },
+    {
+      "id": "f7d0bf2a76a30bf18704e0ef",
+      "title": "एनएचआरसी, भारत ने बठिंडा जेल, पंजाब में 32 किसानों को 11 दिनों तक अदालत में पेश किए बिना निवारक हिरासत में रखे जाने की कथित घटना का स्वतः संज्ञान लिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358020",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T07:03:23Z",
+      "lastSeenAt": "2027-01-01T07:03:23Z"
+    },
+    {
+      "id": "39a2c5fe3c326f4dc06e6cc4",
+      "title": "एनटीएच कोलकाता में घरेलू विद्युत उपकरण परीक्षण सुविधा का उद्घाटन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358041",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T07:03:23Z",
+      "lastSeenAt": "2027-01-01T07:03:23Z"
+    },
+    {
+      "id": "f4dbb3b399a18bfaade40240",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2027-01-01T05:05:00+00:00",
+      "sourceDateText": "Fri, 01 Jan 2027 05:05:00 +0000",
+      "firstSeenAt": "2027-01-01T07:03:23Z",
+      "lastSeenAt": "2027-01-01T07:03:23Z"
+    },
+    {
+      "id": "de527cdcde2d0b2de42d0322",
+      "title": "2027 and Still Counting",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2027-01-01T05:00:00+00:00",
+      "sourceDateText": "Fri, 01 Jan 2027 05:00:00 +0000",
+      "firstSeenAt": "2027-01-01T07:03:23Z",
+      "lastSeenAt": "2027-01-01T07:03:23Z"
+    },
+    {
+      "id": "dfdce0165ba5a48d1566ce94",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "publishedAt": "2027-01-01T03:02:03+00:00",
+      "sourceDateText": "Fri, 01 Jan 2027 03:02:03 +0000",
+      "firstSeenAt": "2027-01-01T07:03:23Z",
+      "lastSeenAt": "2027-01-01T07:03:23Z"
+    },
     {
       "id": "e18a763a55c477ef0e06119f",
       "title": "राष्ट्रीय प्राणी उद्यान ने वर्ष 2026 में सहयोग के लिए 21 लाख से अधिक आगंतुकों का आभार व्यक्त किया, और अब वर्ष 2027 में सभी के स्वागत के लिए तैयार",
@@ -43,7 +120,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "ff55e561db904b614bc62a25",
@@ -54,7 +131,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "10dc7558306f736dd29fdce7",
@@ -65,7 +142,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "66e97ec2658f870f589271f9",
@@ -76,7 +153,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "65a47313bd310837240e6e56",
@@ -87,7 +164,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "864af36234577757ad3e1fed",
@@ -98,7 +175,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "66948001f97167210b9de3af",
@@ -109,7 +186,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "b8abde350e778390a6360d16",
@@ -120,7 +197,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "05cae275004a9be9b3ce9cda",
@@ -131,7 +208,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "75bd6c9a7812f2152c9efa97",
@@ -142,7 +219,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "6ac7be77d1a9b664b417fa89",
@@ -153,7 +230,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "b837437a4ebc387cc226047b",
@@ -164,7 +241,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "3045921eb3c3dc1db68b3ebd",
@@ -175,7 +252,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "7cca32e2fdbfade43a3471dc",
@@ -186,7 +263,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "1b65c26b722d94ed1e770acb",
@@ -197,7 +274,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "5d1a5466607c11cb6ead0b1a",
@@ -208,7 +285,7 @@
       "publishedAt": null,
       "sourceDateText": "",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "8378a0d09f879f9fdfb9f184",
@@ -263,7 +340,7 @@
       "publishedAt": "2026-12-31T17:00:05+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 17:00:05 +0000",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "868d8377dc25b4ec453866d3",
@@ -274,7 +351,7 @@
       "publishedAt": "2026-12-31T15:38:20+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 15:38:20 +0000",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "f9b140f453ca444a4521d875",
@@ -428,7 +505,7 @@
       "publishedAt": "2026-12-31T05:05:00+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-31T06:35:03Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "14d1b111c80c90fd4c9d2a20",
@@ -439,7 +516,7 @@
       "publishedAt": "2026-12-31T05:00:00+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 05:00:00 +0000",
       "firstSeenAt": "2026-12-31T06:35:03Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "ef13f578d656179c02b6dd72",
@@ -450,7 +527,7 @@
       "publishedAt": "2026-12-30T20:20:27+00:00",
       "sourceDateText": "Wed, 30 Dec 2026 20:20:27 +0000",
       "firstSeenAt": "2026-12-31T06:35:03Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "78da964252a24dab486df436",
@@ -714,7 +791,7 @@
       "publishedAt": "2026-12-30T19:21:39+00:00",
       "sourceDateText": "Wed, 30 Dec 2026 19:21:39 +0000",
       "firstSeenAt": "2026-12-30T19:38:16Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "e8f330877bcfaa6066e1d2ad",
@@ -725,7 +802,7 @@
       "publishedAt": "2026-12-30T19:07:59+00:00",
       "sourceDateText": "Wed, 30 Dec 2026 19:07:59 +0000",
       "firstSeenAt": "2026-12-30T19:38:16Z",
-      "lastSeenAt": "2026-12-31T19:55:25Z"
+      "lastSeenAt": "2027-01-01T07:03:23Z"
     },
     {
       "id": "4e965e7dd870f6d8fcc56e63",
@@ -21956,83 +22033,6 @@
       "sourceDateText": "",
       "firstSeenAt": "2026-11-06T19:27:57Z",
       "lastSeenAt": "2026-11-07T13:10:11Z"
-    },
-    {
-      "id": "6011f4c8915b87dc11c8a3ef",
-      "title": "अंडमान और निकोबार कमान में पहले बिम्सटेक समुद्री सुरक्षा अभ्यास का सफलतापूर्वक समापन",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333778",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T06:05:44Z"
-    },
-    {
-      "id": "c827c468df2e8005a2c52c55",
-      "title": "संयुक्त आशुलिपिक (ग्रेड ‘बी’/ग्रेड-‘I’) सीमित विभागीय प्रतियोगी परीक्षा, 2019, 2020 और 2021",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333806",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T06:05:44Z"
-    },
-    {
-      "id": "9a41777b4a328ef21f9b974c",
-      "title": "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने सेमीकॉन 2.0 वेब एप्लिकेशन पोर्टल लॉन्च किया और इलेक्ट्रॉनिक्स कंपोनेंट्स मैन्युफैक्चरिंग स्कीम के तहत 12 स्वीकृत आवेदकों की घोषणा की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333813",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T06:05:44Z"
-    },
-    {
-      "id": "a4c9bd165f26646660966109",
-      "title": "विधि और न्याय मंत्रालय के न्याय विभाग ने सरकारी कार्यालयों में स्वच्छता को बढ़ावा देने और लंबित मामलों को कम करने के लिए विशेष अभियान 6 सफलतापूर्वक पूरा किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333780",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T06:05:44Z"
-    },
-    {
-      "id": "45bda2a059cc50c44e68d2d6",
-      "title": "भारत और म्यांमार ने पहली त्रि-सेवा संयुक्त एचएडीआर अभ्यास ‘राहत मित्र’ की शुरुआत की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333746",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T06:05:44Z"
-    },
-    {
-      "id": "d0c7db53fa2f74505c44e3cc",
-      "title": "चार देशों के दूतों ने भारत की राष्ट्रपति को अपने परिचय-पत्र प्रस्तुत किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333705",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T06:05:44Z"
-    },
-    {
-      "id": "5141db4d532392ff340a0a55",
-      "title": "तेलंगाना में संशोधित भारतनेट कार्यक्रम के कार्यान्वयन के लिए डीबीएन (डिजिटल भारत निधि), दूरसंचार विभाग, तेलंगाना सरकार, टीआरआईआईसीएल, बीएसएनएल और टी-फाइबर के बीच समझौते पर हस्ताक्षर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333732",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T06:05:44Z"
     }
   ]
 }
