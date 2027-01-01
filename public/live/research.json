@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T07:03:23Z",
+  "checkedAt": "2027-01-01T19:56:03Z",
   "sources": [
     {
       "id": "pib",
       "name": "Press Information Bureau",
       "feedUrl": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "ok": true,
-      "checkedAt": "2027-01-01T07:03:23Z",
-      "lastSuccessAt": "2027-01-01T07:03:23Z",
+      "checkedAt": "2027-01-01T19:56:03Z",
+      "lastSuccessAt": "2027-01-01T19:56:03Z",
       "count": 20,
       "error": null
     },
@@ -17,23 +17,243 @@
       "name": "Reserve Bank of India",
       "feedUrl": "https://www.rbi.org.in/pressreleases_rss.xml",
       "ok": false,
-      "checkedAt": "2027-01-01T07:03:23Z",
+      "checkedAt": "2027-01-01T19:56:03Z",
       "lastSuccessAt": "2026-12-31T19:55:25Z",
       "count": 0,
-      "error": "HTTP Error 404: Not Found"
+      "error": "Oversized XML or prohibited DTD/entity declaration"
     },
     {
       "id": "nasa",
       "name": "NASA",
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "checkedAt": "2027-01-01T07:03:23Z",
-      "lastSuccessAt": "2027-01-01T07:03:23Z",
+      "checkedAt": "2027-01-01T19:56:03Z",
+      "lastSuccessAt": "2027-01-01T19:56:03Z",
       "count": 10,
       "error": null
     }
   ],
   "items": [
+    {
+      "id": "b9eb8ea228cc7454711011ef",
+      "title": "भारत की राष्ट्रपति नव वर्ष के अवसर पर राइरंगपुर, ओड़िशा में विभिन्न कार्यक्रमों में शामिल हुईं",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358387",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "d3aae4681f1e0b3e41b15415",
+      "title": "केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया और मेघालय के मुख्यमंत्री कोनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358376",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "2f99813b2e5e0f61fe6d66b3",
+      "title": "आईईपीएफए ने लाभांश भुगतान के लंबित मामलों का निपटारा किया; दो महीने में 188 करोड़ रुपये का वितरण",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358344",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "c2b0cc9b465fe8c3ec24d889",
+      "title": "पिछले पांच वित्तीय वर्षों के दौरान एनएसएफडीसी के माध्यम से केरल में 428 अनुसूचित जाति के युवा कौशल विकास प्रशिक्षण कार्यक्रमों में नामांकित हुए",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358334",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "350afe5b4496e3f66fec08ba",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने बांग्लादेश के प्रधानमंत्री तारिक रहमान को नव वर्ष की शुभकामनाओं के लिए धन्यवाद दिया और द्विपक्षीय संबंधों को मजबूत करने की प्रतिबद्धता दोहराई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358323",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "a181ba5f4778f1e638cb85e2",
+      "title": "ज़िम्मेदार ड्राइविंग को पुरस्कृत करने और सड़क सुरक्षा को मज़बूत करने के लिए थर्ड-पार्टी मोटर बीमा में प्रस्तावित संशोधन",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358341",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "e1e8e6dc2dba0d90fda60a9d",
+      "title": "केन्द्रीय मंत्री डॉ. वीरेंद्र कुमार ने पंजाब के लुधियाना में आयोजित ‘सफाई मित्र सुरक्षा एवं सम्मान कार्यक्रम’ में सफाई मित्रों की सुरक्षा, गरिमा और सशक्तिकरण पर जोर दिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358338",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "f2172b562b1af024bc341cc7",
+      "title": "कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "73416ca5866c2445cbcb0403",
+      "title": "अध्यक्ष न्यायमूर्ति सतीश चंद्र शर्मा (सेवानिवृत्त) ने लोकसभा अध्यक्षों तथा राज्यों और केंद्रशासित प्रदेशों की विधानसभाओं के अध्यक्षों को सहयोगी सदस्यों के नामांकन के लिए पत्र लिखा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358315",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "1c6fa8572238a7579efad2c0",
+      "title": "दिसंबर 2026 में कोयला प्रेषण में 16.46 प्रतिशत की उल्लेखनीय वृद्धि दर्ज, 104.95 मिलियन टन तक पहुंचा",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358306",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "ec584d605d00617a830a9b89",
+      "title": "उपराष्ट्रपति श्री सी.पी.राधाकृष्णन 2 जनवरी, 2027 को मध्य प्रदेश जाएंगे",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358275",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "15d4a4c021a398c6f5132763",
+      "title": "प्रधानमंत्री ने अभिनेता अनुपम खेर की माता जी को हार्दिक शुभकामनाएँ दीं और उनका आशीर्वाद प्राप्त होने पर आभार व्यक्त किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358284",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "533226cfb76ec35164c4dbb9",
+      "title": "प्रधानमंत्री ने वर्ष 2027 में सुख और कल्याण की कामना व्यक्त करने वाला संस्कृत सुभाषित साझा किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358276",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "aef04b5f5de848f43acb36ad",
+      "title": "केंद्रीय मंत्री अश्विनी वैष्णव ने डिजिटल इकोसिस्टम में भरोसा बहाल करने की आवश्यकता पर बल दिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358292",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "8c15384ed2ddf9118b2ce6b2",
+      "title": "केंद्रीय मंत्री अश्विनी वैष्णव ने बच्चों के डिजिटल अनुभव को आकार देने में विशेषज्ञ मार्गदर्शन की आवश्यकता पर बल दिया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358279",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "2ab8e7046b610c70281a00f8",
+      "title": "डिजिटल क्षेत्र में नागरिकों को अपना पक्ष रखने का अवसर होना चाहिए: श्री अश्विनी वैष्णव ने मजबूत कानूनी ढाँचे की आवश्यकता पर दिया जोर",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358342",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "cf065cd2332e176864bbd465",
+      "title": "भारत मौसम विज्ञान विभाग (आईएमडी) के अराजपत्रित कर्मचारी संघ के एक प्रतिनिधिमंडल के सदस्यों ने केन्द्रीय मंत्री डॉ. जितेंद्र सिंह से मुलाकात की; उन्होंने प्रधानमंत्री श्री नरेन्द्र मोदी के नेतृत्व में आईएमडी द्वारा दी जाने वाली सेवाओं के तेजी से विस्तार एवं उन्नयन की सराहना की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358307",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "ec9de749d6ff5a232b68b0b6",
+      "title": "केंद्रीय राज्य मंत्री श्रीमती रक्षा खडसे ने RGNIYD में समीक्षा बैठक की अध्यक्षता की; युवा नेतृत्व, अनुसंधान और जमीनी स्तर पर क्षमता निर्माण को मजबूत करने का आह्वान किया",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358247",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "fbb9194ee47e1a036d362737",
+      "title": "सरकार ने कपास के आयात पर सीमा शुल्क में छूट 30 जून 2027 तक बढ़ाई",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
+    {
+      "id": "3f940abecd656b274ae96b7f",
+      "title": "गुणवत्ता और वित्तीय व्यवहार्यता सुनिश्चित करने के लिए एनएचएआई ने बार–बिलाड़ा–जोधपुर राजमार्ग रखरखाव अनुबंध की असामान्य रूप से कम बोली खारिज की",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211",
+      "sourceId": "pib",
+      "sourceName": "Press Information Bureau",
+      "publishedAt": null,
+      "sourceDateText": "",
+      "firstSeenAt": "2027-01-01T19:56:03Z",
+      "lastSeenAt": "2027-01-01T19:56:03Z"
+    },
     {
       "id": "96b61193983fda8f8de7954c",
       "title": "वर्षांत समीक्षा – 2026",
@@ -87,7 +307,7 @@
       "publishedAt": "2027-01-01T05:05:00+00:00",
       "sourceDateText": "Fri, 01 Jan 2027 05:05:00 +0000",
       "firstSeenAt": "2027-01-01T07:03:23Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "de527cdcde2d0b2de42d0322",
@@ -98,7 +318,7 @@
       "publishedAt": "2027-01-01T05:00:00+00:00",
       "sourceDateText": "Fri, 01 Jan 2027 05:00:00 +0000",
       "firstSeenAt": "2027-01-01T07:03:23Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "dfdce0165ba5a48d1566ce94",
@@ -109,7 +329,7 @@
       "publishedAt": "2027-01-01T03:02:03+00:00",
       "sourceDateText": "Fri, 01 Jan 2027 03:02:03 +0000",
       "firstSeenAt": "2027-01-01T07:03:23Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "e18a763a55c477ef0e06119f",
@@ -340,7 +560,7 @@
       "publishedAt": "2026-12-31T17:00:05+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 17:00:05 +0000",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "868d8377dc25b4ec453866d3",
@@ -351,7 +571,7 @@
       "publishedAt": "2026-12-31T15:38:20+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 15:38:20 +0000",
       "firstSeenAt": "2026-12-31T19:55:25Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "f9b140f453ca444a4521d875",
@@ -505,7 +725,7 @@
       "publishedAt": "2026-12-31T05:05:00+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 05:05:00 +0000",
       "firstSeenAt": "2026-12-31T06:35:03Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "14d1b111c80c90fd4c9d2a20",
@@ -516,7 +736,7 @@
       "publishedAt": "2026-12-31T05:00:00+00:00",
       "sourceDateText": "Thu, 31 Dec 2026 05:00:00 +0000",
       "firstSeenAt": "2026-12-31T06:35:03Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "ef13f578d656179c02b6dd72",
@@ -527,7 +747,7 @@
       "publishedAt": "2026-12-30T20:20:27+00:00",
       "sourceDateText": "Wed, 30 Dec 2026 20:20:27 +0000",
       "firstSeenAt": "2026-12-31T06:35:03Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "78da964252a24dab486df436",
@@ -791,7 +1011,7 @@
       "publishedAt": "2026-12-30T19:21:39+00:00",
       "sourceDateText": "Wed, 30 Dec 2026 19:21:39 +0000",
       "firstSeenAt": "2026-12-30T19:38:16Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "e8f330877bcfaa6066e1d2ad",
@@ -802,7 +1022,7 @@
       "publishedAt": "2026-12-30T19:07:59+00:00",
       "sourceDateText": "Wed, 30 Dec 2026 19:07:59 +0000",
       "firstSeenAt": "2026-12-30T19:38:16Z",
-      "lastSeenAt": "2027-01-01T07:03:23Z"
+      "lastSeenAt": "2027-01-01T19:56:03Z"
     },
     {
       "id": "4e965e7dd870f6d8fcc56e63",
@@ -21813,226 +22033,6 @@
       "sourceDateText": "Sat, 07 Nov 2026 18:11:57 +0000",
       "firstSeenAt": "2026-11-07T21:55:53Z",
       "lastSeenAt": "2026-11-09T06:43:54Z"
-    },
-    {
-      "id": "86fdafb3eced481da19a977e",
-      "title": "लोकसभा अध्यक्ष ने दीपावली, गोवर्धन पूजा और भाई दूज की शुभकामनाएँ दीं",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333988",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T13:31:32Z"
-    },
-    {
-      "id": "7c8c29b660d6bb4d1d22ac8d",
-      "title": "कैंसर रोधी दवाओं की संशोधित कीमतें 9 नवंबर से लागू होंगी",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333968",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T13:31:32Z"
-    },
-    {
-      "id": "099458c291130c3b36beebf4",
-      "title": "इस्पात मंत्रालय ने लंबित मामलों के निपटान के लिए विशेष अभियान (एससीडीपीएम) 6 सफलतापूर्वक संपन्न किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333962",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T13:31:32Z"
-    },
-    {
-      "id": "18daf50a893897e0e671d189",
-      "title": "रक्षा बलों को उभरते खतरों से निपटने के लिए सर्वोच्च स्तर की परिचालन तैयारी बनाए रखनी चाहिए। इसके लिए सभी क्षेत्रों की स्थिति पर सतत निगरानी, साइबर सुरक्षा और सूचना की विश्वसनीयता एवं अखंडता सुनिश्चित करने पर विशेष जोर दिया जाए: बागडोगरा वायुसेना स्टेशन पर रक्षा मंत्री का वक्तव्य",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333947",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T13:31:32Z"
-    },
-    {
-      "id": "6363abffe00bed05b66b7553",
-      "title": "पीएसयू तेल विपणन कंपनियों द्वारा आपूर्ति किया जाने वाला ई20 पेट्रोल तय गुणवत्ता मानकों को पूरा करता है; 27 राज्यों और केंद्र शासित प्रदेशों से लिए गए 893 नमूने मानकों के अनुरूप पाए गए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333951",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "b8a17c4b970ba3e6b1f36217",
-      "title": "वेवएक्स ने आईएफएफआई गोवा 2026 के वेव्स बाज़ार में भाग लेने के लिए स्टार्टअप कंपनियों को आमंत्रित किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333954",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "307617c39aff732d1545bf60",
-      "title": "विधायी विभाग ने शुरू की संवाद श्रृंखला; पहला सत्र नेतृत्व में मूल्यों और व्यक्तिगत प्रभावशीलता में सुधार पर केंद्रित",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333921",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "2c4967e4b22bd5e3d4f897cf",
-      "title": "भारत-यूरोपीय संघ ने होराइज़न यूरोप कार्यक्रम से जुड़ने के लिए वार्ताएँ संपन्न कीं",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333911",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "07864dded41c799a4d519a12",
-      "title": "दिल्ली में एक्यूआई 382 दर्ज किए जाने के बाद सीएक्यूएम ने दिल्ली-एनसीआर में जीआरएपी का चरण-III तत्काल प्रभाव से लागू किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333918",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T13:10:11Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "c6a926e01d2ec8eb6b986ad3",
-      "title": "भारत का रसायन और पेट्रोकेमिकल सेक्टर: औद्योगिक विकास का आधार",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333895",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T06:05:44Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "f6d7f25b2f1756a580eb025d",
-      "title": "व्यावसायिक जोखिमों से सुरक्षित आजीविका की ओर",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333874",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T06:05:44Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "766c4bab30695c65e7de5c7b",
-      "title": "केंद्रीय राज्य मंत्री श्री रामदास अठावले ने आईएनए स्थित दिल्ली हाट में शिल्प समागम मेला 2026 का दौरा किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333883",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T06:05:44Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "f494a43c6a732c5a68b72807",
-      "title": "केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) ने अपना 77वां स्थापना दिवस मनाया और गहन प्रवर्तन, डिजिटल शासन और \"युवा रक्षा\" मिशन के माध्यम से \"नशा मुक्त युवा, विकसित भारत\" हेतु भारत के दृष्टिकोण की पुष्टि की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333877",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-07T06:05:44Z",
-      "lastSeenAt": "2026-11-08T06:09:55Z"
-    },
-    {
-      "id": "bda1706f378a372b8f1f891e",
-      "title": "APOD: 2026 November 7 – De Gerlache-Kocher Massif",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "publishedAt": "2026-11-07T05:05:00+00:00",
-      "sourceDateText": "Sat, 07 Nov 2026 05:05:00 +0000",
-      "firstSeenAt": "2026-11-07T06:05:44Z",
-      "lastSeenAt": "2026-11-09T06:43:54Z"
-    },
-    {
-      "id": "e0d15cfaf90739bb363ef210",
-      "title": "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव ने नई दिल्ली रेलवे स्टेशन पर यात्री सुविधाओं और सुरक्षा व्यवस्थाओं का जायजा लिया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333786",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T21:55:53Z"
-    },
-    {
-      "id": "9fae54b6eb98fe1fa828379e",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज देहरादून में उत्तराखंड पुलिस को राष्ट्रपति निशान (President’s Colour) प्रदान किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333756",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T21:55:53Z"
-    },
-    {
-      "id": "b1ff91be9ee46f48cf7da763",
-      "title": "भारतीय वायुसेना के सॉफ्टवेयर डेवलपमेंट इंस्टीट्यूट और आईआईटी मद्रास प्रवर्तक टेक्नोलॉजीज फाउंडेशन ने हवाई प्लेटफॉर्म के लिए स्वदेशी डिजिटल सुरक्षित संचार प्रणाली विकसित करने के उद्देश्य से एक समझौता ज्ञापन पर हस्ताक्षर किए",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333792",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T21:55:53Z"
-    },
-    {
-      "id": "c7092bc7d9b7604a9211821d",
-      "title": "वित्त मंत्रालय के राजस्व विभाग ने स्वच्छता को संस्थागत रूप देने और लंबित मामले कम करने के लिए चलाए गए विशेष अभियान 6 का सफलतापूर्वक समापन किया",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333784",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T13:10:11Z"
-    },
-    {
-      "id": "c0646f1a4dd1dd8da9e0bf3e",
-      "title": "उर्वरक विभाग और उसके सार्वजनिक क्षेत्र के उपक्रमों ने विशेष अभियान-6 के अंतर्गत महत्वपूर्ण प्रगति की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333774",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T13:10:11Z"
-    },
-    {
-      "id": "6c3bb4b833c4d2adeb5d995e",
-      "title": "प्रधान वैज्ञानिक सलाहकार के कार्यालय और 'उद्योग और आंतरिक व्यापार संवर्धन विभाग ने राष्ट्रीय अनुसंधान बुनियादी ढांचे तक पहुंच मजबूत करने के लिए 'स्टार्टअप इंडिया' और 'I-STEM' पोर्टलों के बीच एपीआई एकीकरण की शुरुआत की",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2333761",
-      "sourceId": "pib",
-      "sourceName": "Press Information Bureau",
-      "publishedAt": null,
-      "sourceDateText": "",
-      "firstSeenAt": "2026-11-06T19:27:57Z",
-      "lastSeenAt": "2026-11-07T13:10:11Z"
     }
   ]
 }
